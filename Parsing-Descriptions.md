@@ -1,8 +1,8 @@
 ## Tips
 - All new lines are `<n/>`
 - There are no nested tags
-- All [color tags](https://github.com/koliva8245/HeroesDataParser/wiki#color-values)  are `<c val=""></c>`
-- [Image tags](https://github.com/koliva8245/HeroesDataParser/wiki#color-values) `<img path="" ... />` all start with `<image path=` and are self-closing
+- All [color tags](https://github.com/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#color-values)  are `<c val=""></c>`
+- [Image tags](https://github.com/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#image-tags) `<img path="" ... />` all start with `<image path=` and are self-closing
 
 ## Color values
 The `val` attribute for `<c>` tags sometimes contains a color hex value and other times a text variable
