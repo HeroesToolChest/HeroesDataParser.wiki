@@ -22,6 +22,7 @@ Please note the text variables were all set to uppercase
 
 ## Image tags
 The `path` attribute value determines the image icon to use
+
 Here is a list of current path values and their icons:
 
 | Path value  | Icon |
@@ -31,7 +32,7 @@ Here is a list of current path values and their icons:
 
 For the `ArmorIcon`, there are three different colors to determine if it is for `Spell`, `Physical`, or `Both` Armor.  The color attribute values are listed below:
 
-Please note there is not a `#` in the hex values
+Please note there is no `#` in the hex values
 
 | Color value  | Type |
 | ------------- | ------------- |
