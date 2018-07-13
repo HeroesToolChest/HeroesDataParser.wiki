@@ -35,7 +35,7 @@ Example: `Anub'arak`
 XML: _attribute_  
 JSON: _property_  
 Values: _string_  
-Example: `HeroAnubarak`
+Example: `Anubarak`
 
 ***
 
@@ -43,7 +43,7 @@ Example: `HeroAnubarak`
 XML: _attribute_  
 JSON: _property_  
 Values: _string_  
-Example: `Anub`
+Example: `HeroAnubarak`
 
 ***
 
@@ -51,7 +51,7 @@ Example: `Anub`
 XML: _attribute_  
 JSON: _property_  
 Values: _string_  
-Example: ``
+Example: `Anub`
 
 ***
 
