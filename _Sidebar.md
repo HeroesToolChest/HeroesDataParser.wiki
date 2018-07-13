@@ -1,4 +1,4 @@
 - [Parsing Descriptions](https://github.com/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions)
 - [Xml and Json Output](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Ouput)
-  - [Xml Example](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-Example)
-  - [Json Example](https://github.com/koliva8245/HeroesDataParser/wiki/Json-Example)
+- [Xml Example](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-Example)
+- [Json Example](https://github.com/koliva8245/HeroesDataParser/wiki/Json-Example)
