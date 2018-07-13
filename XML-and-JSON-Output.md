@@ -6,9 +6,9 @@ If a value is empty or null it will not appear in the output.
 ## Index
  - [shortName](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#shortname)
  - [name](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#name)
- - [cHeroId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cHeroId)
- - [cUnitId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cUnitId)
- - [attributeId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeId)
+ - [cHeroId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cheroid)
+ - [cUnitId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cunitid)
+ - [attributeId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeid)
  - [difficulty](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
  - [franchise](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
  - [gender](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
