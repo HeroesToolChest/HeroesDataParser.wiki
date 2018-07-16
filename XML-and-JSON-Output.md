@@ -4,14 +4,14 @@ Listed here are all the XML and JSON data elements for the output.
 If a value is empty or null it will not appear in the output.
 
 ## Index
- - [shortName](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#shortname)
- - [name](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#name)
- - [cHeroId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cheroid)
- - [cUnitId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cunitid)
- - [attributeId](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeid)
- - [difficulty](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
- - [franchise](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
- - [gender](https://github.com/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
+ - [shortName](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#shortname)
+ - [name](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#name)
+ - [cHeroId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cheroid)
+ - [cUnitId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cunitid)
+ - [attributeId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeid)
+ - [difficulty](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
+ - [franchise](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
+ - [gender](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
 
 ## Elements
 
