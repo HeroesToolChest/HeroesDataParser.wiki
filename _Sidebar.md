@@ -1,4 +1,4 @@
-- [Home](../)
+- [Home](../wiki)
 - [Parsing Descriptions](../Parsing-Descriptions)
 - [Xml and Json Output](../Xml-and-Json-Output)
 - [Xml Example](../Xml-Example)
