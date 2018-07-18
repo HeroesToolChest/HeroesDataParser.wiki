@@ -12,6 +12,12 @@ If a value is empty or null it will not appear in the output.
  - [difficulty](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
  - [franchise](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
  - [gender](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
+ - [innerRadius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#innerradius)
+ - [radius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#radius)
+ - [releaseDate](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#releasedate)
+ - [sight](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#sight)
+ - [speed](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#speed)
+ - [type](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#type)
 
 ## Elements
 
