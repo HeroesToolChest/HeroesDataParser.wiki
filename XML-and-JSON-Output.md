@@ -77,4 +77,46 @@ JSON: _property_
 Values: _string_ | [possible values](https://github.com/koliva8245/Heroes.Models/blob/master/Heroes.Models/HeroGender.cs)  
 Example: `Male` 
 
+***
+
+### innerRadius
+XML: _attribute_ | Value: _double_  
+JSON: _property_ | Value: _number_  
+Example: `0.75` 
+
+***
+
+### radius
+XML: _attribute_ | Value: _double_  
+JSON: _property_ | Value: _number_  
+Example: `0.75` 
+
+***
+
+### releaseDate
+XML: _attribute_ | Value: _dateTime_  
+JSON: _property_ | Value: _string_  
+Example: `2014-03-13` 
+
+***
+
+### sight
+XML: _attribute_ | Value: _double_  
+JSON: _property_ | Value: _number_  
+Example: `12` 
+
+***
+
+### speed
+XML: _attribute_ | Value: _double_  
+JSON: _property_ | Value: _number_  
+Example: `4.3984` 
+
+***
+
+### type
+XML: _attribute_  
+JSON: _property_  
+Values: _string_ | [possible values](https://github.com/koliva8245/Heroes.Models/blob/master/Heroes.Models/UnitType.cs)  
+Example: `Melee` 
 
