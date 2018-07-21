@@ -4,20 +4,28 @@ Listed here are all the XML and JSON data elements for the output.
 If a value is empty or null it will not appear in the output.
 
 ## Index
- - [shortName](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#shortname)
- - [name](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#name)
- - [cHeroId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cheroid)
- - [cUnitId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cunitid)
- - [attributeId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeid)
- - [difficulty](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
- - [franchise](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
- - [gender](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
- - [innerRadius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#innerradius)
- - [radius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#radius)
- - [releaseDate](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#releasedate)
- - [sight](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#sight)
- - [speed](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#speed)
- - [type](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#type)
+- [shortName](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#shortname)
+- [name](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#name)
+- [cHeroId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cheroid)
+- [cUnitId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#cunitid)
+- [attributeId](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#attributeid)
+- [difficulty](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#difficulty)
+- [franchise](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#franchise)
+- [gender](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#gender)
+- [innerRadius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#innerradius)
+- [radius](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#radius)
+- [releaseDate](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#releasedate)
+- [sight](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#sight)
+- [speed](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#speed)
+- [type](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#type) 
+- [rarity](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#rarity)
+- [description](/koliva8245/HeroesDataParser/wiki/Xml-and-Json-Output#description)
+- portraits
+  - heroSelect
+  - leaderboard
+  - loading
+  - partyPanel
+  - target
 
 ## Elements
 
@@ -126,3 +134,18 @@ JSON: _property_
 Values: _string_ | [possible values](https://github.com/koliva8245/Heroes.Models/blob/master/Heroes.Models/UnitType.cs)  
 Example: `Melee` 
 
+***
+
+### rarity
+XML: _attribute_  
+JSON: _property_  
+Values: _string_ | [possible values](https://github.com/koliva8245/Heroes.Models/blob/master/Heroes.Models/HeroRarity.cs)  
+Example: `Legendary` 
+
+***
+
+### description
+XML: _name_  
+JSON: _property_  
+Values: _string_  
+Example: `A unique Hero that can manipulate the battle from anywhere on the map.`
