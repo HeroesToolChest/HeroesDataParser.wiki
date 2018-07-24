@@ -1,5 +1,4 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
-- [Xml and Json Output](../wiki/Xml-and-Json-Output)
 - [Xml Example](../wiki/Xml-Example)
 - [Json Example](../wiki/Json-Example)
