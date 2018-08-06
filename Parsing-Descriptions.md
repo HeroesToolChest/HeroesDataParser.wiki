@@ -19,6 +19,8 @@ Please note the text variables were all set to uppercase
 | #COLORCREAMYELLOW | #FFFF80 |
 | #MALTHAELTRAIT | #00DFDF |
 | #GLOWCOLORRED | #FF5858 |
+| #WHITEMANEDESPERATION| #FF8B8B |
+| #WHITEMANEZEAL| #FFF5C2 |
 
 ## Image tags
 The `path` attribute value determines the image icon to use
