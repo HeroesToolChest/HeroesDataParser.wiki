@@ -1,4 +1,4 @@
-Replay version: 2.35.0.66488
+Replay version: 2.36.0.67143
 ```
 "Ragnaros": {
     "name": "Ragnaros",
