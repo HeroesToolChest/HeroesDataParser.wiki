@@ -1,429 +1,470 @@
 Replay version: 2.35.0.66488
 ```
-"Abathur": {
-    "name": "Abathur",
-    "cHeroId": "Abathur",
-    "cUnitId": "HeroAbathur",
-    "attributeId": "Abat",
-    "difficulty": "VeryHard",
-    "franchise": "Starcraft",
-    "gender": "Neutral",
-    "innerRadius": 0.75,
-    "radius": 0.75,
-    "releaseDate": "2014-03-13",
+"Ragnaros": {
+    "name": "Ragnaros",
+    "cHeroId": "Ragnaros",
+    "cUnitId": "HeroRagnaros",
+    "attributeId": "Ragn",
+    "difficulty": "Medium",
+    "franchise": "Warcraft",
+    "gender": "Male",
+    "innerRadius": 1.0,
+    "radius": 1.125,
+    "releaseDate": "2016-12-14",
     "sight": 12.0,
     "speed": 4.3984,
     "type": "Melee",
     "rarity": "Legendary",
-    "description": "A unique Hero that can manipulate the battle from anywhere on the map.",
+    "description": "A Bruiser that can nullify enemy pushes against his Forts and Keeps.",
     "portraits": {
-      "heroSelect": "storm_ui_ingame_heroselect_btn_infestor.png",
-      "leaderboard": "storm_ui_ingame_hero_leaderboard_abathur.png",
-      "loading": "storm_ui_ingame_hero_loadingscreen_abathur.png",
-      "partyPanel": "storm_ui_ingame_partypanel_btn_abathur.png",
-      "target": "ui_targetportrait_hero_abathur.png"
+      "heroSelect": "storm_ui_ingame_heroselect_btn_ragnaros.png",
+      "leaderboard": "storm_ui_ingame_hero_leaderboard_ragnaros.png",
+      "loading": "storm_ui_ingame_hero_loadingscreen_ragnaros.png",
+      "partyPanel": "storm_ui_ingame_partypanel_btn_ragnaros.png",
+      "target": "ui_targetportrait_hero_ragnaros.png"
     },
     "life": {
-      "lifeAmount": 685.0,
+      "lifeAmount": 2000.0,
       "lifeScale": 0.04,
-      "lifeRegenRate": 1.4257,
+      "lifeRegenRate": 4.168,
       "regenScale": 0.04
     },
+    "energy": {
+      "energyAmount": 500.0,
+      "type": "Mana",
+      "energyRegenRate": 3.0
+    },
     "roles": [
-      "Specialist"
+      "Assassin"
     ],
     "ratings": {
-      "complexity": 9.0,
-      "damage": 3.0,
-      "survivability": 1.0,
+      "complexity": 7.0,
+      "damage": 8.0,
+      "survivability": 8.0,
       "utility": 7.0
     },
     "weapons": [
       {
-        "nameId": "HeroAbathur",
-        "range": 1.0,
-        "period": 0.7,
-        "damage": 26.0,
+        "nameId": "RagnarosAttackWeapon",
+        "range": 2.0,
+        "period": 1.2,
+        "damage": 171.0,
         "damageScale": 0.04
       }
     ],
     "abilities": {
       "basic": [
         {
-          "nameId": "AbathurSymbiote",
-          "name": "Symbiote",
-          "shortTooltipId": "AbathurSymbiote",
-          "fullTooltipId": "AbathurSymbiote",
-          "icon": "storm_ui_icon_abathur_symbiote.png",
-          "cooldown": {
-            "value": 4.0
-          },
-          "shortTooltip": "Assist an ally and gain new abilities",
-          "fullTooltip": "Spawn and attach a Symbiote to a target ally or Structure. While active, Abathur controls the Symbiote, gaining access to new Abilities. The Symbiote is able to gain XP from nearby enemy deaths."
+          "nameId": "RagnarosEmpowerSulfuras",
+          "name": "Empower Sulfuras",
+          "shortTooltipId": "RagnarosEmpowerSulfuras",
+          "fullTooltipId": "RagnarosEmpowerSulfuras",
+          "icon": "storm_ui_icon_ragnaros_empowersulfuras.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 25</s>",
+          "cooldownTooltip": "Cooldown: 4 seconds",
+          "shortTooltip": "Deal damage in an area and heal Ragnaros",
+          "fullTooltip": "Ragnaros's next Basic Attack is instant, dealing <c val=\"#TooltipNumbers\">191~~0.04~~</c> Ability damage in an area, and heals for <c val=\"#TooltipNumbers\">20%</c> of the damage dealt. Healing doubled versus Heroes.<n/><n/><c val=\"#ColorViolet\">Molten Core: Molten Swing</c><n/>Stun and damage nearby enemies.",
+          "abilityType": "Q"
         },
         {
-          "nameId": "AbathurToxicNest",
-          "name": "Toxic Nest",
-          "shortTooltipId": "AbathurToxicNest",
-          "fullTooltipId": "AbathurToxicNest",
-          "icon": "storm_ui_icon_abathur_toxicnest.png",
-          "cooldown": {
-            "value": 10.0,
-            "recast": 0.0625
-          },
-          "charges": {
-            "countMax": 3,
-            "countUse": 1,
-            "countStart": 3
-          },
-          "shortTooltip": "Spawn a mine",
-          "fullTooltip": "Spawn a mine that becomes active after a short time. Deals <c val=\"#TooltipNumbers\">153~~0.04~~</c> damage and reveals the enemy for <c val=\"#TooltipNumbers\">4</c> seconds. Lasts <c val=\"#TooltipNumbers\">90</c> seconds.<n/><n/>Stores up to <c val=\"#TooltipNumbers\">3</c> charges."
+          "nameId": "RagnarosLivingMeteor",
+          "name": "Living Meteor",
+          "shortTooltipId": "RagnarosLivingMeteor",
+          "fullTooltipId": "RagnarosLivingMeteor",
+          "icon": "storm_ui_icon_ragnaros_livingmeteor.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 60</s>",
+          "cooldownTooltip": "Cooldown: 12 seconds",
+          "shortTooltip": "Summon a meteor to damage enemies in a line",
+          "fullTooltip": "<c val=\"#TooltipNumbers\">Vector Targeting</c><n/>Summon a meteor at the target point that deals <c val=\"#TooltipNumbers\">68~~0.04~~</c> damage, then rolls in the target direction dealing <c val=\"#TooltipNumbers\">272~~0.04~~</c> damage per second for <c val=\"#TooltipNumbers\">1.75</c> seconds.<n/><n/><c val=\"#ColorViolet\">Molten Core: Meteor Shower</c><n/>Drop a line of meteor impacts.",
+          "abilityType": "W"
+        },
+        {
+          "nameId": "RagnarosBlastWave",
+          "name": "Blast Wave",
+          "shortTooltipId": "RagnarosBlastWave",
+          "fullTooltipId": "RagnarosBlastWave",
+          "icon": "storm_ui_icon_ragnaros_blastwave.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 50</s>",
+          "cooldownTooltip": "Cooldown: 9 seconds",
+          "shortTooltip": "Cause a delayed explosion around an ally",
+          "fullTooltip": "Ignite Ragnaros or an ally, granting <c val=\"#TooltipNumbers\">25%</c> Movement Speed for <c val=\"#TooltipNumbers\">1.5</c> seconds before exploding dealing <c val=\"#TooltipNumbers\">104~~0.04~~</c> damage to nearby enemies.<n/><n/><c val=\"#ColorViolet\">Molten Core: Explosive Rune</c><n/>Cause a delayed explosion in a large area.",
+          "abilityType": "E"
         }
       ],
       "heroic": [
         {
-          "nameId": "AbathurUltimateEvolution",
-          "name": "Ultimate Evolution",
-          "shortTooltipId": "AbathurUltimateEvolution",
-          "fullTooltipId": "AbathurUltimateEvolution",
-          "icon": "storm_ui_icon_abathur_ultimateevolution.png",
-          "cooldown": {
-            "value": 70.0
-          },
-          "shortTooltip": "Clone target allied Hero and control it",
-          "fullTooltip": "Clone target allied Hero and control it for <c val=\"#TooltipNumbers\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"#TooltipNumbers\">20%</c> Spell Power, <c val=\"#TooltipNumbers\">20%</c> bonus Attack Damage, and <c val=\"#TooltipNumbers\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability."
+          "nameId": "RagnarosSulfurasSmash",
+          "name": "Sulfuras Smash",
+          "shortTooltipId": "RagnarosSulfurasSmash",
+          "fullTooltipId": "RagnarosSulfurasSmash",
+          "icon": "storm_ui_icon_ragnaros_sulfurassmash.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 75</s>",
+          "cooldownTooltip": "Cooldown: 80 seconds",
+          "shortTooltip": "Damage and Stun enemies in an area",
+          "fullTooltip": "Hurl Sulfuras at the target area, landing after <c val=\"#TooltipNumbers\">0.75</c> seconds, dealing <c val=\"#TooltipNumbers\">198~~0.04~~</c> damage. Enemies in the center take <c val=\"#TooltipNumbers\">594~~0.04~~</c> damage instead and are Stunned for <c val=\"#TooltipNumbers\">0.5</c> seconds.",
+          "abilityType": "Heroic"
         },
         {
-          "nameId": "AbathurEvolveMonstrosity",
-          "name": "Evolve Monstrosity",
-          "shortTooltipId": "AbathurEvolveMonstrosityHotbar",
-          "fullTooltipId": "AbathurEvolveMonstrosityHotbar",
-          "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
-          "cooldown": {
-            "value": 90.0
+          "nameId": "RagnarosLavaWaveTargetPoint",
+          "name": "Lava Wave",
+          "shortTooltipId": "RagnarosLavaWaveTargetPoint",
+          "fullTooltipId": "RagnarosLavaWaveTargetPoint",
+          "icon": "storm_ui_icon_ragnaros_lavawave.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 80</s>",
+          "charges": {
+            "countMax": 1,
+            "countUse": 1,
+            "countStart": 1,
+            "hideCount": true,
+            "recastCooldown": 5.0
           },
-          "shortTooltip": "Minion or Locust becomes a powerful Monstrosity",
-          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"#TooltipNumbers\">5%</c> Health and <c val=\"#TooltipNumbers\">5%</c> Basic Attack damage, stacking up to <c val=\"#TooltipNumbers\">40</c> times.  The Monstrosity takes <c val=\"#TooltipNumbers\">50%</c> less damage from non-Heroic enemies.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity."
+          "cooldownTooltip": "Cooldown: 120 seconds",
+          "shortTooltip": "Send a wave of lava down a lane",
+          "fullTooltip": "Release a wave of lava from Ragnaros's Core that travels down the targeted lane, dealing <c val=\"#TooltipNumbers\">240~~0.04~~</c> damage per second to non-Structure enemies in its path and instantly killing enemy Minions. Damage increased by <c val=\"#TooltipNumbers\">100%</c> versus Heroes.",
+          "abilityType": "Heroic"
         }
       ],
       "trait": [
         {
-          "nameId": "AbathurSpawnLocusts",
-          "name": "Locust Strain",
-          "shortTooltipId": "AbathurLocustStrain",
-          "fullTooltipId": "AbathurLocustStrain",
-          "icon": "storm_ui_icon_abathur_spawnlocust.png",
-          "cooldown": {
-            "value": 15.0
-          },
-          "shortTooltip": "Spawn locusts that attack down the nearest lane",
-          "fullTooltip": "Spawns a Locust to attack down the nearest lane every <c val=\"#TooltipNumbers\">15</c> seconds. Locusts last for <c val=\"#TooltipNumbers\">25</c> seconds, have <c val=\"#TooltipNumbers\">316~~0.04~~</c> health and deal <c val=\"#TooltipNumbers\">34~~0.04~~</c> damage with each Basic Attack."
-        }
-      ],
-      "mount": [
-        {
-          "nameId": "AbathurDeepTunnel",
-          "name": "Deep Tunnel",
-          "shortTooltipId": "AbathurDeepTunnel",
-          "fullTooltipId": "AbathurDeepTunnel",
-          "icon": "storm_ui_icon_Abathur_Mount.png",
-          "cooldown": {
-            "value": 30.0
-          },
-          "shortTooltip": "Tunnel to a location.",
-          "fullTooltip": "Quickly tunnel to a visible location"
+          "nameId": "RagnarosMoltenCore",
+          "name": "Molten Core",
+          "shortTooltipId": "RagnarosMoltenCore",
+          "fullTooltipId": "RagnarosMoltenCore",
+          "icon": "storm_ui_icon_ragnaros_moltencore.png",
+          "cooldownTooltip": "Cooldown: 120 seconds",
+          "shortTooltip": "Take over a destroyed or Allied fort to unleash Ragnaros's full power",
+          "fullTooltip": "Channel on an allied or destroyed Fort or Keep to replace it with Ragnaros's ultimate form, temporarily gaining new Abilities, having <c val=\"#TooltipNumbers\">3996~~0.04~~</c> Health that burns away over <c val=\"#TooltipNumbers\">18</c> seconds.<n/><n/>Ragnaros returns to his normal form upon losing all Health in Molten Core.",
+          "abilityType": "Trait"
         }
       ]
     },
     "talents": {
       "level1": [
         {
-          "nameId": "AbathurMasteryPressurizedGlands",
-          "name": "Pressurized Glands",
-          "shortTooltipId": "AbathurSymbiotePressurizedGlandsTalent",
-          "fullTooltipId": "AbathurSymbiotePressurizedGlandsTalent",
-          "icon": "storm_ui_icon_abathur_spikeburst.png",
-          "shortTooltip": "Increases Spike Burst range and decreases cooldown",
-          "fullTooltip": "Increases the range of Symbiote's Spike Burst by <c val=\"#TooltipNumbers\">25%</c> and decreases the cooldown by <c val=\"#TooltipNumbers\">1</c> second.",
+          "nameId": "RagnarosEmpowerSulfurasSulfurasHungers",
+          "name": "Sulfuras Hungers",
+          "shortTooltipId": "RagnarosEmpowerSulfurasSulfurasHungers",
+          "fullTooltipId": "RagnarosEmpowerSulfurasSulfurasHungers",
+          "icon": "storm_ui_icon_ragnaros_empowersulfuras.png",
+          "shortTooltip": "<c val=\"#TooltipQuest\">Quest:</c> Kill Minions with Empower Sulfuras to increase its damage",
+          "fullTooltip": "<img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Quest:</c> Every time Empower Sulfuras kills a Minion, its damage is increased by <c val=\"#TooltipNumbers\">1</c>, up to <c val=\"#TooltipNumbers\">30</c>.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Reward:</c> After killing <c val=\"#TooltipNumbers\">30</c> Minions, increase its damage by an additional <c val=\"#TooltipNumbers\">90</c>.",
+          "abilityType": "Q",
+          "isQuest": true,
           "sort": 1
         },
         {
-          "nameId": "AbathurCombatStyleSurvivalInstincts",
-          "name": "Survival Instincts",
-          "shortTooltipId": "AbathurLocustStrainSurvivalInstinctsTalent",
-          "fullTooltipId": "AbathurLocustStrainSurvivalInstinctsTalent",
-          "icon": "storm_ui_icon_abathur_spawnlocust.png",
-          "shortTooltip": "Increases Locust Health and duration",
-          "fullTooltip": "Increases Locust's Health by <c val=\"#TooltipNumbers\">40%</c> and duration by <c val=\"#TooltipNumbers\">40%</c>.",
+          "nameId": "RagnarosLivingMeteorShiftingMeteor",
+          "name": "Shifting Meteor",
+          "shortTooltipId": "RagnarosLivingMeteorShiftingMeteor",
+          "fullTooltipId": "RagnarosLivingMeteorShiftingMeteor",
+          "icon": "storm_ui_icon_ragnaros_livingmeteor.png",
+          "shortTooltip": "<c val=\"#TooltipQuest\">Quest:</c> Hit Heroes to empower Living Meteor",
+          "fullTooltip": "Each time an enemy is hit by the same Living Meteor, they take <c val=\"#TooltipNumbers\">3%</c> increased damage from it.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Quest:</c> Hit <c val=\"#TooltipNumbers\">75</c> Heroes with Living Meteor.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Reward:</c> After hitting <c val=\"#TooltipNumbers\">75</c> Heroes with Living Meteor, its duration is increased to <c val=\"#TooltipNumbers\">2.25</c> seconds, and it can be reactivated to change its direction once per use.",
+          "abilityType": "W",
+          "isQuest": true,
           "sort": 2
         },
         {
-          "nameId": "AbathurMasteryRegenerativeMicrobes",
-          "name": "Regenerative Microbes",
-          "shortTooltipId": "AbathurSymbioteRegenerativeMicrobesTalent",
-          "fullTooltipId": "AbathurSymbioteRegenerativeMicrobesTalent",
-          "icon": "storm_ui_icon_abathur_carapace.png",
-          "shortTooltip": "Carapace heals target",
-          "fullTooltip": "Symbiote's Carapace heals the target for <c val=\"#TooltipNumbers\">68~~0.04~~</c> Health per second over <c val=\"#TooltipNumbers\">4</c> seconds.",
+          "nameId": "RagnarosBlastWaveEngulfingFlame",
+          "name": "Engulfing Flame",
+          "shortTooltipId": "RagnarosBlastWaveEngulfingFlame",
+          "fullTooltipId": "RagnarosBlastWaveEngulfingFlame",
+          "icon": "storm_ui_icon_ragnaros_blastwave.png",
+          "shortTooltip": "Increase Blast Wave damage, radius",
+          "fullTooltip": "Increase Blast Wave's damage by <c val=\"#TooltipNumbers\">75%</c> and its radius by <c val=\"#TooltipNumbers\">15%</c>.",
+          "abilityType": "E",
           "sort": 3
-        },
-        {
-          "nameId": "AbathurMasteryEnvenomedNestsToxicNest",
-          "name": "Envenomed Nest",
-          "shortTooltipId": "AbathurToxicNestEnvenomedNestTalent",
-          "fullTooltipId": "AbathurToxicNestEnvenomedNestTalent",
-          "icon": "storm_ui_icon_abathur_toxicnest.png",
-          "shortTooltip": "Toxic Nests deal more damage",
-          "fullTooltip": "Toxic Nests deal <c val=\"#TooltipNumbers\">75%</c> more damage over <c val=\"#TooltipNumbers\">3</c> seconds.",
-          "sort": 4
         }
       ],
       "level4": [
         {
-          "nameId": "AbathurMasteryProlificDispersal",
-          "name": "Prolific Dispersal",
-          "shortTooltipId": "AbathurToxicNestProlificDispersalTalent",
-          "fullTooltipId": "AbathurToxicNestProlificDispersalTalent",
-          "icon": "storm_ui_icon_abathur_toxicnest.png",
-          "shortTooltip": "Increases Toxic Nest charges",
-          "fullTooltip": "Reduces the cooldown of Toxic Nest by <c val=\"#TooltipNumbers\">2</c> seconds and adds <c val=\"#TooltipNumbers\">2</c> additional charges.",
+          "nameId": "RagnarosLivingMeteorFireWard",
+          "name": "Fire Ward",
+          "shortTooltipId": "RagnarosLivingMeteorFireWard",
+          "fullTooltipId": "RagnarosLivingMeteorFireWard",
+          "icon": "storm_ui_icon_ragnaros_livingmeteor.png",
+          "shortTooltip": "Living Meteor grants Spell Armor",
+          "fullTooltip": "When Living Meteor hits an enemy Hero, gain a charge of Spell Armor, reducing damage from the next enemy ability by <c val=\"#TooltipNumbers\">50%</c>.<n/><n/>Stores up to <c val=\"#TooltipNumbers\">2</c> charges.",
+          "abilityType": "W",
           "sort": 1
         },
         {
-          "nameId": "AbathurMasteryBallistospores",
-          "name": "Ballistospores",
-          "shortTooltipId": "AbathurToxicNestBallistosporesTalent",
-          "fullTooltipId": "AbathurToxicNestBallistosporesTalent",
-          "icon": "storm_ui_icon_abathur_toxicnest_var1.png",
-          "shortTooltip": "Toxic Nests have global range and last longer",
-          "fullTooltip": "Increases Toxic Nest's range to global and increases duration by <c val=\"#TooltipNumbers\">25%</c>.",
+          "nameId": "RagnarosBlastWaveSlowBurn",
+          "name": "Slow Burn",
+          "shortTooltipId": "RagnarosBlastWaveSlowBurn",
+          "fullTooltipId": "RagnarosBlastWaveSlowBurn",
+          "icon": "storm_ui_icon_ragnaros_blastwave.png",
+          "shortTooltip": "Blast Wave slows enemies",
+          "fullTooltip": "Blast Wave slows enemies hit by <c val=\"#TooltipNumbers\">40%</c> for <c val=\"#TooltipNumbers\">2</c> seconds.",
+          "abilityType": "E",
           "sort": 2
         },
         {
-          "nameId": "AbathurSymbioteCarapaceSustainedCarapace",
-          "name": "Sustained Carapace",
-          "shortTooltipId": "AbathurSymbioteCarapaceSustainedCarapaceTalent",
-          "fullTooltipId": "AbathurSymbioteCarapaceSustainedCarapaceTalent",
-          "icon": "storm_ui_icon_abathur_carapace.png",
-          "shortTooltip": "Increases Carapace shield and persists after Symbiote",
-          "fullTooltip": "Increases the Shield amount of Symbiote's Carapace by <c val=\"#TooltipNumbers\">40%</c> and allows it to persist after Symbiote ends.",
+          "nameId": "RagnarosCatchingFire",
+          "name": "Catching Fire",
+          "shortTooltipId": "RagnarosCatchingFireTalent",
+          "fullTooltipId": "RagnarosCatchingFireTalent",
+          "icon": "storm_ui_icon_ragnaros_catchingfire.png",
+          "cooldownTooltip": "Cooldown: 30 seconds",
+          "shortTooltip": "<c val=\"#TooltipQuest\">Quest:</c> Regen Globes increase Health Regen",
+          "fullTooltip": "<img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Quest:</c> Gathering a Regeneration Globe increases Ragnaros' Health Regeneration by <c val=\"#TooltipNumbers\">1.25</c> per second, up to <c val=\"#TooltipNumbers\">18.75</c>.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Reward:</c> After gathering <c val=\"#TooltipNumbers\">15</c> Regeneration Globes, activate Catching Fire to gain <c val=\"#TooltipNumbers\">25</c> Armor for <c val=\"#TooltipNumbers\">3</c> seconds, reducing damage taken by <c val=\"#TooltipNumbers\">25%</c>.",
+          "abilityType": "Active",
+          "isActive": true,
+          "isQuest": true,
           "sort": 3
-        },
-        {
-          "nameId": "AbathurSymbioteAdrenalOverload",
-          "name": "Adrenal Overload",
-          "shortTooltipId": "AbathurSymbioteAdrenalOverloadTalent",
-          "fullTooltipId": "AbathurSymbioteAdrenalOverloadTalent",
-          "icon": "storm_ui_icon_abathur_symbiote.png",
-          "shortTooltip": "Symbiote host gains Attack Speed",
-          "fullTooltip": "Heroic Symbiote hosts gain <c val=\"#TooltipNumbers\">25%</c> increased Attack Speed.",
-          "sort": 4
         }
       ],
       "level7": [
         {
-          "nameId": "AbathurMasteryNeedlespine",
-          "name": "Needlespine",
-          "shortTooltipId": "AbathurSymbioteNeedlespineTalent",
-          "fullTooltipId": "AbathurSymbioteNeedlespineTalent",
-          "icon": "storm_ui_icon_abathur_stab.png",
-          "shortTooltip": "Increases Stab damage and range",
-          "fullTooltip": "Increases the damage and range of Symbiote's Stab by <c val=\"#TooltipNumbers\">20%</c>.",
+          "nameId": "RagnarosEmpowerSulfurasHandOfRagnaros",
+          "name": "Hand of Ragnaros",
+          "shortTooltipId": "RagnarosEmpowerSulfurasHandOfRagnaros",
+          "fullTooltipId": "RagnarosEmpowerSulfurasHandOfRagnaros",
+          "icon": "storm_ui_icon_ragnaros_empowersulfuras.png",
+          "shortTooltip": "Reduce Empower Sulfuras cooldown",
+          "fullTooltip": "If Empower Sulfuras hits at least <c val=\"#TooltipNumbers\">2</c> enemy Heroes, it restores <c val=\"#TooltipNumbers\">10</c> Mana and its cooldown is reduced by <c val=\"#TooltipNumbers\">2</c> seconds.",
+          "abilityType": "Q",
           "sort": 1
         },
         {
-          "nameId": "AbathurMasteryVileNestsToxicNest",
-          "name": "Vile Nest",
-          "shortTooltipId": "AbathurToxicNestVileNestTalent",
-          "fullTooltipId": "AbathurToxicNestVileNestTalent",
-          "icon": "storm_ui_icon_abathur_toxicnest.png",
-          "shortTooltip": "Toxic Nests slow Move Speed",
-          "fullTooltip": "Toxic Nests slow enemy Movement Speed by <c val=\"#TooltipNumbers\">40%</c> for <c val=\"#TooltipNumbers\">2.5</c> seconds.",
+          "nameId": "RagnarosLivingMeteorMoltenPower",
+          "name": "Molten Power",
+          "shortTooltipId": "RagnarosLivingMeteorMoltenPower",
+          "fullTooltipId": "RagnarosLivingMeteorMoltenPower",
+          "icon": "storm_ui_icon_ragnaros_livingmeteor.png",
+          "shortTooltip": "After hitting Heroes, next Living Meteor deals increased damage",
+          "fullTooltip": "Each enemy Hero hit by Living Meteor increases the damage of the next Living Meteor by <c val=\"#TooltipNumbers\">20%</c>, up to a maximum of <c val=\"#TooltipNumbers\">100%</c>.",
+          "abilityType": "W",
           "sort": 2
         },
         {
-          "nameId": "AbathurSymbioteCarapaceNetworkedCarapace",
-          "name": "Networked Carapace",
-          "shortTooltipId": "AbathurSymbioteCarapaceNetworkedCarapaceTalent",
-          "fullTooltipId": "AbathurSymbioteCarapaceNetworkedCarapaceTalent",
-          "icon": "storm_ui_icon_abathur_carapace.png",
-          "shortTooltip": "Carapace shields all nearby allies",
-          "fullTooltip": "Using Symbiote's Carapace also applies an untalented Carapace Shield to all nearby allied Heroes, Minions, and Mercenaries.",
+          "nameId": "RagnarosBlisteringAttacks",
+          "name": "Blistering Attacks",
+          "shortTooltipId": "RagnarosBlisteringAttacks",
+          "fullTooltipId": "RagnarosBlisteringAttacks",
+          "icon": "storm_ui_icon_talent_autoattack_damage.png",
+          "shortTooltip": "Periodically empower Basic Attacks against Heroes",
+          "fullTooltip": "Every <c val=\"#TooltipNumbers\">10</c> seconds, Ragnaros's next Basic Attack against a Hero deals <c val=\"#TooltipNumbers\">60%</c> bonus damage. Hitting enemies with Basic Abilities reduces this cooldown by <c val=\"#TooltipNumbers\">1</c> second.",
+          "abilityType": "Passive",
           "sort": 3
-        },
-        {
-          "nameId": "GenericTalentCalldownMULE",
-          "name": "Calldown: MULE",
-          "shortTooltipId": "GenericCalldownMule",
-          "fullTooltipId": "GenericCalldownMule",
-          "icon": "storm_ui_icon_talent_mule.png",
-          "cooldown": {
-            "value": 60.0
-          },
-          "shortTooltip": "Activate to heal Structures",
-          "fullTooltip": "Activate to calldown a Mule that repairs Structures, one at a time, near target point for <c val=\"#TooltipNumbers\">40</c> seconds, healing for <c val=\"#TooltipNumbers\">100</c> Health every <c val=\"#TooltipNumbers\">1</c> second. ",
-          "sort": 4
         }
       ],
       "level10": [
         {
-          "nameId": "AbathurHeroicAbilityUltimateEvolution",
-          "name": "Ultimate Evolution",
-          "shortTooltipId": "AbathurUltimateEvolution",
-          "fullTooltipId": "AbathurUltimateEvolution",
-          "icon": "storm_ui_icon_abathur_ultimateevolution.png",
-          "cooldown": {
-            "value": 70.0
-          },
-          "shortTooltip": "Clone target allied Hero and control it",
-          "fullTooltip": "Clone target allied Hero and control it for <c val=\"#TooltipNumbers\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"#TooltipNumbers\">20%</c> Spell Power, <c val=\"#TooltipNumbers\">20%</c> bonus Attack Damage, and <c val=\"#TooltipNumbers\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability.",
+          "nameId": "RagnarosSulfurasSmash",
+          "name": "Sulfuras Smash",
+          "shortTooltipId": "RagnarosSulfurasSmash",
+          "fullTooltipId": "RagnarosSulfurasSmash",
+          "icon": "storm_ui_icon_ragnaros_sulfurassmash.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 75</s>",
+          "cooldownTooltip": "Cooldown: 80 seconds",
+          "shortTooltip": "Damage and Stun enemies in an area",
+          "fullTooltip": "Hurl Sulfuras at the target area, landing after <c val=\"#TooltipNumbers\">0.75</c> seconds, dealing <c val=\"#TooltipNumbers\">198~~0.04~~</c> damage. Enemies in the center take <c val=\"#TooltipNumbers\">594~~0.04~~</c> damage instead and are Stunned for <c val=\"#TooltipNumbers\">0.5</c> seconds.",
+          "abilityType": "Heroic",
+          "isActive": true,
           "sort": 1
         },
         {
-          "nameId": "AbathurHeroicAbilityEvolveMonstrosity",
-          "name": "Evolve Monstrosity",
-          "shortTooltipId": "AbathurEvolveMonstrosityHotbar",
-          "fullTooltipId": "AbathurEvolveMonstrosityHotbar",
-          "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
-          "cooldown": {
-            "value": 90.0
+          "nameId": "RagnarosLavaWave",
+          "name": "Lava Wave",
+          "shortTooltipId": "RagnarosLavaWaveTargetPoint",
+          "fullTooltipId": "RagnarosLavaWaveTargetPoint",
+          "icon": "storm_ui_icon_ragnaros_lavawave.png",
+          "energyTooltip": "<s val=\"StandardTooltipDetails\">Mana: 80</s>",
+          "charges": {
+            "countMax": 1,
+            "countUse": 1,
+            "countStart": 1,
+            "hideCount": true,
+            "recastCooldown": 5.0
           },
-          "shortTooltip": "Minion or Locust becomes a powerful Monstrosity",
-          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"#TooltipNumbers\">5%</c> Health and <c val=\"#TooltipNumbers\">5%</c> Basic Attack damage, stacking up to <c val=\"#TooltipNumbers\">40</c> times.  The Monstrosity takes <c val=\"#TooltipNumbers\">50%</c> less damage from non-Heroic enemies.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity.",
+          "cooldownTooltip": "Cooldown: 120 seconds",
+          "shortTooltip": "Send a wave of lava down a lane",
+          "fullTooltip": "Release a wave of lava from Ragnaros's Core that travels down the targeted lane, dealing <c val=\"#TooltipNumbers\">240~~0.04~~</c> damage per second to non-Structure enemies in its path and instantly killing enemy Minions. Damage increased by <c val=\"#TooltipNumbers\">100%</c> versus Heroes.",
+          "abilityType": "Heroic",
+          "isActive": true,
           "sort": 2
         }
       ],
       "level13": [
         {
-          "nameId": "AbathurCombatStyleAssaultStrain",
-          "name": "Assault Strain",
-          "shortTooltipId": "AbathurLocustStrainAssaultStrainTalent",
-          "fullTooltipId": "AbathurLocustStrainAssaultStrainTalent",
-          "icon": "storm_ui_icon_abathur_spawnlocust.png",
-          "shortTooltip": "Locusts cleave and explode",
-          "fullTooltip": "Locust Basic Attacks cleave for <c val=\"#TooltipNumbers\">50%</c> damage, and explode on death for <c val=\"#TooltipNumbers\">102~~0.04~~</c> damage.",
+          "nameId": "RagnarosEmpowerSulfurasCauterizeWounds",
+          "name": "Cauterize Wounds",
+          "shortTooltipId": "RagnarosEmpowerSulfurasCauterizeWounds",
+          "fullTooltipId": "RagnarosEmpowerSulfurasCauterizeWounds",
+          "icon": "storm_ui_icon_ragnaros_empowersulfuras.png",
+          "shortTooltip": "Empower Sulfuras healing increased",
+          "fullTooltip": "Empower Sulfuras heals for an additional <c val=\"#TooltipNumbers\">40%</c> of damage dealt to Heroes over <c val=\"#TooltipNumbers\">2</c> seconds.",
+          "abilityType": "Q",
           "sort": 1
         },
         {
-          "nameId": "AbathurCombatStyleBombardStrain",
-          "name": "Bombard Strain",
-          "shortTooltipId": "AbathurLocustStrainBombardStrainTalent",
-          "fullTooltipId": "AbathurLocustStrainBombardStrainTalent",
-          "icon": "storm_ui_icon_abathur_spawnlocust_var1.png",
-          "shortTooltip": "Locusts gain a ranged attack",
-          "fullTooltip": "Locust's Basic Attacks become a long-range siege attack that deal <c val=\"#TooltipNumbers\">70%</c> more damage.",
+          "nameId": "RagnarosBlastWaveTemperedFlame",
+          "name": "Tempered Flame",
+          "shortTooltipId": "RagnarosBlastWaveTemperedFlame",
+          "fullTooltipId": "RagnarosBlastWaveTemperedFlame",
+          "icon": "storm_ui_icon_ragnaros_blastwave.png",
+          "shortTooltip": "Blast Wave damage gives Shields",
+          "fullTooltip": "When Blast Wave damages an enemy Hero, gain a Shield equal to <c val=\"#TooltipNumbers\">100%</c> of the damage dealt for <c val=\"#TooltipNumbers\">3</c> seconds.",
+          "abilityType": "E",
           "sort": 2
         },
         {
-          "nameId": "AbathurMasterySpatialEfficiency",
-          "name": "Spatial Efficiency",
-          "shortTooltipId": "AbathurSymbioteSpatialEfficiencyTalent",
-          "fullTooltipId": "AbathurSymbioteSpatialEfficiencyTalent",
-          "icon": "storm_ui_icon_abathur_stab.png",
-          "shortTooltip": "Stab gains an additional charge",
-          "fullTooltip": "Symbiote's Stab gains <c val=\"#TooltipNumbers\">1</c> additional charge and its Cooldown is reduced by <c val=\"#TooltipNumbers\">.5</c> seconds.",
+          "nameId": "RagnarosResilientFlame",
+          "name": "Resilient Flame",
+          "shortTooltipId": "RagnarosResilientFlame",
+          "fullTooltipId": "RagnarosResilientFlame",
+          "icon": "storm_ui_icon_Talent_Resistance.png",
+          "shortTooltip": "Gain Armor when Stunned",
+          "fullTooltip": "When Ragnaros is Stunned, he gains <c val=\"#TooltipNumbers\">40</c> Armor for <c val=\"#TooltipNumbers\">3</c> seconds, reducing damage taken by <c val=\"#TooltipNumbers\">40%</c>. <n/><n/>This effect has a <c val=\"#TooltipNumbers\">15</c> second cooldown.",
+          "abilityType": "Passive",
           "sort": 3
-        },
-        {
-          "nameId": "AbathurSymbioteSpikeBurstSomaTransference",
-          "name": "Soma Transference",
-          "shortTooltipId": "AbathurSymbioteSpikeBurstSomaTransferenceTalent",
-          "fullTooltipId": "AbathurSymbioteSpikeBurstSomaTransferenceTalent",
-          "icon": "storm_ui_icon_abathur_spikeburst.png",
-          "shortTooltip": "Spike Burst heals for each Hero hit",
-          "fullTooltip": "Symbiote's Spike Burst heals the host for <c val=\"#TooltipNumbers\">64~~0.04~~</c> Health per enemy Hero hit.",
-          "sort": 4
         }
       ],
       "level16": [
         {
-          "nameId": "AbathurMasteryEnvenomedSpikes",
-          "name": "Envenomed Spikes",
-          "shortTooltipId": "AbathurSymbioteEnvenomedSpikesTalent",
-          "fullTooltipId": "AbathurSymbioteEnvenomedSpikesTalent",
-          "icon": "storm_ui_icon_abathur_spikeburst.png",
-          "shortTooltip": "Spike Burst slows Move Speed",
-          "fullTooltip": "Abathur's Symbiote's Spike Burst also slows enemy Movement Speed by <c val=\"#TooltipNumbers\">40%</c> for <c val=\"#TooltipNumbers\">2</c> seconds.",
+          "nameId": "RagnarosEmpowerSulfurasGiantScorcher",
+          "name": "Giant Scorcher",
+          "shortTooltipId": "RagnarosEmpowerSulfurasGiantScorcher",
+          "fullTooltipId": "RagnarosEmpowerSulfurasGiantScorcher",
+          "icon": "storm_ui_icon_ragnaros_empowersulfuras.png",
+          "shortTooltip": "Empower Sulfuras deals extra damage to Heroes",
+          "fullTooltip": "Empower Sulfuras burns enemy Heroes for <c val=\"#TooltipNumbers\">9%</c> of their maximum Health over <c val=\"#TooltipNumbers\">3</c> seconds. This additional damage does not heal Ragnaros.",
+          "abilityType": "Q",
           "sort": 1
         },
         {
-          "nameId": "AbathurMasteryAdrenalineBoost",
-          "name": "Adrenaline Boost",
-          "shortTooltipId": "AbathurSymbioteAdrenalineBoostTalent",
-          "fullTooltipId": "AbathurSymbioteAdrenalineBoostTalent",
-          "icon": "storm_ui_icon_abathur_carapace.png",
-          "shortTooltip": "Carapace increases Move Speed",
-          "fullTooltip": "Symbiote's Carapace increases the Movement Speed of the target by <c val=\"#TooltipNumbers\">40%</c> for <c val=\"#TooltipNumbers\">3.5</c> seconds.",
+          "nameId": "RagnarosLivingMeteorMeteorBomb",
+          "name": "Meteor Bomb",
+          "shortTooltipId": "RagnarosLivingMeteorMeteorBomb",
+          "fullTooltipId": "RagnarosLivingMeteorMeteorBomb",
+          "icon": "storm_ui_icon_ragnaros_livingmeteor.png",
+          "shortTooltip": "Living Meteor explodes at the end of its path",
+          "fullTooltip": "Living Meteor explodes at the end of its path, dealing <c val=\"#TooltipNumbers\">220~~0.04~~</c> damage to all nearby enemies.",
+          "abilityType": "W",
           "sort": 2
         },
         {
-          "nameId": "AbathurCombatStyleLocustBrood",
-          "name": "Locust Brood",
-          "shortTooltipId": "AbathurLocustSwarm",
-          "fullTooltipId": "AbathurLocustSwarm",
-          "icon": "storm_ui_icon_abathur_spawnlocust.png",
-          "cooldown": {
-            "value": 45.0
-          },
-          "shortTooltip": "Spawn a group of Locusts",
-          "fullTooltip": "Activate to spawn <c val=\"#TooltipNumbers\">3</c> Locusts at a nearby location.",
+          "nameId": "RagnarosBlastWaveBlastEcho",
+          "name": "Blast Echo",
+          "shortTooltipId": "RagnarosBlastWaveBlastEcho",
+          "fullTooltipId": "RagnarosBlastWaveBlastEcho",
+          "icon": "storm_ui_icon_ragnaros_blastwave.png",
+          "shortTooltip": "A second Blast Wave is created after the first",
+          "fullTooltip": "After Blast Wave explodes, another Blast Wave is created on Ragnaros.",
+          "abilityType": "E",
           "sort": 3
-        },
-        {
-          "nameId": "AbathurVolatileMutation",
-          "name": "Volatile Mutation",
-          "shortTooltipId": "AbathurVolatileMutationTalent",
-          "fullTooltipId": "AbathurVolatileMutationTalent",
-          "icon": "storm_ui_icon_abathur_volatilemutation.png",
-          "shortTooltip": "Heroic summons radiate damage",
-          "fullTooltip": "Ultimate Evolution clones and Monstrosities deal <c val=\"#TooltipNumbers\">137~~0.04~~</c> damage to nearby enemies every <c val=\"#TooltipNumbers\">3</c> seconds and when they die.",
-          "sort": 4
         }
       ],
       "level20": [
         {
-          "nameId": "AbathurUltimateEvolutionEvolutionaryLink",
-          "name": "Evolutionary Link",
-          "shortTooltipId": "AbathurUltimateEvolutionEvolutionaryLinkTalent",
-          "fullTooltipId": "AbathurUltimateEvolutionEvolutionaryLinkTalent",
-          "icon": "storm_ui_icon_abathur_ultimateevolution.png",
-          "shortTooltip": "Ultimate Evolution target gets a Shield",
-          "fullTooltip": "As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to <c val=\"#TooltipNumbers\">25%</c> of their maximum Health.  Refreshes every <c val=\"#TooltipNumbers\">5</c> seconds.",
+          "nameId": "RagnarosSulfurasSmashFlamesOfSulfuron",
+          "name": "Flames of Sulfuron",
+          "shortTooltipId": "RagnarosSulfurasSmashFlamesOfSulfuron",
+          "fullTooltipId": "RagnarosSulfurasSmashFlamesOfSulfuron",
+          "icon": "storm_ui_icon_ragnaros_sulfurassmash.png",
+          "shortTooltip": "Sulfuras Smash slows enemies, stuns longer",
+          "fullTooltip": "Sulfuras Smash slows enemies by <c val=\"#TooltipNumbers\">50%</c> for <c val=\"#TooltipNumbers\">2</c> seconds, and enemies in the center are stunned for an additional <c val=\"#TooltipNumbers\">0.5</c> seconds.",
+          "abilityType": "Heroic",
           "sort": 1
         },
         {
-          "nameId": "AbathurMasteryEvolutionComplete",
-          "name": "Evolution Complete",
-          "shortTooltipId": "AbathurMonstrosityEvolutionCompleteTalent",
-          "fullTooltipId": "AbathurMonstrosityEvolutionCompleteTalent",
-          "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
-          "shortTooltip": "Monstrosity gains Deep Tunnel",
-          "fullTooltip": "Monstrosity gains the ability to Deep Tunnel to any visible location once every <c val=\"#TooltipNumbers\">25</c> seconds.",
+          "nameId": "RagnarosLavaWaveLavaSurge",
+          "name": "Lava Surge",
+          "shortTooltipId": "RagnarosLavaWaveLavaSurge",
+          "fullTooltipId": "RagnarosLavaWaveLavaSurge",
+          "icon": "storm_ui_icon_ragnaros_lavawave.png",
+          "shortTooltip": "Lava Wave has two charges",
+          "fullTooltip": "Lava Wave gains an additional charge and its cooldown is reduced by <c val=\"#TooltipNumbers\">30</c> seconds.",
+          "abilityType": "Heroic",
           "sort": 2
         },
         {
-          "nameId": "AbathurSymbioteHivemind",
-          "name": "Hivemind",
-          "shortTooltipId": "AbathurSymbioteHivemindTalent",
-          "fullTooltipId": "AbathurSymbioteHivemindTalent",
-          "icon": "storm_ui_icon_abathur_symbiote.png",
-          "shortTooltip": "Symbiote two targets",
-          "fullTooltip": "Symbiote creates an additional Symbiote on a nearby allied Hero.  This Symbiote mimics the commands of the first, but does half damage and shielding.",
+          "nameId": "RagnarosMoltenCoreHeroicDifficulty",
+          "name": "Heroic Difficulty",
+          "shortTooltipId": "RagnarosMoltenCoreHeroicDifficulty",
+          "fullTooltipId": "RagnarosMoltenCoreHeroicDifficulty",
+          "icon": "storm_ui_icon_ragnaros_moltencore.png",
+          "shortTooltip": "Enhances Molten Core Health, cooldown, damage",
+          "fullTooltip": "Molten Core has <c val=\"#TooltipNumbers\">25%</c> increased Health and Damage, and its cooldown is reduced by <c val=\"#TooltipNumbers\">50</c> seconds.",
+          "abilityType": "Trait",
           "sort": 3
         },
         {
-          "nameId": "AbathurMasteryLocustMaster",
-          "name": "Locust Nest",
-          "shortTooltipId": "AbathurLocustMasterHotbar",
-          "fullTooltipId": "AbathurLocustMasterHotbar",
-          "icon": "storm_ui_icon_abathur_locustnest.png",
-          "cooldown": {
-            "value": 45.0
-          },
-          "shortTooltip": "Create Locust Nests",
-          "fullTooltip": "Activate to create a nest that periodically spawns Locusts. Only one Locust Nest can be active at a time.",
+          "nameId": "RagnarosSubmerge",
+          "name": "Submerge",
+          "shortTooltipId": "RagnarosSubmerge",
+          "fullTooltipId": "RagnarosSubmerge",
+          "icon": "storm_ui_icon_ragnaros_submerge.png",
+          "toggleCooldown": 0.5,
+          "cooldownTooltip": "Cooldown: 90 seconds",
+          "shortTooltip": "Activate to heal and enter Stasis",
+          "fullTooltip": "Ragnaros submerges below, entering Stasis and healing for <c val=\"#TooltipNumbers\">600~~0.04~~</c> Health over <c val=\"#TooltipNumbers\">3</c> seconds.",
+          "abilityType": "Active",
+          "isActive": true,
           "sort": 4
         }
       ]
-    }
+    },
+    "HeroUnits": [
+      {
+        "RagnarosBigRag": {
+          "name": "Ragnaros",
+          "cUnitId": "RagnarosBigRag",
+          "radius": 3.0,
+          "sight": 12.0,
+          "speed": 4.3984,
+          "type": "Ranged",
+          "life": {
+            "lifeAmount": 3996.0,
+            "lifeScale": 0.04,
+            "lifeRegenRate": -222.0,
+            "regenScale": 0.04
+          },
+          "energy": {
+            "energyAmount": 500.0,
+            "type": "Mana",
+            "energyRegenRate": 3.0
+          },
+          "abilities": {
+            "basic": [
+              {
+                "nameId": "RagnarosBigRagMoltenSwing",
+                "name": "Molten Swing",
+                "shortTooltipId": "RagnarosBigRagMoltenSwing",
+                "fullTooltipId": "RagnarosBigRagMoltenSwing",
+                "icon": "storm_ui_icon_ragnaros_moltenswing.png",
+                "cooldownTooltip": "Cooldown: 6 seconds",
+                "shortTooltip": "Stun and damage nearby enemies",
+                "fullTooltip": "Swing Sulfuras in a wide arc, dealing <c val=\"#TooltipNumbers\">161~~0.04~~</c> damage and Stunning enemies for <c val=\"#TooltipNumbers\">1</c> second.<n/><n/>Damage increased by <c val=\"#TooltipNumbers\">25%</c> versus Minions, Mercenaries, and Monsters.",
+                "abilityType": "Q"
+              },
+              {
+                "nameId": "RagnarosBigRagMeteorShower",
+                "name": "Meteor Shower",
+                "shortTooltipId": "RagnarosBigRagMeteorShower",
+                "fullTooltipId": "RagnarosBigRagMeteorShower",
+                "icon": "storm_ui_icon_ragnaros_meteorshower.png",
+                "cooldownTooltip": "Cooldown: 2.5 seconds",
+                "shortTooltip": "Summon a line of meteors",
+                "fullTooltip": "<c val=\"#TooltipNumbers\">Vector Targeting</c><n/>Summon <c val=\"#TooltipNumbers\">3</c> meteors at the target point that fall in the target direction. Each meteor deals <c val=\"#TooltipNumbers\">151~~0.04~~</c> damage and slows enemies by <c val=\"#TooltipNumbers\">25%</c> for <c val=\"#TooltipNumbers\">2</c> seconds.<n/><n/>Damage increased by <c val=\"#TooltipNumbers\">25%</c> versus Minions, Mercenaries, and Monsters.",
+                "abilityType": "W"
+              },
+              {
+                "nameId": "RagnarosBigRagExplosiveRune",
+                "name": "Explosive Rune",
+                "shortTooltipId": "RagnarosBigRagExplosiveRune",
+                "fullTooltipId": "RagnarosBigRagExplosiveRune",
+                "icon": "storm_ui_icon_ragnaros_explosiverune.png",
+                "cooldownTooltip": "Cooldown: 4 seconds",
+                "shortTooltip": "Cause a delayed explosion in a large area",
+                "fullTooltip": "Create a rune that deals <c val=\"#TooltipNumbers\">285~~0.04~~</c> damage to non-Structure enemies after <c val=\"#TooltipNumbers\">1.5</c> seconds.<n/><n/>Damage increased by <c val=\"#TooltipNumbers\">25%</c> versus Minions, Mercenaries, and Monsters.",
+                "abilityType": "E"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
 ```
