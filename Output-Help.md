@@ -10,3 +10,5 @@ As an example, for `Anub'arak`, its short name is `Anubarak`.
 **AttributeId:** Four character identifier.  Can be used to identify hero bans in the replay file.
 
 **Rarity:** Can be used to determine the cost of the hero.
+
+**Ratings:** These are found on the Heroes of the Storm website
