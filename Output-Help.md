@@ -47,3 +47,21 @@ As an example, for `Anub'arak`, its short name is `Anubarak`.
 **Rarity:** Can be used to determine the cost of the hero.
 
 **Ratings:** These are found on the Heroes of the Storm website
+
+**Weapon Period:** The cooldown of the weapon. To get the attacks per second use the following formula:
+```
+1 / period
+```
+Example:
+```
+Ragnaros weapon period is 1.2
+1 / 1.2 = 0.83
+```
+
+**Ability/Talent NameId:** Identifier for abilities and talents in the replay file.
+
+**Ability/Talent AbilityType:** The ability that the ability or talent is associated with. This value should be the same value in the ingame's store collection.
+
+**Ability/Talent IsActive:** Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
+
+**Ability/Talent IsQuest:** Only for talents. If true, the associated AbilityType is a quest.
