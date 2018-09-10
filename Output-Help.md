@@ -60,7 +60,7 @@ Ragnaros weapon period is 1.2
 
 **Ability/Talent - NameId:** Identifier for abilities and talents in the replay file.
 
-**Ability/Talent - AbilityType:** The ability that the ability or talent is associated with. This value should be the same value in the ingame's store collection.
+**Ability/Talent - AbilityType:** The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
 
 **Ability/Talent - IsActive:** Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
 
