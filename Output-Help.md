@@ -55,7 +55,7 @@ As an example, for `Anub'arak`, its short name is `Anubarak`.
 Example:
 ```
 Ragnaros weapon period is 1.2
-1 / 1.2 = 0.83
+1 / 1.2 = 0.83 attacks per second
 ```
 
 **Ability/Talent - NameId:** Identifier for abilities and talents in the replay file.
