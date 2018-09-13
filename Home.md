@@ -14,5 +14,5 @@ Build support: 64455 and higher
 ***
 
 Specific override files:  
-- 66182 (Azmodan/Raynor) (**Note**: currently the same as the default override file)
+- None
 
