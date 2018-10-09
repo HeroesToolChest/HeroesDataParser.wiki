@@ -1,5 +1,7 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
 - [Output Help](../wiki/Output-Help)
-- [Xml Example](../wiki/Xml-Example-Heroes)
-- [Json Example](../wiki/Json-Example-Heroes)
+- Xml Examples
+  - [Hero Data](../wiki/Xml-Example-Heroes)
+- Json Examples
+  - [Hero Data](../wiki/Json-Example-Heroes)
