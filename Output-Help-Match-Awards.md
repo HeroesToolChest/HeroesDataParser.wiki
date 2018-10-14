@@ -6,7 +6,7 @@ This page will provide information about some of the properties in the match awa
 Each match award group starts with the shortname.
 
 ### Id
-Identifier for awards in the replay file.
+Identifier for award in the replay file.
 
 ### Name
 Real name of award.
