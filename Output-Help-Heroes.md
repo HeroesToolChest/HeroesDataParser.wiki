@@ -1,4 +1,4 @@
-This page will provide information about some of the properties in the output files.
+This page will provide information about some of the properties in the hero output file(s).
 
 ## Scale
 For scale values (life, weapon damage, abilities, talents, etc...), it is always a decimal value.  Multiplying it by 100 will give the scaling as a percentage (0.04 as 4%).
