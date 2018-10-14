@@ -6,9 +6,10 @@ Heroes Data Parser is a cross platform (Windows/MacOS/Linux) command line tool t
 - [Output Help](../wiki/Output-Help) - Describes and explains the properties of the output
 - Xml Examples
   - [Hero Data](../wiki/Xml-Example-Heroes)
+  - [Match Award Data](../wiki/Xml-Example-Match-Awards)
 - Json Examples
   - [Hero Data](../wiki/Json-Example-Heroes)
-
+  - [Match Award Data](../wiki/Json-Example-Match-Awards)
 ***
 
 Build support: 64455 and higher
