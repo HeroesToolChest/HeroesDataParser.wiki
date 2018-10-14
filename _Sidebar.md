@@ -3,5 +3,6 @@
 - [Output Help](../wiki/Output-Help)
 - Xml Examples
   - [Hero Data](../wiki/Xml-Example-Heroes)
+  - [Match Award Data](../wiki/Xml-Example-Match-Awards)
 - Json Examples
-  - [Hero Data](../wiki/Json-Example-Heroes)
+  - [Match Award Data](../wiki/Json-Example-Match-Awards)
