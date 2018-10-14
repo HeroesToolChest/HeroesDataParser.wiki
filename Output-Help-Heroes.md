@@ -35,20 +35,31 @@ Mana Regeneration: 3.1952 ≈ 3.20
 ```
 
 ## Other Properties
-**Hero short name:** Each hero group starts with the hero's short name, not their "real" name. The short name is usually the hero's "real" name without punctuation or spaces. Majority of the time it's the same as their "real" name.  
+### Hero short name
+Each hero group starts with the hero's short name, not their "real" name. The short name is usually the hero's "real" name without punctuation or spaces. Majority of the time it's the same as their "real" name.
+
 As an example, for `Anub'arak`, its short name is `Anubarak`.
 
-**Name:** The hero's real name.
+### Name
+The hero's real name.
 
-**CUnitId:** Always has the "Hero" prefix. Can be used to identify the heroes in the replay files as the hero's real names are localized.
+### CHeroId
+Identifier for draft data in the replay file.
 
-**AttributeId:** Four character identifier.  Can be used to identify hero bans in the replay file.
+### CUnitId
+Always has the "Hero" prefix. Can be used to identify the heroes in the replay files as the hero's real names are localized.
 
-**Rarity:** Can be used to determine the cost of the hero.
+### AttributeId
+Four character identifier.  Identifier for bans in the replay file.
 
-**Ratings:** These are found on the Heroes of the Storm website
+### Rarity
+Can be used to determine the cost of the hero.
 
-**Weapon Period:** The cooldown of the weapon. To get the attacks per second use the following formula:
+### Ratings
+These are found on the Heroes of the Storm website
+
+### Weapon Period
+The cooldown of the weapon. To get the attacks per second use the following formula:
 ```
 1 / period
 ```
@@ -58,10 +69,14 @@ Ragnaros weapon period is 1.2
 1 / 1.2 = 0.83 attacks per second
 ```
 
-**Ability/Talent - NameId:** Identifier for abilities and talents in the replay file.
+### Ability/Talent - NameId
+Identifier for abilities and talents in the replay file.
 
-**Ability/Talent - AbilityType:** The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
+### Ability/Talent - AbilityType
+The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
 
-**Ability/Talent - IsActive:** Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
+### Ability/Talent - IsActive
+Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
 
-**Ability/Talent - IsQuest:** Only for talents. If true, the associated AbilityType is a quest.
+### Ability/Talent - IsQuest
+Only for talents. If true, the associated AbilityType is a quest.
