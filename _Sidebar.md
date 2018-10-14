@@ -1,6 +1,8 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
-- [Output Help](../wiki/Output-Help)
+- Output Help
+  - [Hero Output](../wiki/Output-Help-Heroes)
+  - [Match Award Output](../wiki/Output-Help-Match-Awards)
 - Xml Examples
   - [Hero Data](../wiki/Xml-Example-Heroes)
   - [Match Award Data](../wiki/Xml-Example-Match-Awards)
