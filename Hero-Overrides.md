@@ -8,7 +8,7 @@ The file(s) can be found in the `HeroOverridesXml` folder.
 **Note**: Each override file (below) describes the difference from the **previous** override file.
 
 ### Contents
-[HeroOverrides_69264.xml](/wiki/Hero-Overrides#herooverrides_69264xml)
+[HeroOverrides_69264.xml](../Hero-Overrides#herooverrides_69264xml)
 
 ### HeroOverrides_69264.xml
 **From**: Default
