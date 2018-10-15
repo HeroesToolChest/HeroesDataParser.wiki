@@ -18,7 +18,3 @@ Heroes Data Parser is a cross platform (Windows/MacOS/Linux) command line tool t
 Build support: 64455 and higher
 
 ***
-
-Specific override files:  
-- None
-
