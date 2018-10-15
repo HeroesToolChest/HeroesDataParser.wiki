@@ -15,6 +15,8 @@ The file(s) can be found in the `HeroOverridesXml` folder.
 ***
 
 ### HeroOverrides_69264.xml
+**Notes**: Default and _69264 can be used interchangeably. This includes PTR builds _69099 and _69228.
+
 **From**: Default
 
 **Removed**:
@@ -23,4 +25,3 @@ The file(s) can be found in the `HeroOverridesXml` folder.
 <Ability id="SamuroIllusionMaster" button="SamuroAdvancingStrikes" add="true" /> 
 ```
 
-**Notes**: Default and _69264 can be used interchangeably. This includes PTR builds _69099 and _69228.
