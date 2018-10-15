@@ -3,6 +3,7 @@ Heroes Data Parser is a cross platform (Windows/MacOS/Linux) command line tool t
 ## Contents
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
+- [Hero Overrides](../wiki/Hero-Overrides#herooverrides_69264xml) - Information of the hero override files
 - Output Help - Describes and explains the properties of the output
   - [Hero Output](../wiki/Output-Help-Heroes)
   - [Match Award Output](../wiki/Output-Help-Match-Awards)
