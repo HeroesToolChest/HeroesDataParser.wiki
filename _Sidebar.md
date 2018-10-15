@@ -1,5 +1,6 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
+- [Hero Overrides](../wiki/Hero-Overrides#herooverrides_69264xml)
 - Output Help
   - [Hero Output](../wiki/Output-Help-Heroes)
   - [Match Award Output](../wiki/Output-Help-Match-Awards)
