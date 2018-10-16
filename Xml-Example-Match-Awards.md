@@ -12,7 +12,7 @@ Replay version: 2.38.3.69264
     <ScoreScreenIcon>storm_ui_scorescreen_mvp_bulwark_%team%.png</ScoreScreenIcon>
     <Description>High Efficient Damage Soaked</Description>
   </Bulwark>
-  <Cannoneer id="MostAltarDamageDone" name="Cannoneer" tag="AwAD">
+  <Cannoneer id="MostAltarDamage" name="Cannoneer" tag="AwAD">
     <MVPScreenIcon>storm_ui_mvp_cannoneer_%color%.png</MVPScreenIcon>
     <ScoreScreenIcon>storm_ui_scorescreen_mvp_cannoneer_%team%.png</ScoreScreenIcon>
     <Description>High Core Damage Done</Description>
