@@ -15,7 +15,7 @@ The file(s) can be found in the `HeroOverridesXml` folder.
 ***
 
 ### HeroOverrides_69264.xml
-**Notes**: Default and _69264 can be used interchangeably. This includes PTR builds _69099 and _69228.
+**Notes**: Default and 69264 can be used interchangeably. This includes PTR builds 69099 and 69228.
 
 **From**: Default
 
