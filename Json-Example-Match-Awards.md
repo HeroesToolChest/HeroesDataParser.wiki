@@ -18,7 +18,7 @@ Replay version: 2.38.3.69264
     "description": "High Efficient Damage Soaked"
   },
   "Cannoneer": {
-    "id": "MostAltarDamageDone",
+    "id": "MostAltarDamage",
     "name": "Cannoneer",
     "tag": "AwAD",
     "mvpScreenIcon": "storm_ui_mvp_cannoneer_%color%.png",
