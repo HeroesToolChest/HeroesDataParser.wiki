@@ -1,4 +1,4 @@
-Replay version: 2.36.0.67143
+Replay version: 2.40.0.70200
 ```
 "Ragnaros": {
     "name": "Ragnaros",
@@ -14,7 +14,7 @@ Replay version: 2.36.0.67143
     "sight": 12.0,
     "speed": 4.3984,
     "type": "Melee",
-    "rarity": "Legendary",
+    "rarity": "Epic",
     "description": "A Bruiser that can nullify enemy pushes against his Forts and Keeps.",
     "portraits": {
       "heroSelect": "storm_ui_ingame_heroselect_btn_ragnaros.png",
@@ -24,15 +24,15 @@ Replay version: 2.36.0.67143
       "target": "ui_targetportrait_hero_ragnaros.png"
     },
     "life": {
-      "lifeAmount": 2000.0,
-      "lifeScale": 0.04,
-      "lifeRegenRate": 4.168,
+      "amount": 2000.0,
+      "scale": 0.04,
+      "regenRate": 4.168,
       "regenScale": 0.04
     },
     "energy": {
-      "energyAmount": 500.0,
+      "amount": 500.0,
       "type": "Mana",
-      "energyRegenRate": 3.0
+      "regenRate": 3.0
     },
     "roles": [
       "Assassin"
@@ -150,6 +150,7 @@ Replay version: 2.36.0.67143
           "fullTooltip": "<img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Quest:</c> Every time Empower Sulfuras kills a Minion, its damage is increased by <c val=\"#TooltipNumbers\">1</c>, up to <c val=\"#TooltipNumbers\">30</c>.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Reward:</c> After killing <c val=\"#TooltipNumbers\">30</c> Minions, increase its damage by an additional <c val=\"#TooltipNumbers\">90</c>.",
           "abilityType": "Q",
           "isQuest": true,
+          "abilityTalentLinkId": "RagnarosEmpowerSulfuras",
           "sort": 1
         },
         {
@@ -162,6 +163,7 @@ Replay version: 2.36.0.67143
           "fullTooltip": "Each time an enemy is hit by the same Living Meteor, they take <c val=\"#TooltipNumbers\">3%</c> increased damage from it.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Quest:</c> Hit <c val=\"#TooltipNumbers\">75</c> Heroes with Living Meteor.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"#TooltipQuest\">Reward:</c> After hitting <c val=\"#TooltipNumbers\">75</c> Heroes with Living Meteor, its duration is increased to <c val=\"#TooltipNumbers\">2.25</c> seconds, and it can be reactivated to change its direction once per use.",
           "abilityType": "W",
           "isQuest": true,
+          "abilityTalentLinkId": "RagnarosLivingMeteor",
           "sort": 2
         },
         {
@@ -173,6 +175,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Increase Blast Wave damage, radius",
           "fullTooltip": "Increase Blast Wave's damage by <c val=\"#TooltipNumbers\">75%</c> and its radius by <c val=\"#TooltipNumbers\">15%</c>.",
           "abilityType": "E",
+          "abilityTalentLinkId": "RagnarosBlastWave",
           "sort": 3
         }
       ],
@@ -186,6 +189,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Living Meteor grants Spell Armor",
           "fullTooltip": "When Living Meteor hits an enemy Hero, gain a charge of Spell Armor, reducing damage from the next enemy ability by <c val=\"#TooltipNumbers\">50%</c>.<n/><n/>Stores up to <c val=\"#TooltipNumbers\">2</c> charges.",
           "abilityType": "W",
+          "abilityTalentLinkId": "RagnarosLivingMeteor",
           "sort": 1
         },
         {
@@ -197,6 +201,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Blast Wave slows enemies",
           "fullTooltip": "Blast Wave slows enemies hit by <c val=\"#TooltipNumbers\">40%</c> for <c val=\"#TooltipNumbers\">2</c> seconds.",
           "abilityType": "E",
+          "abilityTalentLinkId": "RagnarosBlastWave",
           "sort": 2
         },
         {
@@ -224,6 +229,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Reduce Empower Sulfuras cooldown",
           "fullTooltip": "If Empower Sulfuras hits at least <c val=\"#TooltipNumbers\">2</c> enemy Heroes, it restores <c val=\"#TooltipNumbers\">10</c> Mana and its cooldown is reduced by <c val=\"#TooltipNumbers\">2</c> seconds.",
           "abilityType": "Q",
+          "abilityTalentLinkId": "RagnarosEmpowerSulfuras",
           "sort": 1
         },
         {
@@ -235,6 +241,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "After hitting Heroes, next Living Meteor deals increased damage",
           "fullTooltip": "Each enemy Hero hit by Living Meteor increases the damage of the next Living Meteor by <c val=\"#TooltipNumbers\">20%</c>, up to a maximum of <c val=\"#TooltipNumbers\">100%</c>.",
           "abilityType": "W",
+          "abilityTalentLinkId": "RagnarosLivingMeteor",
           "sort": 2
         },
         {
@@ -262,6 +269,7 @@ Replay version: 2.36.0.67143
           "fullTooltip": "Hurl Sulfuras at the target area, landing after <c val=\"#TooltipNumbers\">0.75</c> seconds, dealing <c val=\"#TooltipNumbers\">198~~0.04~~</c> damage. Enemies in the center take <c val=\"#TooltipNumbers\">594~~0.04~~</c> damage instead and are Stunned for <c val=\"#TooltipNumbers\">0.5</c> seconds.",
           "abilityType": "Heroic",
           "isActive": true,
+          "abilityTalentLinkId": "RagnarosSulfurasSmash",
           "sort": 1
         },
         {
@@ -283,6 +291,7 @@ Replay version: 2.36.0.67143
           "fullTooltip": "Release a wave of lava from Ragnaros's Core that travels down the targeted lane, dealing <c val=\"#TooltipNumbers\">240~~0.04~~</c> damage per second to non-Structure enemies in its path and instantly killing enemy Minions. Damage increased by <c val=\"#TooltipNumbers\">100%</c> versus Heroes.",
           "abilityType": "Heroic",
           "isActive": true,
+          "abilityTalentLinkId": "RagnarosLavaWaveTargetPoint",
           "sort": 2
         }
       ],
@@ -296,6 +305,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Empower Sulfuras healing increased",
           "fullTooltip": "Empower Sulfuras heals for an additional <c val=\"#TooltipNumbers\">40%</c> of damage dealt to Heroes over <c val=\"#TooltipNumbers\">2</c> seconds.",
           "abilityType": "Q",
+          "abilityTalentLinkId": "RagnarosEmpowerSulfuras",
           "sort": 1
         },
         {
@@ -307,6 +317,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Blast Wave damage gives Shields",
           "fullTooltip": "When Blast Wave damages an enemy Hero, gain a Shield equal to <c val=\"#TooltipNumbers\">100%</c> of the damage dealt for <c val=\"#TooltipNumbers\">3</c> seconds.",
           "abilityType": "E",
+          "abilityTalentLinkId": "RagnarosBlastWave",
           "sort": 2
         },
         {
@@ -331,6 +342,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Empower Sulfuras deals extra damage to Heroes",
           "fullTooltip": "Empower Sulfuras burns enemy Heroes for <c val=\"#TooltipNumbers\">9%</c> of their maximum Health over <c val=\"#TooltipNumbers\">3</c> seconds. This additional damage does not heal Ragnaros.",
           "abilityType": "Q",
+          "abilityTalentLinkId": "RagnarosEmpowerSulfuras",
           "sort": 1
         },
         {
@@ -342,6 +354,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Living Meteor explodes at the end of its path",
           "fullTooltip": "Living Meteor explodes at the end of its path, dealing <c val=\"#TooltipNumbers\">220~~0.04~~</c> damage to all nearby enemies.",
           "abilityType": "W",
+          "abilityTalentLinkId": "RagnarosLivingMeteor",
           "sort": 2
         },
         {
@@ -353,6 +366,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "A second Blast Wave is created after the first",
           "fullTooltip": "After Blast Wave explodes, another Blast Wave is created on Ragnaros.",
           "abilityType": "E",
+          "abilityTalentLinkId": "RagnarosBlastWave",
           "sort": 3
         }
       ],
@@ -366,6 +380,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Sulfuras Smash slows enemies, stuns longer",
           "fullTooltip": "Sulfuras Smash slows enemies by <c val=\"#TooltipNumbers\">50%</c> for <c val=\"#TooltipNumbers\">2</c> seconds, and enemies in the center are stunned for an additional <c val=\"#TooltipNumbers\">0.5</c> seconds.",
           "abilityType": "Heroic",
+          "abilityTalentLinkId": "RagnarosSulfurasSmash",
           "sort": 1
         },
         {
@@ -377,6 +392,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Lava Wave has two charges",
           "fullTooltip": "Lava Wave gains an additional charge and its cooldown is reduced by <c val=\"#TooltipNumbers\">30</c> seconds.",
           "abilityType": "Heroic",
+          "abilityTalentLinkId": "RagnarosLavaWaveTargetPoint",
           "sort": 2
         },
         {
@@ -388,6 +404,7 @@ Replay version: 2.36.0.67143
           "shortTooltip": "Enhances Molten Core Health, cooldown, damage",
           "fullTooltip": "Molten Core has <c val=\"#TooltipNumbers\">25%</c> increased Health and Damage, and its cooldown is reduced by <c val=\"#TooltipNumbers\">50</c> seconds.",
           "abilityType": "Trait",
+          "abilityTalentLinkId": "RagnarosMoltenCore",
           "sort": 3
         },
         {
@@ -416,15 +433,15 @@ Replay version: 2.36.0.67143
           "speed": 4.3984,
           "type": "Ranged",
           "life": {
-            "lifeAmount": 3996.0,
-            "lifeScale": 0.04,
-            "lifeRegenRate": -222.0,
+            "amount": 3996.0,
+            "scale": 0.04,
+            "regenRate": -222.0,
             "regenScale": 0.04
           },
           "energy": {
-            "energyAmount": 500.0,
+            "amount": 500.0,
             "type": "Mana",
-            "energyRegenRate": 3.0
+            "regenRate": 3.0
           },
           "abilities": {
             "basic": [
