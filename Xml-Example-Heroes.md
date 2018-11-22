@@ -1,21 +1,21 @@
-Replay version: 2.36.0.67143
+Replay version: 2.40.0.70200
 ```
-<Ragnaros name="Ragnaros" cHeroId="Ragnaros" cUnitId="HeroRagnaros" attributeId="Ragn" difficulty="Medium" franchise="Warcraft" gender="Male" innerRadius="1" radius="1.125" releaseDate="2016-12-14" sight="12" speed="4.3984" type="Melee" rarity="Legendary">
+<Ragnaros name="Ragnaros" cHeroId="Ragnaros" cUnitId="HeroRagnaros" attributeId="Ragn" difficulty="Medium" franchise="Warcraft" gender="Male" innerRadius="1" radius="1.125" releaseDate="2016-12-14" sight="12" speed="4.3984" type="Melee" rarity="Epic">
     <Description>A Bruiser that can nullify enemy pushes against his Forts and Keeps.</Description>
     <Portraits>
       <HeroSelect>storm_ui_ingame_heroselect_btn_ragnaros.png</HeroSelect>
-      <Loaderboard>storm_ui_ingame_hero_leaderboard_ragnaros.png</Loaderboard>
+      <Leaderboard>storm_ui_ingame_hero_leaderboard_ragnaros.png</Leaderboard>
       <Loading>storm_ui_ingame_hero_loadingscreen_ragnaros.png</Loading>
       <PartyFrame>storm_ui_ingame_partypanel_btn_ragnaros.png</PartyFrame>
       <Target>ui_targetportrait_hero_ragnaros.png</Target>
     </Portraits>
     <Life>
-      <LifeAmount scale="0.04">2000</LifeAmount>
-      <LifeRegenRate scale="0.04">4.168</LifeRegenRate>
+      <Amount scale="0.04">2000</Amount>
+      <RegenRate scale="0.04">4.168</RegenRate>
     </Life>
     <Energy>
-      <EnergyAmount type="Mana">500</EnergyAmount>
-      <EnergyRegenRate>3</EnergyRegenRate>
+      <Amount type="Mana">500</Amount>
+      <RegenRate>3</RegenRate>
     </Energy>
     <Roles>
       <Role>Assassin</Role>
@@ -82,16 +82,19 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_empowersulfuras.png</Icon>
           <ShortTooltip>&lt;c val="#TooltipQuest"&gt;Quest:&lt;/c&gt; Kill Minions with Empower Sulfuras to increase its damage</ShortTooltip>
           <FullTooltip>&lt;img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/&gt;&lt;c val="#TooltipQuest"&gt;Quest:&lt;/c&gt; Every time Empower Sulfuras kills a Minion, its damage is increased by &lt;c val="#TooltipNumbers"&gt;1&lt;/c&gt;, up to &lt;c val="#TooltipNumbers"&gt;30&lt;/c&gt;.&lt;n/&gt;&lt;n/&gt;&lt;img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/&gt;&lt;c val="#TooltipQuest"&gt;Reward:&lt;/c&gt; After killing &lt;c val="#TooltipNumbers"&gt;30&lt;/c&gt; Minions, increase its damage by an additional &lt;c val="#TooltipNumbers"&gt;90&lt;/c&gt;.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosEmpowerSulfuras</AbilityTalentLinkId>
         </RagnarosEmpowerSulfurasSulfurasHungers>
         <RagnarosLivingMeteorShiftingMeteor name="Shifting Meteor" shortTooltipId="RagnarosLivingMeteorShiftingMeteor" fullTooltipId="RagnarosLivingMeteorShiftingMeteor" abilityType="W" isQuest="true" sort="2">
           <Icon>storm_ui_icon_ragnaros_livingmeteor.png</Icon>
           <ShortTooltip>&lt;c val="#TooltipQuest"&gt;Quest:&lt;/c&gt; Hit Heroes to empower Living Meteor</ShortTooltip>
           <FullTooltip>Each time an enemy is hit by the same Living Meteor, they take &lt;c val="#TooltipNumbers"&gt;3%&lt;/c&gt; increased damage from it.&lt;n/&gt;&lt;n/&gt;&lt;img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/&gt;&lt;c val="#TooltipQuest"&gt;Quest:&lt;/c&gt; Hit &lt;c val="#TooltipNumbers"&gt;75&lt;/c&gt; Heroes with Living Meteor.&lt;n/&gt;&lt;n/&gt;&lt;img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/&gt;&lt;c val="#TooltipQuest"&gt;Reward:&lt;/c&gt; After hitting &lt;c val="#TooltipNumbers"&gt;75&lt;/c&gt; Heroes with Living Meteor, its duration is increased to &lt;c val="#TooltipNumbers"&gt;2.25&lt;/c&gt; seconds, and it can be reactivated to change its direction once per use.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLivingMeteor</AbilityTalentLinkId>
         </RagnarosLivingMeteorShiftingMeteor>
         <RagnarosBlastWaveEngulfingFlame name="Engulfing Flame" shortTooltipId="RagnarosBlastWaveEngulfingFlame" fullTooltipId="RagnarosBlastWaveEngulfingFlame" abilityType="E" sort="3">
           <Icon>storm_ui_icon_ragnaros_blastwave.png</Icon>
           <ShortTooltip>Increase Blast Wave damage, radius</ShortTooltip>
           <FullTooltip>Increase Blast Wave's damage by &lt;c val="#TooltipNumbers"&gt;75%&lt;/c&gt; and its radius by &lt;c val="#TooltipNumbers"&gt;15%&lt;/c&gt;.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosBlastWave</AbilityTalentLinkId>
         </RagnarosBlastWaveEngulfingFlame>
       </Level1>
       <Level4>
@@ -99,11 +102,13 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_livingmeteor.png</Icon>
           <ShortTooltip>Living Meteor grants Spell Armor</ShortTooltip>
           <FullTooltip>When Living Meteor hits an enemy Hero, gain a charge of Spell Armor, reducing damage from the next enemy ability by &lt;c val="#TooltipNumbers"&gt;50%&lt;/c&gt;.&lt;n/&gt;&lt;n/&gt;Stores up to &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; charges.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLivingMeteor</AbilityTalentLinkId>
         </RagnarosLivingMeteorFireWard>
         <RagnarosBlastWaveSlowBurn name="Slow Burn" shortTooltipId="RagnarosBlastWaveSlowBurn" fullTooltipId="RagnarosBlastWaveSlowBurn" abilityType="E" sort="2">
           <Icon>storm_ui_icon_ragnaros_blastwave.png</Icon>
           <ShortTooltip>Blast Wave slows enemies</ShortTooltip>
           <FullTooltip>Blast Wave slows enemies hit by &lt;c val="#TooltipNumbers"&gt;40%&lt;/c&gt; for &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosBlastWave</AbilityTalentLinkId>
         </RagnarosBlastWaveSlowBurn>
         <RagnarosCatchingFire name="Catching Fire" shortTooltipId="RagnarosCatchingFireTalent" fullTooltipId="RagnarosCatchingFireTalent" abilityType="Active" isActive="true" isQuest="true" sort="3">
           <Icon>storm_ui_icon_ragnaros_catchingfire.png</Icon>
@@ -117,11 +122,13 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_empowersulfuras.png</Icon>
           <ShortTooltip>Reduce Empower Sulfuras cooldown</ShortTooltip>
           <FullTooltip>If Empower Sulfuras hits at least &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; enemy Heroes, it restores &lt;c val="#TooltipNumbers"&gt;10&lt;/c&gt; Mana and its cooldown is reduced by &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosEmpowerSulfuras</AbilityTalentLinkId>
         </RagnarosEmpowerSulfurasHandOfRagnaros>
         <RagnarosLivingMeteorMoltenPower name="Molten Power" shortTooltipId="RagnarosLivingMeteorMoltenPower" fullTooltipId="RagnarosLivingMeteorMoltenPower" abilityType="W" sort="2">
           <Icon>storm_ui_icon_ragnaros_livingmeteor.png</Icon>
           <ShortTooltip>After hitting Heroes, next Living Meteor deals increased damage</ShortTooltip>
           <FullTooltip>Each enemy Hero hit by Living Meteor increases the damage of the next Living Meteor by &lt;c val="#TooltipNumbers"&gt;20%&lt;/c&gt;, up to a maximum of &lt;c val="#TooltipNumbers"&gt;100%&lt;/c&gt;.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLivingMeteor</AbilityTalentLinkId>
         </RagnarosLivingMeteorMoltenPower>
         <RagnarosBlisteringAttacks name="Blistering Attacks" shortTooltipId="RagnarosBlisteringAttacks" fullTooltipId="RagnarosBlisteringAttacks" abilityType="Passive" sort="3">
           <Icon>storm_ui_icon_talent_autoattack_damage.png</Icon>
@@ -136,6 +143,7 @@ Replay version: 2.36.0.67143
           <CooldownTooltip>Cooldown: 80 seconds</CooldownTooltip>
           <ShortTooltip>Damage and Stun enemies in an area</ShortTooltip>
           <FullTooltip>Hurl Sulfuras at the target area, landing after &lt;c val="#TooltipNumbers"&gt;0.75&lt;/c&gt; seconds, dealing &lt;c val="#TooltipNumbers"&gt;198~~0.04~~&lt;/c&gt; damage. Enemies in the center take &lt;c val="#TooltipNumbers"&gt;594~~0.04~~&lt;/c&gt; damage instead and are Stunned for &lt;c val="#TooltipNumbers"&gt;0.5&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosSulfurasSmash</AbilityTalentLinkId>
         </RagnarosSulfurasSmash>
         <RagnarosLavaWave name="Lava Wave" shortTooltipId="RagnarosLavaWaveTargetPoint" fullTooltipId="RagnarosLavaWaveTargetPoint" abilityType="Heroic" isActive="true" sort="2">
           <Icon>storm_ui_icon_ragnaros_lavawave.png</Icon>
@@ -144,6 +152,7 @@ Replay version: 2.36.0.67143
           <CooldownTooltip>Cooldown: 120 seconds</CooldownTooltip>
           <ShortTooltip>Send a wave of lava down a lane</ShortTooltip>
           <FullTooltip>Release a wave of lava from Ragnaros's Core that travels down the targeted lane, dealing &lt;c val="#TooltipNumbers"&gt;240~~0.04~~&lt;/c&gt; damage per second to non-Structure enemies in its path and instantly killing enemy Minions. Damage increased by &lt;c val="#TooltipNumbers"&gt;100%&lt;/c&gt; versus Heroes.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLavaWaveTargetPoint</AbilityTalentLinkId>
         </RagnarosLavaWave>
       </Level10>
       <Level13>
@@ -151,11 +160,13 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_empowersulfuras.png</Icon>
           <ShortTooltip>Empower Sulfuras healing increased</ShortTooltip>
           <FullTooltip>Empower Sulfuras heals for an additional &lt;c val="#TooltipNumbers"&gt;40%&lt;/c&gt; of damage dealt to Heroes over &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosEmpowerSulfuras</AbilityTalentLinkId>
         </RagnarosEmpowerSulfurasCauterizeWounds>
         <RagnarosBlastWaveTemperedFlame name="Tempered Flame" shortTooltipId="RagnarosBlastWaveTemperedFlame" fullTooltipId="RagnarosBlastWaveTemperedFlame" abilityType="E" sort="2">
           <Icon>storm_ui_icon_ragnaros_blastwave.png</Icon>
           <ShortTooltip>Blast Wave damage gives Shields</ShortTooltip>
           <FullTooltip>When Blast Wave damages an enemy Hero, gain a Shield equal to &lt;c val="#TooltipNumbers"&gt;100%&lt;/c&gt; of the damage dealt for &lt;c val="#TooltipNumbers"&gt;3&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosBlastWave</AbilityTalentLinkId>
         </RagnarosBlastWaveTemperedFlame>
         <RagnarosResilientFlame name="Resilient Flame" shortTooltipId="RagnarosResilientFlame" fullTooltipId="RagnarosResilientFlame" abilityType="Passive" sort="3">
           <Icon>storm_ui_icon_Talent_Resistance.png</Icon>
@@ -168,16 +179,19 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_empowersulfuras.png</Icon>
           <ShortTooltip>Empower Sulfuras deals extra damage to Heroes</ShortTooltip>
           <FullTooltip>Empower Sulfuras burns enemy Heroes for &lt;c val="#TooltipNumbers"&gt;9%&lt;/c&gt; of their maximum Health over &lt;c val="#TooltipNumbers"&gt;3&lt;/c&gt; seconds. This additional damage does not heal Ragnaros.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosEmpowerSulfuras</AbilityTalentLinkId>
         </RagnarosEmpowerSulfurasGiantScorcher>
         <RagnarosLivingMeteorMeteorBomb name="Meteor Bomb" shortTooltipId="RagnarosLivingMeteorMeteorBomb" fullTooltipId="RagnarosLivingMeteorMeteorBomb" abilityType="W" sort="2">
           <Icon>storm_ui_icon_ragnaros_livingmeteor.png</Icon>
           <ShortTooltip>Living Meteor explodes at the end of its path</ShortTooltip>
           <FullTooltip>Living Meteor explodes at the end of its path, dealing &lt;c val="#TooltipNumbers"&gt;220~~0.04~~&lt;/c&gt; damage to all nearby enemies.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLivingMeteor</AbilityTalentLinkId>
         </RagnarosLivingMeteorMeteorBomb>
         <RagnarosBlastWaveBlastEcho name="Blast Echo" shortTooltipId="RagnarosBlastWaveBlastEcho" fullTooltipId="RagnarosBlastWaveBlastEcho" abilityType="E" sort="3">
           <Icon>storm_ui_icon_ragnaros_blastwave.png</Icon>
           <ShortTooltip>A second Blast Wave is created after the first</ShortTooltip>
           <FullTooltip>After Blast Wave explodes, another Blast Wave is created on Ragnaros.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosBlastWave</AbilityTalentLinkId>
         </RagnarosBlastWaveBlastEcho>
       </Level16>
       <Level20>
@@ -185,16 +199,19 @@ Replay version: 2.36.0.67143
           <Icon>storm_ui_icon_ragnaros_sulfurassmash.png</Icon>
           <ShortTooltip>Sulfuras Smash slows enemies, stuns longer</ShortTooltip>
           <FullTooltip>Sulfuras Smash slows enemies by &lt;c val="#TooltipNumbers"&gt;50%&lt;/c&gt; for &lt;c val="#TooltipNumbers"&gt;2&lt;/c&gt; seconds, and enemies in the center are stunned for an additional &lt;c val="#TooltipNumbers"&gt;0.5&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosSulfurasSmash</AbilityTalentLinkId>
         </RagnarosSulfurasSmashFlamesOfSulfuron>
         <RagnarosLavaWaveLavaSurge name="Lava Surge" shortTooltipId="RagnarosLavaWaveLavaSurge" fullTooltipId="RagnarosLavaWaveLavaSurge" abilityType="Heroic" sort="2">
           <Icon>storm_ui_icon_ragnaros_lavawave.png</Icon>
           <ShortTooltip>Lava Wave has two charges</ShortTooltip>
           <FullTooltip>Lava Wave gains an additional charge and its cooldown is reduced by &lt;c val="#TooltipNumbers"&gt;30&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosLavaWaveTargetPoint</AbilityTalentLinkId>
         </RagnarosLavaWaveLavaSurge>
         <RagnarosMoltenCoreHeroicDifficulty name="Heroic Difficulty" shortTooltipId="RagnarosMoltenCoreHeroicDifficulty" fullTooltipId="RagnarosMoltenCoreHeroicDifficulty" abilityType="Trait" sort="3">
           <Icon>storm_ui_icon_ragnaros_moltencore.png</Icon>
           <ShortTooltip>Enhances Molten Core Health, cooldown, damage</ShortTooltip>
           <FullTooltip>Molten Core has &lt;c val="#TooltipNumbers"&gt;25%&lt;/c&gt; increased Health and Damage, and its cooldown is reduced by &lt;c val="#TooltipNumbers"&gt;50&lt;/c&gt; seconds.</FullTooltip>
+          <AbilityTalentLinkId>RagnarosMoltenCore</AbilityTalentLinkId>
         </RagnarosMoltenCoreHeroicDifficulty>
         <RagnarosSubmerge name="Submerge" shortTooltipId="RagnarosSubmerge" fullTooltipId="RagnarosSubmerge" abilityType="Active" isActive="true" sort="4">
           <Icon>storm_ui_icon_ragnaros_submerge.png</Icon>
@@ -209,12 +226,12 @@ Replay version: 2.36.0.67143
       <RagnarosBigRag>
         <RagnarosBigRag name="Ragnaros" cUnitId="RagnarosBigRag" radius="3" sight="12" speed="4.3984" type="Ranged">
           <Life>
-            <LifeAmount scale="0.04">3996</LifeAmount>
-            <LifeRegenRate scale="0.04">-222</LifeRegenRate>
+            <Amount scale="0.04">3996</Amount>
+            <RegenRate scale="0.04">-222</RegenRate>
           </Life>
           <Energy>
-            <EnergyAmount type="Mana">500</EnergyAmount>
-            <EnergyRegenRate>3</EnergyRegenRate>
+            <Amount type="Mana">500</Amount>
+            <RegenRate>3</RegenRate>
           </Energy>
           <Abilities>
             <Basic>
