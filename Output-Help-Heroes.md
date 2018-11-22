@@ -75,8 +75,12 @@ Identifier for abilities and talents in the replay file.
 ### Ability/Talent - AbilityType
 The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
 
-### Ability/Talent - IsActive
+### Talent - IsActive
 Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
 
-### Ability/Talent - IsQuest
+### Talent - IsQuest
 Only for talents. If true, the associated AbilityType is a quest.
+
+
+### Talent - AbilityTalentLinkId
+Only for talents. The ability or talent name id that the talent affects or upgrades.
