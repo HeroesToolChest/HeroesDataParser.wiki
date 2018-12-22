@@ -82,5 +82,5 @@ Only for talents.  If true, the associated AbilityType is activable (requires a 
 Only for talents. If true, the associated AbilityType is a quest.
 
 
-### Talent - AbilityTalentLinkId
-Only for talents. The ability or talent name id that the talent affects or upgrades.
+### Talent - AbilityTalentLinkIds
+Only for talents. Ability and talent name ids that the talent affects or upgrades.
