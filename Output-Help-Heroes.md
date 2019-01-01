@@ -83,4 +83,4 @@ Only for talents. If true, the associated AbilityType is a quest.
 
 
 ### Talent - AbilityTalentLinkIds
-Only for talents. Ability and talent name ids that the talent affects or upgrades.
+Only for talents. Ability and talent name ids that the talent affects or upgrades.  These are the ability tooltip talent expanders for abilities.  It's when you hover over an ability and it shows the talent name in yellow text.
