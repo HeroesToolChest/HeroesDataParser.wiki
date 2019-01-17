@@ -1,9 +1,17 @@
-Replay version: 2.41.2.71138
+Replay version: 2.42.0.71449
 ```
-  <Ragnaros name="Ragnaros" cHeroId="Ragnaros" cUnitId="HeroRagnaros" attributeId="Ragn" difficulty="Medium" franchise="Warcraft" gender="Male" innerRadius="0.875" radius="1" releaseDate="2016-12-14" sight="12" speed="4.3984" type="Melee" rarity="Epic">
+  <Ragnaros name="Ragnaros" cHeroId="Ragnaros" cUnitId="HeroRagnaros" attributeId="Ragn" difficulty="Medium" franchise="Warcraft" gender="Male" title="The Firelord" innerRadius="0.875" radius="1" releaseDate="2016-12-14" sight="12" speed="4.3984" type="Melee" rarity="Epic">
     <MountLinkId>SummonMount</MountLinkId>
-    <HearthLinkId>PortBackToBase</HearthLinkId>
+    <HearthLinkId>Hearthstone</HearthLinkId>
+    <SearchText>Ragnaros Firelord Molten Core MC Elemental WoW World of Warcraft Cataclysm Hearthstone HS</SearchText>
     <Description>A Bruiser that can nullify enemy pushes against his Forts and Keeps.</Description>
+    <Descriptors>
+      <Descriptor>EnergyImportant</Descriptor>
+      <Descriptor>Escaper</Descriptor>
+      <Descriptor>Overconfident</Descriptor>
+      <Descriptor>RoleCaster</Descriptor>
+      <Descriptor>WaveClearer</Descriptor>
+    </Descriptors>
     <Portraits>
       <HeroSelect>storm_ui_ingame_heroselect_btn_ragnaros.png</HeroSelect>
       <Leaderboard>storm_ui_ingame_hero_leaderboard_ragnaros.png</Leaderboard>
