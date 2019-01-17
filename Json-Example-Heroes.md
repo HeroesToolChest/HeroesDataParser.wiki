@@ -1,4 +1,4 @@
-Replay version: 2.41.2.71138
+Replay version: 2.42.0.71449
 ```
   "Ragnaros": {
     "name": "Ragnaros",
@@ -8,6 +8,7 @@ Replay version: 2.41.2.71138
     "difficulty": "Medium",
     "franchise": "Warcraft",
     "gender": "Male",
+    "title": "The Firelord",
     "innerRadius": 0.875,
     "radius": 1.0,
     "releaseDate": "2016-12-14",
@@ -16,8 +17,16 @@ Replay version: 2.41.2.71138
     "type": "Melee",
     "rarity": "Epic",
     "mountLinkId": "SummonMount",
-    "hearthLinkId": "PortBackToBase",
+    "hearthLinkId": "Hearthstone",
+    "searchText": "Ragnaros Firelord Molten Core MC Elemental WoW World of Warcraft Cataclysm Hearthstone HS",
     "description": "A Bruiser that can nullify enemy pushes against his Forts and Keeps.",
+    "descriptors": [
+      "EnergyImportant",
+      "Escaper",
+      "Overconfident",
+      "RoleCaster",
+      "WaveClearer"
+    ],
     "portraits": {
       "heroSelect": "storm_ui_ingame_heroselect_btn_ragnaros.png",
       "leaderboard": "storm_ui_ingame_hero_leaderboard_ragnaros.png",
