@@ -13,3 +13,6 @@ The section this item is available under in the game's store collection.
 
 ### Hero
 The hero that is item is associated with.
+
+### Sortname
+The text used for sorting in alphabetical ordering purposes.
