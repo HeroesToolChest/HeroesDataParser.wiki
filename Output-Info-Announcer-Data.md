@@ -11,8 +11,8 @@ Also known as a short name. May not be unique.
 ### Category
 The section this item is available under in the game's store collection.
 
-### Hero
-The hero that is item is associated with.
+### HeroId
+The hero id that is associated with this item.
 
 ### Sortname
 The text used for sorting in alphabetical ordering purposes.
