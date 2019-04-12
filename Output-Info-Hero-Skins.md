@@ -14,5 +14,5 @@ The text used for sorting in alphabetical ordering purposes.
 ### Search Text
 Text used for searching. Space delimited.
 
-## Features
+### Features
 Array of special skin features.  Found in the game's store collection.
