@@ -1,6 +1,6 @@
 ## Properties
 ### Id
-Each item starts with an identifier.  This is available in the replay file data.
+Each item starts with an identifier.
 
 ### Name
 The real name of the item.
