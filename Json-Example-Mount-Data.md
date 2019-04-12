@@ -14,17 +14,18 @@ Replay version: 2.44.0.73016
     "searchText": "Highlord's Ascent",
     "description": "Should he choose to float only an inch off the ground, you would still be beneath the Highlord."
   },
-  "AnubarakWings": {
-    "name": "Crypt Lord Wings",
-    "hyperlinkId": "CryptLordWings",
-    "attributeId": "AnWg",
-    "rarity": "None",
-    "type": "AnubarakWings",
-    "category": "Unique",
-    "releaseDate": "2014-03-13",
-    "sortName": "1HeroAnubarak",
-    "searchText": "Crypt Lord Wings",
-    "description": "In the years following the Third War, Azerothian scholars hypothesized that the wings of spiderlords were vestigal, incapable of flight. They were very wrong."
+  "LunarDragonVar1": {
+    "name": "Azure Lunar Dragon",
+    "hyperlinkId": "AzureLunarDragon",
+    "attributeId": "LDR1",
+    "rarity": "Epic",
+    "type": "Ride",
+    "category": "SeasonalEvents",
+    "event": "LunarFestival",
+    "releaseDate": "2018-02-06",
+    "sortName": "1LunarDragonVar1",
+    "searchText": "Lunar Festival Black Blue",
+    "description": "Among the most iconic images of the Lunar Festival is the Lunar Dragon. Its fierce appearance is said to ward off evil spirits... and perhaps some weaker foes within the Nexus."
   },
 …
 }
