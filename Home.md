@@ -26,6 +26,7 @@ Build support: 64455 and higher
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
 - [Overrides Files](../wiki/Override-Files) - Information about the override files
+- [Animated Images](../wiki/Animated-Images) - Information about the animated image files
 - Output Info- Describes and explains **some** properties of the output
   - [Hero Output - update](../wiki/Output-Help-Heroes)
   - [Match Award Output - update](../wiki/Output-Help-Match-Awards)
