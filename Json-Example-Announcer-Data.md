@@ -9,7 +9,7 @@ Replay version: 2.44.0.73016
     "rarity": "Legendary",
     "category": "Starcraft",
     "gender": "Unknown",
-    "hero": "Abathur",
+    "heroId": "Abathur",
     "releaseDate": "2014-03-13",
     "image": "storm_ui_announcer_abathur.png"
   },
@@ -20,7 +20,7 @@ Replay version: 2.44.0.73016
     "rarity": "Legendary",
     "category": "Starcraft",
     "gender": "Female",
-    "hero": "AI",
+    "heroId": "AI",
     "releaseDate": "2018-03-27",
     "image": "storm_ui_announcer_adjutant.png"
   },
