@@ -37,7 +37,7 @@ Build support: 64455 and higher
   - [Output Info Voice Line Data](../wiki/Output-Info-Voice-Line-Data)
   - [Output Info Portrait Data](../wiki/Output-Info-Portrait-Data)
   - [Output Info Emoticon Data](../wiki/Output-Info-Emoticon-Data)
-  - [Output Info Emotion Pack Data](../wiki/Output-Info-Emotion-Pack-Data)
+  - [Output Info Emotion Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
 - Xml Examples
   - [Hero Data - update](../wiki/Xml-Example-Heroes)
   - [Match Award Data - update](../wiki/Xml-Example-Match-Awards)
