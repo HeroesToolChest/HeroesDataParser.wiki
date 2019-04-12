@@ -12,15 +12,20 @@ Replay version: 2.44.0.73016
     "searchText": "Blue",
     "description": "Abathur, the Evolution Master of Kerrigan's Swarm, works ceaselessly to improve the zerg from the genetic level up. His hate for chaos and imperfection almost rivals his hatred of pronouns."
   },
-  "AbathurBone": {
-    "name": "Bone Abathur",
-    "hyperlinkId": "BoneAbathur",
-    "attributeId": "Aba1",
-    "rarity": "None",
-    "releaseDate": "2014-03-13",
-    "sortName": "zxAbathurVar0",
-    "searchText": "White Pink",
-    "description": "Abathur, the Evolution Master of Kerrigan's Swarm, works ceaselessly to improve the zerg from the genetic level up. His hate for chaos and imperfection almost rivals his hatred of pronouns."
+  "AlarakDark18Var2": {
+    "name": "Forgotten Dark Nexus Alarak",
+    "hyperlinkId": "ForgottenDarkNexusAlarak",
+    "attributeId": "AlaD",
+    "rarity": "Epic",
+    "releaseDate": "2018-05-01",
+    "sortName": "AlarakDarkVar1",
+    "searchText": "Black Purple",
+    "description": "In the forgotten darkness beyond reality, a new avatar of primordial power has been forged. This dark mirror of Alarak's malice and sadism seethes with contempt toward all of existence... including its own.",
+    "features": [
+      "AlteredVO",
+      "ThemedAbilities",
+      "ThemedAnimations"
+    ]
   },
 …
 }
