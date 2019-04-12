@@ -18,3 +18,53 @@ Heroes Data Parser is a cross platform (Windows/MacOS/Linux) command line tool t
 Build support: 64455 and higher
 
 ***
+
+***
+
+## Version 4 (to be released soon)
+## Contents
+- [Home](../wiki)
+- [Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
+- [Overrides Files](../wiki/Override-Files) - Information about the override files
+- Output Info- Describes and explains **some** properties of the output
+  - [Hero Output - update](../wiki/Output-Help-Heroes)
+  - [Match Award Output - update](../wiki/Output-Help-Match-Awards)
+  - [Output Info Hero Skin Data](../wiki/Output-Info-Hero-Skin-Data)
+  - [Output Info Mount Data](../wiki/Output-Info-Mount-Data)
+  - [Output Info Banner Data](../wiki/Output-Info-Banner-Data)
+  - [Output Info Spray Data](../wiki/Output-Info-Spray-Data)
+  - [Output Info Announcer Data](../wiki/Output-Info-Announcer-Data)
+  - [Output Info Voice Line Data](../wiki/Output-Info-Voice-Line-Data)
+  - [Output Info Portrait Data](../wiki/Output-Info-Portrait-Data)
+  - [Output Info Emoticon Data](../wiki/Output-Info-Emoticon-Data)
+  - [Output Info Emotion Pack Data](../wiki/Output-Info-Emotion-Pack-Data)
+- Xml Examples
+  - [Hero Data - update](../wiki/Xml-Example-Heroes)
+  - [Match Award Data - update](../wiki/Xml-Example-Match-Awards)
+  - [Xml Example Hero Skin Data](../wiki/Xml-Example-Hero-Skin-Data)
+  - [Xml Example Mount Data](../wiki/Xml-Example-Mount-Data)
+  - [Xml Example Banner Data](../wiki/Xml-Example-Banner-Data)
+  - [Xml Example Spray Data](../wiki/Xml-Example-Spray-Data)
+  - [Xml Example Announcer Data](../wiki/Xml-Example-Announcer-Data)
+  - [Xml Example Voice Line Data](../wiki/Xml-Example-Voice-Line-Data)
+  - [Xml Example Portrait Data](../wiki/Xml-Example-Portrait-Data)
+  - [Xml Example Emoticon Data](../wiki/Xml-Example-Emoticon-Data)
+  - [Xml Example Emoticon Pack Data](../wiki/Xml-Example-Emoticon-Pack-Data)
+- Json Examples
+  - [Hero Data - update](../wiki/Json-Example-Heroes)
+  - [Match Award Data - update](../wiki/Json-Example-Match-Awards)
+  - [Json Example Hero Skin Data](../wiki/Json-Example-Hero-Skin-Data)
+  - [Json Example Mount Data](../wiki/Json-Example-Mount-Data)
+  - [Json Example Banner Data](../wiki/Json-Example-Banner-Data)
+  - [Json Example Spray Data](../wiki/Json-Example-Spray-Data)
+  - [Json Example Announcer Data](../wiki/Json-Example-Announcer-Data)
+  - [Json Example Voice Line Data](../wiki/Json-Example-Voice-Line-Data)
+  - [Json Example Portrait Data](../wiki/Json-Example-Portrait-Data)
+  - [Json Example Emoticon Data](../wiki/Json-Example-Emoticon-Data)
+  - [Json Example Emoticon Pack Data](../wiki/Json-Example-Emoticon-Pack-Data)
+
+***
+
+Build support: 64455 and higher
+
+***
