@@ -29,7 +29,7 @@ Spray and Emoticon data both have the following available: `texture`, `frames`, 
 `Duration:` how long each frame (image) will last before change to the next frame.  
 `Width:` the width size of the frame.  
 
-## Emoticons
+### Emoticons
 Pseudocode to get the frames from the texture sheet.
 
 ```
@@ -56,7 +56,7 @@ For i = 0 to data.frames
   image_frame.duration = data.duration
 ```
 
-## Sprays
+### Sprays
 Though simpler than emoticons, the same algorithm from emoticons can be used except for different initial variables.
 ```
 Set max_width = 256
@@ -66,6 +66,13 @@ Set max_height = 256
 Set image_width = max_width
 Set image_height = max_height
 ```
+
+### Notes
+Depending on your application and libraries you are using, you may have to tweak the duration.
+
+For HDP gif extraction, the duration was modified
+  - sprays: duration / 20
+  - emoticons: duration / 10
 
 
 
