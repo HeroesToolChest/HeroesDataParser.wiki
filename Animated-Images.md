@@ -50,7 +50,7 @@ For i = 0 to data.frames
 
   // to get the frame from the texture sheet
   // use the x_position and y_position along with the image_width and image_height
-  Set image_frame = …
+  Set image_frame = GetRectangle(Point(x_position, y_position), Size(image_width, image_height))
 
   // the time duration of the frame
   image_frame.duration = data.duration
