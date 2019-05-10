@@ -3,7 +3,7 @@
 Each item starts with an identifier.
 
 ### Localized Aliases
-Text to send to show the emoticon. These are aliases pertain to the game's localization.
+Text to send to show the emoticon. These are aliases that pertain to the game's localization.
 
 ### Aliases
 Text to send to show the emoticon.
