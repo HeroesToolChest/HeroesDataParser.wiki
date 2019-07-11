@@ -31,7 +31,7 @@ Here is a list of current path values and their icons:
 
 | Path value  | Icon |
 | ------------- | ------------- |
-| @UI/StormTalentInTextQuestIcon  | storm_ui_taskbar_buttonicon_quests.dds  |
+| @UI/StormTalentInTextQuestIcon  | storm_ui_ingame_talentpanel_upgrade_quest_icon.dds  |
 | @UI/StormTalentInTextArmorIcon  | storm_ui_ingame_status_resistshieldc3.dds  |
 
 For the `ArmorIcon`, there are three different colors to determine if it is for `Spell`, `Physical`, or `Both` Armor.  The color attribute values are listed below:
