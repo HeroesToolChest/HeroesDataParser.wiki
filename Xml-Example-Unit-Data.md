@@ -1,7 +1,7 @@
 Replay version: 2.46.1.75132
 ```
 <Units>
-  <AbathurEvolvedMonstrosity hyperlinkId="AbathurEvolvedMonstrosity" innerRadius="0.375" radius="1" sight="9" speed="4">
+    <AbathurEvolvedMonstrosity name="Evolved Monstrosity" hyperlinkId="AbathurEvolvedMonstrosity" innerRadius="0.375" radius="1" sight="9" speed="4" damageType="Summon">
     <Attributes>
       <Attribute>Summoned</Attribute>
     </Attributes>
@@ -23,12 +23,15 @@ Replay version: 2.46.1.75132
     </Weapons>
     <Abilities>
       <Mount>
-        <AbathurMonstrosityDeepTunnel buttonId="AbathurMonstrosityDeepTunnel" abilityType="Z">
+        <AbathurMonstrosityDeepTunnel buttonId="AbathurMonstrosityDeepTunnel" name="Deep Tunnel" abilityType="Z">
           <Icon>storm_ui_icon_abathur_mount.png</Icon>
+          <CooldownTooltip>Cooldown: 80 seconds</CooldownTooltip>
+          <ShortTooltip>Tunnel to a location.</ShortTooltip>
+          <FullTooltip>Order your Evolved Monstrosity to quickly tunnel to a visible location</FullTooltip>
         </AbathurMonstrosityDeepTunnel>
       </Mount>
       <Action>
-        <HeroGenericSummonedUnitSpecialCaseInteraction buttonId="SummonedUnitSpecialCaseInteraction" abilityType="Hold">
+        <HeroGenericSummonedUnitSpecialCaseInteraction buttonId="SummonedUnitSpecialCaseInteraction" name="Summoned Unit Special Case Interaction" abilityType="Hold">
           <Icon>storm_temp_btn-ability-protoss-prismaticbeam-color.png</Icon>
         </HeroGenericSummonedUnitSpecialCaseInteraction>
       </Action>
