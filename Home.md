@@ -29,6 +29,7 @@ Build support: 64455 and higher
 - [Animated Images](../wiki/Animated-Images) - Information about the animated image files
 - Output Info- Describes and explains **some** properties of the output
   - [Hero Output - update](../wiki/Output-Help-Heroes)
+  - [Output Info Unit Data](../wiki/Output-Info-Unit-Data)
   - [Match Award Output - update](../wiki/Output-Help-Match-Awards)
   - [Output Info Hero Skin Data](../wiki/Output-Info-Hero-Skin-Data)
   - [Output Info Mount Data](../wiki/Output-Info-Mount-Data)
@@ -42,6 +43,7 @@ Build support: 64455 and higher
   - [Output Info Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
 - Xml Examples
   - [Hero Data - update](../wiki/Xml-Example-Heroes)
+  - [Xml Example Unit Data](../wiki/Xml-Example-Unit-Data)
   - [Match Award Data - update](../wiki/Xml-Example-Match-Awards)
   - [Xml Example Hero Skin Data](../wiki/Xml-Example-Hero-Skin-Data)
   - [Xml Example Mount Data](../wiki/Xml-Example-Mount-Data)
@@ -55,6 +57,7 @@ Build support: 64455 and higher
   - [Xml Example Behavior Veterancy Data](../wiki/Xml-Example-Behavior-Veterancy-Data)
 - Json Examples
   - [Hero Data - update](../wiki/Json-Example-Heroes)
+  - [Json Example Unit Data](../wiki/Json-Example-Unit-Data)
   - [Match Award Data - update](../wiki/Json-Example-Match-Awards)
   - [Json Example Hero Skin Data](../wiki/Json-Example-Hero-Skin-Data)
   - [Json Example Mount Data](../wiki/Json-Example-Mount-Data)
