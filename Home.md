@@ -39,6 +39,7 @@ Build support: 64455 and higher
   - [Output Info Portrait Data](../wiki/Output-Info-Portrait-Data)
   - [Output Info Emoticon Data](../wiki/Output-Info-Emoticon-Data)
   - [Output Info Emotion Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
+  - [Output Info Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
 - Xml Examples
   - [Hero Data - update](../wiki/Xml-Example-Heroes)
   - [Match Award Data - update](../wiki/Xml-Example-Match-Awards)
@@ -51,6 +52,7 @@ Build support: 64455 and higher
   - [Xml Example Portrait Data](../wiki/Xml-Example-Portrait-Data)
   - [Xml Example Emoticon Data](../wiki/Xml-Example-Emoticon-Data)
   - [Xml Example Emoticon Pack Data](../wiki/Xml-Example-Emoticon-Pack-Data)
+  - [Xml Example Behavior Veterancy Data](../wiki/Xml-Example-Behavior-Veterancy-Data)
 - Json Examples
   - [Hero Data - update](../wiki/Json-Example-Heroes)
   - [Match Award Data - update](../wiki/Json-Example-Match-Awards)
@@ -63,9 +65,10 @@ Build support: 64455 and higher
   - [Json Example Portrait Data](../wiki/Json-Example-Portrait-Data)
   - [Json Example Emoticon Data](../wiki/Json-Example-Emoticon-Data)
   - [Json Example Emoticon Pack Data](../wiki/Json-Example-Emoticon-Pack-Data)
+  - [Json Example Behavior Veterancy Data](../wiki/Json-Example-Behavior-Veterancy-Data)
 
 ***
 
-Build support: 64455 and higher
+Build support: 75132 and higher
 
 ***
