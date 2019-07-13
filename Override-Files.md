@@ -6,20 +6,12 @@ The file(s) can be found in the `dataoverrides` folder.
 
 ## Contents
 [hero-overrides.xml](../wiki/Override-Files#hero-overridesxml)  
-[hero-overrides_71138.xml](../wiki/Override-Files#hero-overrides_71138xml)  
-[hero-overrides_69264.xml](../wiki/Override-Files#hero-overrides_69264xml)
 
 [matchaward-overrides.xml](../wiki/Override-Files#matchaward-overridesxml)  
 
 [unit-overrides.xml](../wiki/Override-Files#unit-overridesxml)  
 
 ### hero-overrides.xml
-- Also used for PTR build 71134
-
-### hero-overrides_71138.xml
-- 71138 and 69264 can be used interchangeably. This includes PTR builds 69099 and 69228.
-
-### hero-overrides_69264.xml
 - N/A
 
 ***
