@@ -2,11 +2,13 @@ Replay version: 2.46.1.75132
 ```
 {
   "AbathurEvolvedMonstrosity": {
+    "name": "Evolved Monstrosity",
     "hyperlinkId": "AbathurEvolvedMonstrosity",
     "innerRadius": 0.375,
     "radius": 1.0,
     "sight": 9.0,
     "speed": 4.0,
+    "damageType": "Summon",
     "attributes": [
       "Summoned"
     ],
@@ -41,7 +43,11 @@ Replay version: 2.46.1.75132
         {
           "nameId": "AbathurMonstrosityDeepTunnel",
           "buttonId": "AbathurMonstrosityDeepTunnel",
+          "name": "Deep Tunnel",
           "icon": "storm_ui_icon_abathur_mount.png",
+          "cooldownTooltip": "Cooldown: 80 seconds",
+          "shortTooltip": "Tunnel to a location.",
+          "fullTooltip": "Order your Evolved Monstrosity to quickly tunnel to a visible location",
           "abilityType": "Z"
         }
       ],
@@ -49,6 +55,7 @@ Replay version: 2.46.1.75132
         {
           "nameId": "HeroGenericSummonedUnitSpecialCaseInteraction",
           "buttonId": "SummonedUnitSpecialCaseInteraction",
+          "name": "Summoned Unit Special Case Interaction",
           "icon": "storm_temp_btn-ability-protoss-prismaticbeam-color.png",
           "abilityType": "Hold"
         }
