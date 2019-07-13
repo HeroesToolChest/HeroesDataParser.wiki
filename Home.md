@@ -28,7 +28,7 @@ Build support: 64455 and higher
 - [Overrides Files](../wiki/Override-Files) - Information about the override files
 - [Animated Images](../wiki/Animated-Images) - Information about the animated image files
 - Output Info- Describes and explains **some** properties of the output
-  - [Hero Output - update](../wiki/Output-Help-Heroes)
+  - [Output Info Hero Data](../wiki/Output-Info-Hero-Data)
   - [Output Info Unit Data](../wiki/Output-Info-Unit-Data)
   - [Output Info Match Award Data](../wiki/Output-Info-Match-Award-Data)
   - [Output Info Hero Skin Data](../wiki/Output-Info-Hero-Skin-Data)
@@ -42,7 +42,7 @@ Build support: 64455 and higher
   - [Output Info Emotion Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
   - [Output Info Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
 - Xml Examples
-  - [Hero Data - update](../wiki/Xml-Example-Heroes)
+  - [Xml Example Hero Data](../wiki/Xml-Example-Hero-Data)
   - [Xml Example Unit Data](../wiki/Xml-Example-Unit-Data)
   - [Xml Example Match Award Data](../wiki/Xml-Example-Match-Award-Data)
   - [Xml Example Hero Skin Data](../wiki/Xml-Example-Hero-Skin-Data)
@@ -56,7 +56,7 @@ Build support: 64455 and higher
   - [Xml Example Emoticon Pack Data](../wiki/Xml-Example-Emoticon-Pack-Data)
   - [Xml Example Behavior Veterancy Data](../wiki/Xml-Example-Behavior-Veterancy-Data)
 - Json Examples
-  - [Hero Data - update](../wiki/Json-Example-Heroes)
+  - [Json Example Hero Data](../wiki/Json-Example-Hero-Data)
   - [Json Example Unit Data](../wiki/Json-Example-Unit-Data)
   - [Json Example Match Award Data](../wiki/Json-Example-Match-Award-Data)
   - [Json Example Hero Skin Data](../wiki/Json-Example-Hero-Skin-Data)
