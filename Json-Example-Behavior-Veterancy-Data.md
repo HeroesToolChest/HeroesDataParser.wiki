@@ -1,3 +1,4 @@
+Replay version: 2.46.1.75132
 ```
 {
   "BaseDefenderTowerScaling": {
