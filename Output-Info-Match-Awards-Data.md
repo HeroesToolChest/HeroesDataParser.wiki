@@ -1,0 +1,20 @@
+## Properties
+### Id
+Each match award group starts with the id and is the identifier for the award in the replay file.
+
+### Name
+Real name of award.
+
+### Tag
+Four character code.
+
+### MvpScreenIcon
+Icon that is displayed during the MVP screen.   
+%color% is either red, blue, or gold.
+
+### ScoreScreenIcon
+Icon that is displayed in the end of match stat screen.  
+%team% is either red or blue.
+
+### Description 
+Description of the match award.
