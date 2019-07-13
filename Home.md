@@ -30,7 +30,7 @@ Build support: 64455 and higher
 - Output Info- Describes and explains **some** properties of the output
   - [Hero Output - update](../wiki/Output-Help-Heroes)
   - [Output Info Unit Data](../wiki/Output-Info-Unit-Data)
-  - [Match Award Output - update](../wiki/Output-Help-Match-Awards)
+  - [Output Info Match Award Data](../wiki/Output-Info-Match-Award-Data)
   - [Output Info Hero Skin Data](../wiki/Output-Info-Hero-Skin-Data)
   - [Output Info Mount Data](../wiki/Output-Info-Mount-Data)
   - [Output Info Banner Data](../wiki/Output-Info-Banner-Data)
@@ -44,7 +44,7 @@ Build support: 64455 and higher
 - Xml Examples
   - [Hero Data - update](../wiki/Xml-Example-Heroes)
   - [Xml Example Unit Data](../wiki/Xml-Example-Unit-Data)
-  - [Match Award Data - update](../wiki/Xml-Example-Match-Awards)
+  - [Xml Example Match Award Data](../wiki/Xml-Example-Match-Award-Data)
   - [Xml Example Hero Skin Data](../wiki/Xml-Example-Hero-Skin-Data)
   - [Xml Example Mount Data](../wiki/Xml-Example-Mount-Data)
   - [Xml Example Banner Data](../wiki/Xml-Example-Banner-Data)
@@ -58,7 +58,7 @@ Build support: 64455 and higher
 - Json Examples
   - [Hero Data - update](../wiki/Json-Example-Heroes)
   - [Json Example Unit Data](../wiki/Json-Example-Unit-Data)
-  - [Match Award Data - update](../wiki/Json-Example-Match-Awards)
+  - [Json Example Match Award Data](../wiki/Json-Example-Match-Award-Data)
   - [Json Example Hero Skin Data](../wiki/Json-Example-Hero-Skin-Data)
   - [Json Example Mount Data](../wiki/Json-Example-Mount-Data)
   - [Json Example Banner Data](../wiki/Json-Example-Banner-Data)
