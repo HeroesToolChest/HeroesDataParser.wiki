@@ -1,9 +1,20 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
 - [Hero Overrides](../wiki/Hero-Overrides#herooverrides_69264xml)
-- Output Help
-  - [Hero Output](../wiki/Output-Help-Heroes)
-  - [Match Award Output](../wiki/Output-Help-Match-Awards)
+- Output Info
+  - [Hero Data](../wiki/Output-Info-Hero-Data)
+  - [Unit Data](../wiki/Output-Info-Unit-Data)
+  - [Match Award Data](../wiki/Output-Info-Match-Award-Data)
+  - [Hero Skin Data](../wiki/Output-Info-Hero-Skin-Data)
+  - [Mount Data](../wiki/Output-Info-Hero-Skin-Data)
+  - [Banner Data](../wiki/Output-Info-Mount-Data)
+  - [Spray Data](../wiki/Output-Info-Spray-Data)
+  - [Announcer Data](../wiki/Output-Info-Announcer-Data)
+  - [Voice Line Data](../wiki/Output-Info-Voice-Line-Data)
+  - [Portrait Data](../wiki/Output-Info-Portrait-Data)
+  - [Emoticon Data](../wiki/Output-Info-Emoticon-Data)
+  - [Emoticon Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
+  - [Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
 - Xml Examples
   - [Hero Data](../wiki/Xml-Example-Heroes)
   - [Match Award Data](../wiki/Xml-Example-Match-Awards)
