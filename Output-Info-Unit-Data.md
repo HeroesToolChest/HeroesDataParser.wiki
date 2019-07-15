@@ -1,9 +1,11 @@
 Unit data contains all the data for all units except for heroes and other non-useful units like missiles.
 
-Unit data is almost the exact same data available for hero data.
- - Hero only data is obviously excluded (Difficuly, Franchise, etc, …)
+Unit data is almost the exact same data available for [Hero Data](../wiki/Output-Info-Hero-Data).
+ - Hero only data is obviously excluded (difficulty, franchise, etc, …)
  - Has attributes
  - All ability data is available (except a very few: attack, move, stop, etc …)
+
+Some units have a map name prefix which signifies that unit is specific for only that map. There are some map specific units that have the same exact data as a non-map specific equivalent unit. In that case the map specific unit data may be ignored.
 
 
 
