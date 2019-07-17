@@ -1,6 +1,6 @@
 - [Home](../wiki)
 - [Parsing Descriptions](../wiki/Parsing-Descriptions)
-- [Hero Overrides](../wiki/Override-Files)
+- [Override Files](../wiki/Override-Files)
 - Output Info
   - [Hero Data](../wiki/Output-Info-Hero-Data)
   - [Unit Data](../wiki/Output-Info-Unit-Data)
