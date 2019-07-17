@@ -5,7 +5,7 @@
 - [Image tags](/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#image-tags) `<img path="" ... />` all start with `<image path=` and are self-closing
 
 ## Color values
-**Beginning with v4.0.0, the variable names will be automatically replaced with the hex value.**
+**Beginning with v4.0.0, the variable names are automatically replaced with the hex value.**
 
 The `val` attribute for `<c>` tags sometimes contains a color hex value and other times a text variable
 
