@@ -1,4 +1,4 @@
-Replay version: 2.46.1.75132
+Replay version: 2.47.0.75589
 ```
 {
   "Abathur": {
@@ -99,7 +99,7 @@ Replay version: 2.46.1.75132
           },
           "cooldownTooltip": "Charge Cooldown: 10 seconds",
           "shortTooltip": "Spawn a mine",
-          "fullTooltip": "Spawn a mine that becomes active after a short time. Deals <c val=\"#bfd4fd\">153~~0.04~~</c> damage and reveals the enemy for <c val=\"#bfd4fd\">4</c> seconds. Lasts <c val=\"#bfd4fd\">90</c> seconds.<n/><n/>Stores up to <c val=\"#bfd4fd\">3</c> charges.",
+          "fullTooltip": "Spawn a mine that becomes active after a short time. Deals <c val=\"bfd4fd\">153~~0.04~~</c> damage and reveals the enemy for <c val=\"bfd4fd\">4</c> seconds. Lasts <c val=\"bfd4fd\">90</c> seconds.<n/><n/>Stores up to <c val=\"bfd4fd\">3</c> charges.",
           "abilityType": "W"
         }
       ],
@@ -111,7 +111,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
           "cooldownTooltip": "Cooldown: 90 seconds",
           "shortTooltip": "Minion or Locust becomes a powerful Monstrosity",
-          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"#bfd4fd\">2%</c> Health and <c val=\"#bfd4fd\">2%</c> Basic Attack damage, stacking up to <c val=\"#bfd4fd\">40</c> times.  The Monstrosity can be healed by Carapace and has the ability to Burrow to a visible location every <c val=\"#bfd4fd\">80</c> seconds.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity.",
+          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"bfd4fd\">2%</c> Health and <c val=\"bfd4fd\">2%</c> Basic Attack damage, stacking up to <c val=\"bfd4fd\">40</c> times.  The Monstrosity can be healed by Carapace and has the ability to Burrow to a visible location every <c val=\"bfd4fd\">80</c> seconds.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity.",
           "abilityType": "Heroic"
         },
         {
@@ -121,7 +121,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_ultimateevolution.png",
           "cooldownTooltip": "Cooldown: 70 seconds",
           "shortTooltip": "Clone target allied Hero and control it",
-          "fullTooltip": "Clone target allied Hero and control it for <c val=\"#bfd4fd\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"#bfd4fd\">20%</c> Spell Power, <c val=\"#bfd4fd\">20%</c> bonus Attack Damage, and <c val=\"#bfd4fd\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability.",
+          "fullTooltip": "Clone target allied Hero and control it for <c val=\"bfd4fd\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"bfd4fd\">20%</c> Spell Power, <c val=\"bfd4fd\">20%</c> bonus Attack Damage, and <c val=\"bfd4fd\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability.",
           "abilityType": "Heroic"
         }
       ],
@@ -133,7 +133,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_spawnlocust.png",
           "cooldownTooltip": "Cooldown: 15 seconds",
           "shortTooltip": "Spawn locusts that attack down the nearest lane",
-          "fullTooltip": "Spawns a Locust to attack down the nearest lane every <c val=\"#bfd4fd\">15</c> seconds. Locusts last for <c val=\"#bfd4fd\">16</c> seconds, have <c val=\"#bfd4fd\">316~~0.04~~</c> health and deal <c val=\"#bfd4fd\">46~~0.04~~</c> damage with each Basic Attack.",
+          "fullTooltip": "Spawns a Locust to attack down the nearest lane every <c val=\"bfd4fd\">15</c> seconds. Locusts last for <c val=\"bfd4fd\">16</c> seconds, have <c val=\"bfd4fd\">316~~0.04~~</c> health and deal <c val=\"bfd4fd\">46~~0.04~~</c> damage with each Basic Attack.",
           "abilityType": "Trait"
         }
       ],
@@ -155,7 +155,7 @@ Replay version: 2.46.1.75132
           "buttonId": "HearthstoneNoMana",
           "name": "Hearthstone",
           "icon": "storm_ui_icon_miscrune_1.png",
-          "fullTooltip": "After Channeling for <c val=\"#bfd4fd\">6</c> seconds, teleport back to the Hall of Storms, instantly restoring <c val=\"#bfd4fd\">1125</c> Health.",
+          "fullTooltip": "After Channeling for <c val=\"bfd4fd\">6</c> seconds, teleport back to the Hall of Storms, instantly restoring <c val=\"bfd4fd\">1125</c> Health.",
           "abilityType": "B"
         }
       ],
@@ -207,7 +207,7 @@ Replay version: 2.46.1.75132
           "name": "Pressurized Glands",
           "icon": "storm_ui_icon_abathur_spikeburst.png",
           "shortTooltip": "Increases Spike Burst range and decreases cooldown",
-          "fullTooltip": "Increases the range of Symbiote's Spike Burst by <c val=\"#bfd4fd\">25%</c> and decreases the cooldown by <c val=\"#bfd4fd\">1</c> second.",
+          "fullTooltip": "Increases the range of Symbiote's Spike Burst by <c val=\"bfd4fd\">25%</c> and decreases the cooldown by <c val=\"bfd4fd\">1</c> second.",
           "abilityType": "W",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -227,7 +227,7 @@ Replay version: 2.46.1.75132
             "recastCooldown": 0.0625
           },
           "shortTooltip": "Toxic Nests deal more damage",
-          "fullTooltip": "Toxic Nests deal <c val=\"#bfd4fd\">75%</c> more damage over <c val=\"#bfd4fd\">3</c> seconds.",
+          "fullTooltip": "Toxic Nests deal <c val=\"bfd4fd\">75%</c> more damage over <c val=\"bfd4fd\">3</c> seconds.",
           "abilityType": "W",
           "sort": 2,
           "abilityTalentLinkIds": [
@@ -253,7 +253,7 @@ Replay version: 2.46.1.75132
           "name": "Survival Instincts",
           "icon": "storm_ui_icon_abathur_spawnlocust.png",
           "shortTooltip": "Increases Locust Health and damage",
-          "fullTooltip": "Increases Locust's Health by <c val=\"#bfd4fd\">100%</c> and damage by <c val=\"#bfd4fd\">60%</c>.",
+          "fullTooltip": "Increases Locust's Health by <c val=\"bfd4fd\">100%</c> and damage by <c val=\"bfd4fd\">60%</c>.",
           "abilityType": "Trait",
           "sort": 4,
           "abilityTalentLinkIds": [
@@ -268,7 +268,7 @@ Replay version: 2.46.1.75132
           "name": "Adrenal Overload",
           "icon": "storm_ui_icon_abathur_symbiote.png",
           "shortTooltip": "Symbiote host gains Attack Speed",
-          "fullTooltip": "Heroic Symbiote hosts gain <c val=\"#bfd4fd\">25%</c> increased Attack Speed.",
+          "fullTooltip": "Heroic Symbiote hosts gain <c val=\"bfd4fd\">25%</c> increased Attack Speed.",
           "abilityType": "Q",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -287,7 +287,7 @@ Replay version: 2.46.1.75132
             "recastCooldown": 1.0
           },
           "shortTooltip": "Increases Stab damage and range",
-          "fullTooltip": "Increases the damage and range of Symbiote's Stab by <c val=\"#bfd4fd\">20%</c>.",
+          "fullTooltip": "Increases the damage and range of Symbiote's Stab by <c val=\"bfd4fd\">20%</c>.",
           "abilityType": "Q",
           "sort": 2,
           "abilityTalentLinkIds": [
@@ -307,7 +307,7 @@ Replay version: 2.46.1.75132
             "recastCooldown": 0.0625
           },
           "shortTooltip": "Increases Toxic Nest range, charges",
-          "fullTooltip": "Increase the range of Toxic Nest by <c val=\"#bfd4fd\">30%</c>, reduce its cooldown by <c val=\"#bfd4fd\">2</c> seconds, and add <c val=\"#bfd4fd\">2</c> additional charges.",
+          "fullTooltip": "Increase the range of Toxic Nest by <c val=\"bfd4fd\">30%</c>, reduce its cooldown by <c val=\"bfd4fd\">2</c> seconds, and add <c val=\"bfd4fd\">2</c> additional charges.",
           "abilityType": "W",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -328,7 +328,7 @@ Replay version: 2.46.1.75132
             "recastCooldown": 0.0625
           },
           "shortTooltip": "Toxic Nests slow Move Speed",
-          "fullTooltip": "Toxic Nests Slow enemy Movement Speed by <c val=\"#bfd4fd\">40%</c> for <c val=\"#bfd4fd\">2.5</c> seconds.",
+          "fullTooltip": "Toxic Nests Slow enemy Movement Speed by <c val=\"bfd4fd\">40%</c> for <c val=\"bfd4fd\">2.5</c> seconds.",
           "abilityType": "W",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -356,7 +356,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_talent_mule.png",
           "cooldownTooltip": "Cooldown: 60 seconds",
           "shortTooltip": "Activate to heal Structures",
-          "fullTooltip": "Activate to calldown a Mule that repairs Structures, one at a time, near target point for <c val=\"#bfd4fd\">40</c> seconds, healing for <c val=\"#bfd4fd\">90</c> Health every <c val=\"#bfd4fd\">1</c> second. ",
+          "fullTooltip": "Activate to calldown a Mule that repairs Structures, one at a time, near target point for <c val=\"bfd4fd\">40</c> seconds, healing for <c val=\"bfd4fd\">90</c> Health every <c val=\"bfd4fd\">1</c> second. ",
           "abilityType": "Active",
           "isActive": true,
           "sort": 3
@@ -370,7 +370,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_ultimateevolution.png",
           "cooldownTooltip": "Cooldown: 70 seconds",
           "shortTooltip": "Clone target allied Hero and control it",
-          "fullTooltip": "Clone target allied Hero and control it for <c val=\"#bfd4fd\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"#bfd4fd\">20%</c> Spell Power, <c val=\"#bfd4fd\">20%</c> bonus Attack Damage, and <c val=\"#bfd4fd\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability.",
+          "fullTooltip": "Clone target allied Hero and control it for <c val=\"bfd4fd\">20</c> seconds. Abathur has perfected the clone, granting it <c val=\"bfd4fd\">20%</c> Spell Power, <c val=\"bfd4fd\">20%</c> bonus Attack Damage, and <c val=\"bfd4fd\">10%</c> bonus Movement Speed. Cannot use their Heroic Ability.",
           "abilityType": "Heroic",
           "isActive": true,
           "sort": 1,
@@ -385,7 +385,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
           "cooldownTooltip": "Cooldown: 90 seconds",
           "shortTooltip": "Minion or Locust becomes a powerful Monstrosity",
-          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"#bfd4fd\">2%</c> Health and <c val=\"#bfd4fd\">2%</c> Basic Attack damage, stacking up to <c val=\"#bfd4fd\">40</c> times.  The Monstrosity can be healed by Carapace and has the ability to Burrow to a visible location every <c val=\"#bfd4fd\">80</c> seconds.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity.",
+          "fullTooltip": "Turn an allied Minion or Locust into a Monstrosity. When enemy Minions near the Monstrosity die, it gains <c val=\"bfd4fd\">2%</c> Health and <c val=\"bfd4fd\">2%</c> Basic Attack damage, stacking up to <c val=\"bfd4fd\">40</c> times.  The Monstrosity can be healed by Carapace and has the ability to Burrow to a visible location every <c val=\"bfd4fd\">80</c> seconds.<n/><n/>Using Symbiote on the Monstrosity allows Abathur to control it, in addition to Symbiote's normal benefits.  This Ability can be reactivated to automatically cast Symbiote on his Monstrosity.",
           "abilityType": "Heroic",
           "isActive": true,
           "sort": 2,
@@ -407,7 +407,7 @@ Replay version: 2.46.1.75132
             "recastCooldown": 1.0
           },
           "shortTooltip": "Stab gains an additional charge",
-          "fullTooltip": "Symbiote's Stab gains <c val=\"#bfd4fd\">1</c> additional charge and its cooldown is reduced by <c val=\"#bfd4fd\">.5</c> seconds.",
+          "fullTooltip": "Symbiote's Stab gains <c val=\"bfd4fd\">1</c> additional charge and its cooldown is reduced by <c val=\"bfd4fd\">.5</c> seconds.",
           "abilityType": "Q",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -421,7 +421,7 @@ Replay version: 2.46.1.75132
           "name": "Soma Transference",
           "icon": "storm_ui_icon_abathur_spikeburst.png",
           "shortTooltip": "Spike Burst heals for each Hero hit",
-          "fullTooltip": "Symbiote's Spike Burst heals the host for <c val=\"#bfd4fd\">64~~0.04~~</c> Health per enemy Hero hit.",
+          "fullTooltip": "Symbiote's Spike Burst heals the host for <c val=\"bfd4fd\">64~~0.04~~</c> Health per enemy Hero hit.",
           "abilityType": "W",
           "sort": 2,
           "abilityTalentLinkIds": [
@@ -435,7 +435,7 @@ Replay version: 2.46.1.75132
           "name": "Bombard Strain",
           "icon": "storm_ui_icon_abathur_spawnlocust_var1.png",
           "shortTooltip": "Locusts gain a ranged attack, increased duration",
-          "fullTooltip": "Locust's Basic Attacks become a long-range siege attack and their duration is increased by <c val=\"#bfd4fd\">75%</c>.",
+          "fullTooltip": "Locust's Basic Attacks become a long-range siege attack and their duration is increased by <c val=\"bfd4fd\">75%</c>.",
           "abilityType": "Trait",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -450,7 +450,7 @@ Replay version: 2.46.1.75132
           "name": "Envenomed Spikes",
           "icon": "storm_ui_icon_abathur_spikeburst.png",
           "shortTooltip": "Spike Burst Slows Move Speed",
-          "fullTooltip": "Abathur's Symbiote's Spike Burst also Slows enemy Movement Speed by <c val=\"#bfd4fd\">40%</c> for <c val=\"#bfd4fd\">2</c> seconds.",
+          "fullTooltip": "Abathur's Symbiote's Spike Burst also Slows enemy Movement Speed by <c val=\"bfd4fd\">40%</c> for <c val=\"bfd4fd\">2</c> seconds.",
           "abilityType": "W",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -464,7 +464,7 @@ Replay version: 2.46.1.75132
           "name": "Adrenaline Boost",
           "icon": "storm_ui_icon_abathur_carapace.png",
           "shortTooltip": "Carapace increases Move Speed",
-          "fullTooltip": "Symbiote's Carapace increases the Movement Speed of the target by <c val=\"#bfd4fd\">40%</c> for <c val=\"#bfd4fd\">3.5</c> seconds.",
+          "fullTooltip": "Symbiote's Carapace increases the Movement Speed of the target by <c val=\"bfd4fd\">40%</c> for <c val=\"bfd4fd\">3.5</c> seconds.",
           "abilityType": "E",
           "sort": 2,
           "abilityTalentLinkIds": [
@@ -478,7 +478,7 @@ Replay version: 2.46.1.75132
           "name": "Volatile Mutation",
           "icon": "storm_ui_icon_abathur_volatilemutation.png",
           "shortTooltip": "Heroic summons radiate damage",
-          "fullTooltip": "Ultimate Evolution clones and Monstrosities deal <c val=\"#bfd4fd\">137~~0.04~~</c> damage to nearby enemies every <c val=\"#bfd4fd\">3</c> seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for <c val=\"#bfd4fd\">75%</c> of the damage dealt.",
+          "fullTooltip": "Ultimate Evolution clones and Monstrosities deal <c val=\"bfd4fd\">137~~0.04~~</c> damage to nearby enemies every <c val=\"bfd4fd\">3</c> seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for <c val=\"bfd4fd\">75%</c> of the damage dealt.",
           "abilityType": "Heroic",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -493,7 +493,7 @@ Replay version: 2.46.1.75132
           "icon": "storm_ui_icon_abathur_spawnlocust.png",
           "cooldownTooltip": "Cooldown: 45 seconds",
           "shortTooltip": "Spawn a group of Locusts",
-          "fullTooltip": "Activate to spawn <c val=\"#bfd4fd\">3</c> Locusts at a nearby location.",
+          "fullTooltip": "Activate to spawn <c val=\"bfd4fd\">3</c> Locusts at a nearby location.",
           "abilityType": "Active",
           "isActive": true,
           "sort": 4
@@ -506,11 +506,14 @@ Replay version: 2.46.1.75132
           "name": "Evolutionary Link",
           "icon": "storm_ui_icon_abathur_ultimateevolution.png",
           "shortTooltip": "Ultimate Evolution target gets a Shield",
-          "fullTooltip": "Increase the duration of Ultimate Evolution by <c val=\"#bfd4fd\">50%</c>.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to <c val=\"#bfd4fd\">25%</c> of their maximum Health.  Refreshes every <c val=\"#bfd4fd\">5</c> seconds.",
+          "fullTooltip": "Increase the duration of Ultimate Evolution by <c val=\"bfd4fd\">50%</c>.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to <c val=\"bfd4fd\">25%</c> of their maximum Health.  Refreshes every <c val=\"bfd4fd\">5</c> seconds.",
           "abilityType": "Heroic",
           "sort": 1,
           "abilityTalentLinkIds": [
             "AbathurUltimateEvolution"
+          ],
+          "prerequisiteTalentIds": [
+            "AbathurHeroicAbilityUltimateEvolution"
           ]
         },
         {
@@ -519,11 +522,14 @@ Replay version: 2.46.1.75132
           "name": "Evolution Complete",
           "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
           "shortTooltip": "Monstrosity gains Attack Damage",
-          "fullTooltip": "Increase Monstrosity's Basic Attack damage by <c val=\"#bfd4fd\">100%</c>.",
+          "fullTooltip": "Increase Monstrosity's Basic Attack damage by <c val=\"bfd4fd\">100%</c>.",
           "abilityType": "Heroic",
           "sort": 2,
           "abilityTalentLinkIds": [
             "AbathurEvolveMonstrosity"
+          ],
+          "prerequisiteTalentIds": [
+            "AbathurHeroicAbilityEvolveMonstrosity"
           ]
         },
         {
@@ -585,7 +591,7 @@ Replay version: 2.46.1.75132
                 },
                 "cooldownTooltip": "Charge Cooldown: 3 seconds",
                 "shortTooltip": "Shoots a spike that deals damage to the first enemy it contacts.",
-                "fullTooltip": "Shoots a spike towards target area that deals <c val=\"#bfd4fd\">119~~0.04~~</c> damage to the first enemy it contacts.",
+                "fullTooltip": "Shoots a spike towards target area that deals <c val=\"bfd4fd\">119~~0.04~~</c> damage to the first enemy it contacts.",
                 "abilityType": "Q"
               },
               {
@@ -595,7 +601,7 @@ Replay version: 2.46.1.75132
                 "icon": "storm_ui_icon_abathur_spikeburst.png",
                 "cooldownTooltip": "Cooldown: 6 seconds",
                 "shortTooltip": "Damage nearby enemies",
-                "fullTooltip": "Deals <c val=\"#bfd4fd\">120~~0.04~~</c> damage to nearby enemies.",
+                "fullTooltip": "Deals <c val=\"bfd4fd\">120~~0.04~~</c> damage to nearby enemies.",
                 "abilityType": "W"
               },
               {
@@ -604,7 +610,7 @@ Replay version: 2.46.1.75132
                 "name": "Carapace",
                 "icon": "storm_ui_icon_abathur_carapace.png",
                 "cooldownTooltip": "Cooldown: 6 seconds",
-                "fullTooltip": "Shields the assisted ally for <c val=\"#bfd4fd\">150~~0.04~~</c>. Allied Heroes are healed for <c val=\"#bfd4fd\">22~~0.04~~</c> Health per second while the Shield is active. Lasts for <c val=\"#bfd4fd\">6</c> seconds.",
+                "fullTooltip": "Shields the assisted ally for <c val=\"bfd4fd\">150~~0.04~~</c>. Allied Heroes are healed for <c val=\"bfd4fd\">22~~0.04~~</c> Health per second while the Shield is active. Lasts for <c val=\"bfd4fd\">6</c> seconds.",
                 "abilityType": "E"
               }
             ],
@@ -642,6 +648,6 @@ Replay version: 2.46.1.75132
       }
     ]
   },
-...
+…
 }
 ```
