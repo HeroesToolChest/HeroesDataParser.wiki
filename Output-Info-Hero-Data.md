@@ -57,7 +57,7 @@ Can be used to determine the cost of the hero.
 Can be found from the `Behavior Veterancy Data` when parsing data.
 
 ### Ratings
-These are found on the Heroes of the Storm website
+These are found on the Heroes of the Storm website.
 
 ### Weapon Period
 The cooldown of the weapon. To get the attacks per second use the following formula:
