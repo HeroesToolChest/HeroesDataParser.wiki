@@ -1,4 +1,4 @@
-Replay version: 2.47.0.75589
+Replay version: 2.48.1.76517
 ```
 <Heroes>
   <Abathur name="Abathur" unitId="HeroAbathur" hyperlinkId="Abathur" attributeId="Abat" difficulty="Very Hard" franchise="Starcraft" gender="Neutral" title="Evolution Master" innerRadius="0.75" radius="0.75" releaseDate="2014-03-13" sight="12" speed="4.8398" type="Melee" rarity="Legendary">
@@ -114,7 +114,7 @@ Replay version: 2.47.0.75589
       </Voice>
     </Abilities>
     <SubAbilities>
-      <AbathurEvolveMonstrosity>
+      <AbathurEvolveMonstrosity_x007C_AbathurEvolveMonstrosityHotbar_x007C_Heroic>
         <Heroic>
           <AbathurEvolveMonstrosityActiveSymbiote buttonId="EvolveMonstrosityActiveHotbar" name="Evolve Monstrosity Active" abilityType="Heroic">
             <Icon>storm_ui_icon_abathur_evolvemonstrosity.png</Icon>
@@ -122,7 +122,7 @@ Replay version: 2.47.0.75589
             <FullTooltip>Activate to cast Symbiote on Abathur's Monstrosity.</FullTooltip>
           </AbathurEvolveMonstrosityActiveSymbiote>
         </Heroic>
-      </AbathurEvolveMonstrosity>
+      </AbathurEvolveMonstrosity_x007C_AbathurEvolveMonstrosityHotbar_x007C_Heroic>
     </SubAbilities>
     <Talents>
       <Level1>
@@ -379,6 +379,13 @@ Replay version: 2.47.0.75589
                 <FullTooltip>Shields the assisted ally for &lt;c val="bfd4fd"&gt;150~~0.04~~&lt;/c&gt;. Allied Heroes are healed for &lt;c val="bfd4fd"&gt;22~~0.04~~&lt;/c&gt; Health per second while the Shield is active. Lasts for &lt;c val="bfd4fd"&gt;6&lt;/c&gt; seconds.</FullTooltip>
               </AbathurSymbioteCarapace>
             </Basic>
+            <Heroic>
+              <AbathurAssumingDirectControlCancel buttonId="AbathurSymbioteCancel" name="Cancel Symbiote" abilityType="Heroic">
+                <Icon>hud_btn_bg_ability_cancel.png</Icon>
+                <CooldownTooltip>Cooldown: 1.5 seconds</CooldownTooltip>
+                <FullTooltip>Cancels the Symbiote ability.</FullTooltip>
+              </AbathurAssumingDirectControlCancel>
+            </Heroic>
             <Mount>
               <AbathurMonstrosityDeepTunnel buttonId="AbathurMonstrosityDeepTunnel" name="Deep Tunnel" abilityType="Z">
                 <Icon>storm_ui_icon_abathur_mount.png</Icon>
@@ -388,17 +395,6 @@ Replay version: 2.47.0.75589
               </AbathurMonstrosityDeepTunnel>
             </Mount>
           </Abilities>
-          <SubAbilities>
-            <AbathurSymbiote>
-              <Heroic>
-                <AbathurAssumingDirectControlCancel buttonId="AbathurSymbioteCancel" name="Cancel Symbiote" abilityType="Heroic">
-                  <Icon>hud_btn_bg_ability_cancel.png</Icon>
-                  <CooldownTooltip>Cooldown: 1.5 seconds</CooldownTooltip>
-                  <FullTooltip>Cancels the Symbiote ability.</FullTooltip>
-                </AbathurAssumingDirectControlCancel>
-              </Heroic>
-            </AbathurSymbiote>
-          </SubAbilities>
         </AbathurSymbiote>
       </AbathurSymbiote>
     </HeroUnits>
