@@ -11,7 +11,7 @@ The `val` attribute for `<c>` and `<s>` tags sometimes contains a color hex valu
 
 Internally the `c` ones signifies that it's a constant with a hex value while the `s` is a style and contains other things such a height, template, font style, etc...
 
-The file with all the constants and styles is located at `\core.stormmod\base.stormdata\ui\fonstyles.stormstyle`.
+The file with all the constants and styles is located at `\core.stormmod\base.stormdata\ui\fontstyles.stormstyle`. This file can be extracted using the `extract` command.
 
 Please note the text variables were all set to uppercase.
 
