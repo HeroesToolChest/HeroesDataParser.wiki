@@ -88,3 +88,32 @@ Only for talents. If true, the associated AbilityType is a quest.
 
 ### Talent - AbilityTalentLinkIds
 Only for talents. Ability and talent name ids that the talent affects or upgrades.  These are the ability tooltip talent expanders for abilities.  It's when you hover over an ability and it shows the talent name in yellow text.
+
+## Sub-Abilities
+Sub-ability example
+```
+    "subAbilities": [
+      {
+        "AbathurEvolveMonstrosity|AbathurEvolveMonstrosityHotbar|Heroic": {
+          "heroic": [
+            {
+              "nameId": "AbathurEvolveMonstrosityActiveSymbiote",
+              "buttonId": "EvolveMonstrosityActiveHotbar",
+              "name": "Evolve Monstrosity Active",
+              "icon": "storm_ui_icon_abathur_evolvemonstrosity.png",
+              "cooldownTooltip": "Cooldown: 4 seconds",
+              "fullTooltip": "Activate to cast Symbiote on Abathur's Monstrosity.",
+              "abilityType": "Heroic"
+            }
+          ]
+        }
+      }
+    ],
+```
+`Evolve Monstrosity Active` is the sub-ability with a parent link of `AbathurEvolveMonstrosity|AbathurEvolveMonstrosityHotbar|Heroic`
+
+The parent link follows the format
+```
+<nameId>|<buttonId>|<abilityType>|<isPassive>
+```
+If `isPassive` is false, then it will not show. If there is no `abilityType` then the parent link is a talent and NOT an ability.
