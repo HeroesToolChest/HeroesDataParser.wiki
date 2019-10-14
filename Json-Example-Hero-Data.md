@@ -1,4 +1,4 @@
-Replay version: 2.47.0.75589
+Replay version: 2.48.1.76517
 ```
 {
   "Abathur": {
@@ -184,7 +184,7 @@ Replay version: 2.47.0.75589
     },
     "subAbilities": [
       {
-        "AbathurEvolveMonstrosity": {
+        "AbathurEvolveMonstrosity|AbathurEvolveMonstrosityHotbar|Heroic": {
           "heroic": [
             {
               "nameId": "AbathurEvolveMonstrosityActiveSymbiote",
@@ -614,6 +614,17 @@ Replay version: 2.47.0.75589
                 "abilityType": "E"
               }
             ],
+            "heroic": [
+              {
+                "nameId": "AbathurAssumingDirectControlCancel",
+                "buttonId": "AbathurSymbioteCancel",
+                "name": "Cancel Symbiote",
+                "icon": "hud_btn_bg_ability_cancel.png",
+                "cooldownTooltip": "Cooldown: 1.5 seconds",
+                "fullTooltip": "Cancels the Symbiote ability.",
+                "abilityType": "Heroic"
+              }
+            ],
             "mount": [
               {
                 "nameId": "AbathurMonstrosityDeepTunnel",
@@ -626,24 +637,7 @@ Replay version: 2.47.0.75589
                 "abilityType": "Z"
               }
             ]
-          },
-          "subAbilities": [
-            {
-              "AbathurSymbiote": {
-                "heroic": [
-                  {
-                    "nameId": "AbathurAssumingDirectControlCancel",
-                    "buttonId": "AbathurSymbioteCancel",
-                    "name": "Cancel Symbiote",
-                    "icon": "hud_btn_bg_ability_cancel.png",
-                    "cooldownTooltip": "Cooldown: 1.5 seconds",
-                    "fullTooltip": "Cancels the Symbiote ability.",
-                    "abilityType": "Heroic"
-                  }
-                ]
-              }
-            }
-          ]
+          }
         }
       }
     ]
