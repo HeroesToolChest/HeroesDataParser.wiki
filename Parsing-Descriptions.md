@@ -15,6 +15,8 @@ The file with all the constants and styles is located at `\core.stormmod\base.st
 
 Please note the text variables were all set to uppercase.
 
+**Legacy Table, not being updated anymore**
+
 | Text Variable  | Hex Value |
 | ------------- | ------------- |
 | #ABILITYPASSIVE | 00FF90 |
