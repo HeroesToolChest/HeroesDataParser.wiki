@@ -79,8 +79,8 @@ The id for the button. For abilities, should be combined with the `nameId` to ma
 ### Ability/Talent - AbilityType
 The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
 
-### Talent - IsActive
-Only for talents.  If true, the associated AbilityType is activable (requires a button press to use).
+### Ability/Talent - IsActive
+If true, the associated the talent or ability is activable (requires a button press to use). For abilities the default is true.
 
 ### Talent - IsQuest
 Only for talents. If true, the associated AbilityType is a quest.
