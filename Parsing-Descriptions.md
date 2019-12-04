@@ -3,6 +3,8 @@
 - There are no nested tags
 - All [color tags](/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#color-values)  are `<c val=""></c>` or `<s val=""></s>`
 - [Image tags](/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#image-tags) `<img path="" ... />` all start with `<image path=` and are self-closing
+- Error tags `##ERROR##`only appear in raw descriptions (0)
+  - The error tag means the number left of the tag is incorrect as it was not parsed correctly
 
 ## Color values
 **Beginning with v4.0.0, the variable names are automatically replaced with the hex value and as such the table below will not be updated anymore.**
