@@ -1,4 +1,4 @@
-Replay version: 2.48.1.76517
+Game version: 2.48.1.76517
 ```
 {
   "Abathur": {
