@@ -1,4 +1,4 @@
-Replay version: 2.46.1.75132
+Game version: 2.46.1.75132
 ```
 <Units>
     <AbathurEvolvedMonstrosity name="Evolved Monstrosity" hyperlinkId="AbathurEvolvedMonstrosity" innerRadius="0.375" radius="1" sight="9" speed="4" damageType="Summon">
