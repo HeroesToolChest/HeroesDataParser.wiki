@@ -1,4 +1,4 @@
-Replay version: 2.44.0.73016
+Game version: 2.44.0.73016
 
 ```
 <Sprays>
