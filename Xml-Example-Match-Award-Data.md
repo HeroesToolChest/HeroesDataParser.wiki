@@ -1,4 +1,4 @@
-Replay version: 2.46.1.75132
+Game version: 2.46.1.75132
 ```
 <Awards>
   <ClutchHealer name="Clutch Healer" gameLink="EndOfMatchAwardClutchHealerBoolean" tag="AwCH">
