@@ -1,4 +1,4 @@
-Replay version: 2.48.1.76517
+Game version: 2.48.1.76517
 ```
 <Heroes>
   <Abathur name="Abathur" unitId="HeroAbathur" hyperlinkId="Abathur" attributeId="Abat" difficulty="Very Hard" franchise="Starcraft" gender="Neutral" title="Evolution Master" innerRadius="0.75" radius="0.75" releaseDate="2014-03-13" sight="12" speed="4.8398" type="Melee" rarity="Legendary">
