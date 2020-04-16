@@ -1,3 +1,5 @@
+Reward Portrait data should be used along with the Portrait Pack data.
+
 ## Properties
 ### Id
 Each item starts with an identifier.
