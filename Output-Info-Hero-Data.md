@@ -94,9 +94,10 @@ Sub-ability example
 ```
     "subAbilities": [
       {
-        "AbathurEvolveMonstrosity|AbathurEvolveMonstrosityHotbar|Heroic": {
+        "AbathurEvolveMonstrosity|AbathurEvolveMonstrosityHotbar|Heroic": { // this is the parent link
           "heroic": [
             {
+              // this is the subability
               "nameId": "AbathurEvolveMonstrosityActiveSymbiote",
               "buttonId": "EvolveMonstrosityActiveHotbar",
               "name": "Evolve Monstrosity Active",
