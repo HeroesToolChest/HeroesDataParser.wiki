@@ -71,10 +71,10 @@ Ragnaros weapon period is 1.2
 ```
 
 ### Ability/Talent - NameId
-Identifier for talents in the replay file. For abilities, should be combined with the `buttonId` to make a unique identifier. If it's an ability, a true unique identifier should be made with `nameId`, `buttonId`, `abilityType`, and `isPassive`
+A non-unique indentifier. For talents, should be combined with the `buttonId` to make a unique identifier. If it's an ability, a unique identifier should be made with `nameId`, `buttonId`, `abilityType`, and `isPassive`
 
 ### Ability/Talent - ButtonId
-The id for the button. For abilities, should be combined with the `nameId` to make a unique identifier. If it's an ability, a true unique identifier should be made with `nameId`, `buttonId`, `abilityType`, and `isPassive`
+The id for the button. For talents, should be combined with the `nameId` to make a unique identifier. If it's an ability, a unique identifier should be made with `nameId`, `buttonId`, `abilityType`, and `isPassive`
 
 ### Ability/Talent - AbilityType
 The ability that the ability or talent is associated with. This value should be the same as the ingame value in the top-right corner of the talent tooltips.
