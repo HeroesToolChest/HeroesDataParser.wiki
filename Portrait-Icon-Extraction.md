@@ -18,7 +18,7 @@ In order to extract the portrait icons from the texture sheets it will involve m
 
 **Before beginning, to ensure that the latest and correct texture sheets are being found either rename the `cache` folder or completely delete it. Then start Heroes of the Storm and wait for it to download all files (this is in the game not the Battle.net launcher). To confirm all files are downloaded go to the portrait collection.**
 
-To get a jump start on the portrait extraction, start with the [Auto-Extract](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction/_edit#auto-extract) section, otherwise go to [Manual Extraction](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction/_edit#manual-extraction).
+To get a jump start on the portrait extraction, start with the [Auto-Extract](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction#auto-extract) section, otherwise go to [Manual Extraction](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction#manual-extraction).
 
 ## Auto-Extract
 The `portrait-auto-extract` command works by reading from the `portrait-auto-extract.xml` file (or through another file set by the `--xml-auto-extract` option). This file contains a collection of the portrait texture sheet image names along with the original texture sheet file name (the hash name). The Zero element is the name of the first portrait icon in the texture sheet (slot 0). It's used to help confirm the correct texture sheet.
@@ -28,7 +28,7 @@ The `portrait-auto-extract` command works by reading from the `portrait-auto-ext
 
 Run the command and wait for it to finish.
 
-Depending on the output messages at the end, it may or may not have extracted all the images from the texture sheets. If there is a message in yellow that means [manual extraction](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction/_edit#manual-extraction) is required for the rest.
+Depending on the output messages at the end, it may or may not have extracted all the images from the texture sheets. If there is a message in yellow that means [manual extraction](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction#manual-extraction) is required for the rest.
 
 ## Manual Extraction
 Depending on whether the auto-extract was performed successfully or not, this step will take little to a long time to complete.
