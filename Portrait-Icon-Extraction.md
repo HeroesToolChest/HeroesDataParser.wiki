@@ -24,7 +24,7 @@ To get a jump start on the portrait extraction, start with the [Auto-Extract](ht
 The `portrait-auto-extract` command works by reading from the `portrait-auto-extract.xml` file (or through another file set by the `--xml-auto-extract` option). This file contains a collection of the portrait texture sheet image names along with the original texture sheet file name (the hash name). The Zero element is the name of the first portrait icon in the texture sheet (slot 0). It's used to help confirm the correct texture sheet.
 
 **Before running the command keep in mind the following!**
-- The hash file names are from the `US` region, they are most likely the same for `EU` and `KR`. `CN` **might** be different.
+- The hash file names are from the `US` region, they **might** be different for other regions.
 
 Run the command and wait for it to finish.
 
@@ -43,7 +43,9 @@ Run the `portrait-extract` command. Only provide the first two arguments and be 
 
 A list of all the image file names associated with that image file will be displayed in order of the icon slot.
 
-It will then prompt for the original texture sheet name, which is a file name in the texture sheet directory (the .dds files copied from the battle.net cache).
+It will then prompt for the original texture sheet name, which is a file name in the texture sheet directory.
 
-This is where manual intervention is involved.
+To find the original texture sheet name, it will manually require matching up the displayed image file names to the associated texture sheet. The displayed list of image file names will help.
+
+If successful, the portrait icons will be extracted.
 
