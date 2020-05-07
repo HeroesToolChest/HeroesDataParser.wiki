@@ -3,6 +3,7 @@
 - [Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
 - [Overrides Files](../wiki/Override-Files) - Information about the override files
 - [Animated Images](../wiki/Animated-Images) - Information about the animated image files
+- [Portrait Icon Extraction](../wiki/Portrait-Icon-Extraction) - Information about extracting portrait icons
 - Output Info- Describes and explains **some** properties of the output
   - [Output Info Hero Data](../wiki/Output-Info-Hero-Data)
   - [Output Info Unit Data](../wiki/Output-Info-Unit-Data)
