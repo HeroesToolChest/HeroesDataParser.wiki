@@ -3,9 +3,10 @@
 - All [color tags](/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#color-values)  are `<c val=""></c>` or `<s val=""></s>`
 - [Image tags](/koliva8245/HeroesDataParser/wiki/Parsing-Descriptions#image-tags) `<img path="" ... />` all start with `<image path=` and are self-closing
 - There are no nested tags
-  - A nested tag,for example, is `<c val="FFFFFF"><c val="AAAAAA"></c></c>`
+  - A nested tag, for example, is `<c val="FFFFFF"><c val="AAAAAA"></c></c>`
 - Error tags `##ERROR##`only appear in raw descriptions (0)
   - The error tag means the number left of the tag is incorrect as it was not parsed correctly
+  - For example `<c val=\"#TooltipNumbers\">0##ERROR##</c>`
 
 ## Color values
 The `val` attribute for `<c>` and `<s>` tags sometimes contains a color hex value and other times a text variable.
