@@ -22,12 +22,13 @@ Creating an animation is pretty straight forward.  Looking at the spray examples
 
 Emoticons are a little more complicated, having multiple columns and rows on the texture sheet.
 
-Spray and Emoticon data both have the following available: `texture`, `frames`, and `duration`.  Emoticons also have `width`.
+Spray and Emoticon data both have the following available: `texture`, `frames`, and `duration`.  Emoticons also have `width` and `height`.
 
 `Texture:` the texture sheet in `.png` format.  
 `Frames:` how many "images" there are on a texture sheet.  
 `Duration:` how long each frame (image) will last before change to the next frame.  
 `Width:` the width size of the frame.  
+`Height:` the height size of the frame.  
 
 ### Emoticons
 Pseudocode to get the frames from the texture sheet.
@@ -42,6 +43,10 @@ Set image_height = max_height
 
 // load up the texture file
 Set texture = data.texture
+
+// if data.row is available then use it to calculate the height
+if data.rows exists
+  max_height = image_height = data.texture.height / rows
 
 For i = 0 to data.frames
   // calculate the x and y position (0,0 is top left) to find location of frame on texture sheet
