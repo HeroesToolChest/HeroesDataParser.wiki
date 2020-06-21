@@ -34,24 +34,23 @@ Spray and Emoticon data both have the following available: `texture`, `frames`, 
 Pseudocode to get the frames from the texture sheet.
 
 ```
-Set max_width = 40
-Set max_height = 32
-
-// this is the size of each frame
-Set image_width = data.width
-Set image_height = max_height
-
 // load up the texture file
-Set texture = data.texture
+Set original_texture = data.texture
 
-// if data.row is available then use it to calculate the height
-if data.rows exists
-  max_height = image_height = data.texture.height / rows
+// calculate the frame height
+Set image_height = original_texture.height
+if (data.texture.rows is not null)
+  image_height = original_texture.height / data.texture.rows
+
+// calculate the frame width
+Set image_width = original_texture.width
+if (data.texture.columns is not null)
+  image_width = original_texture.width / data.texture.columns
 
 For i = 0 to data.frames
   // calculate the x and y position (0,0 is top left) to find location of frame on texture sheet
-  set x_position = (i mod (texture.width / max_width)) * max_width
-  set y_position = floor(i / (texture.width / max_width)) * max_height
+  set x_position = (i mod (original_texture.width / image_width)) * image_width
+  set y_position = floor(i / (original_texture.width / image_width)) * image_height
 
   // to get the frame from the texture sheet
   // use the x_position and y_position along with the image_width and image_height
@@ -62,14 +61,12 @@ For i = 0 to data.frames
 ```
 
 ### Sprays
-Though simpler than emoticons, the same algorithm from emoticons can be used except for different initial variables.
+Though simpler than emoticons, the same algorithm from emoticons can be used except the calculation for frame width is different.
 ```
-Set max_width = 256
-Set max_height = 256
-
-// this is the size of each frame
-Set image_width = max_width
-Set image_height = max_height
+// calculate the frame width
+Set image_width = original_texture.width
+if (data.frames > 0)
+  image_width = original_texture.width / data.frames
 ```
 
 ### Notes
