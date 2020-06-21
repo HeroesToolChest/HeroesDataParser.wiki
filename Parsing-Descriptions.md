@@ -7,6 +7,7 @@
 - Error tags `##ERROR##`only appear in raw descriptions (0)
   - The error tag means the number left of the tag is incorrect as it was not parsed correctly
   - For example `<c val=\"#TooltipNumbers\">0##ERROR##</c>`
+- `<sp/>` tags are simply a space
 
 ## Color values
 The `val` attribute for `<c>` and `<s>` tags sometimes contains a color hex value and other times a text variable.
