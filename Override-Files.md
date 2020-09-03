@@ -12,6 +12,7 @@ The file(s) can be found in the `dataoverrides` folder.
 [unit-overrides.xml](../wiki/Override-Files#unit-overridesxml)  
 
 ### hero-overrides.xml
+- _78725.xml
 - _75792.xml
 
 ***
