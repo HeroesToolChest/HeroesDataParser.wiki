@@ -49,3 +49,8 @@ To find the original texture sheet name, it will manually require matching up th
 
 If successful, the portrait icons will be extracted.
 
+## Tips
+To help speed up the manual extraction of matching up the image file names to the texture sheet, the `--delete-file` option for the `portrait-auto-extract` and `portrait-extract` commands will delete the texture sheet image file after the extraction process.
+
+For the auto extraction process, run the `portrait-cache` command first and set the `portrait-auto-extract` `cache-directory-path` argument to the portrait cache directory. With the `--delete-file` option set, the auto extractor will delete the texture sheet after being used.
+
