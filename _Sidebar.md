@@ -16,6 +16,10 @@
   - [Emoticon Data](../wiki/Output-Info-Emoticon-Data)
   - [Emoticon Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
   - [Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
+  - [Boost Data](../wiki/Output-Info-Boost-Data)
+  - [Bundle Data](../wiki/Output-Info-Bundle-Data)
+  - [Loot Chest Data](../wiki/Output-Info-Loot-Chest-Data)
+  - [Type Description Data](../wiki/Output-Info-Type-Description-Data)
 - Xml Examples
   - [Hero Data](../wiki/Xml-Example-Hero-Data)
   - [Unit Data](../wiki/Xml-Example-Unit-Data)
