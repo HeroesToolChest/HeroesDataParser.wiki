@@ -12,6 +12,6 @@ Game version: 2.53.0.83086
     <SearchText>White Pink</SearchText>
     <InfoText>Abathur, the Evolution Master of Kerrigan's Swarm, works ceaselessly to improve the zerg from the genetic level up. His hate for chaos and imperfection almost rivals his hatred of pronouns.</InfoText>
   </AbathurBone>
-…
+  ...
 </HeroSkins>
 ```
