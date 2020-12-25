@@ -38,6 +38,10 @@
   - [Xml Example Emoticon Data](../wiki/Xml-Example-Emoticon-Data)
   - [Xml Example Emoticon Pack Data](../wiki/Xml-Example-Emoticon-Pack-Data)
   - [Xml Example Behavior Veterancy Data](../wiki/Xml-Example-Behavior-Veterancy-Data)
+  - [Xml Example Boost Data](../wiki/Xml-Example-Boost-Data)
+  - [Xml Example Bundle Data](../wiki/Xml-Example-Bundle-Data)
+  - [Xml Example Loot Chest Data](../wiki/Xml-Example-Loot-Chest-Data)
+  - [Xml Example Type Description Data](../wiki/Xml-Example-Type-Description-Data)
 - Json Examples
   - [Json Example Hero Data](../wiki/Json-Example-Hero-Data)
   - [Json Example Unit Data](../wiki/Json-Example-Unit-Data)
@@ -53,7 +57,10 @@
   - [Json Example Emoticon Data](../wiki/Json-Example-Emoticon-Data)
   - [Json Example Emoticon Pack Data](../wiki/Json-Example-Emoticon-Pack-Data)
   - [Json Example Behavior Veterancy Data](../wiki/Json-Example-Behavior-Veterancy-Data)
-
+  - [Json Example Boost Data](../wiki/Json-Example-Boost-Data)
+  - [Json Example Bundle Data](../wiki/Json-Example-Bundle-Data)
+  - [Json Example Loot Chest Data](../wiki/Json-Example-Loot-Chest-Data)
+  - [Json Example Type Description Data](../wiki/Json-Example-Type-Description-Data)
 ***
 
 Build support: 75132 and higher
