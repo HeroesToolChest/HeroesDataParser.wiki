@@ -21,4 +21,4 @@ The text used for sorting in alphabetical ordering purposes.
 Text used for searching. Space delimited.
 
 ### VariationMounts
-A collection of mount variations associated with this mount. These are mount ids.
+An array of mount variations associated with this mount. These are mount ids.
