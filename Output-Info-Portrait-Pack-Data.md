@@ -8,7 +8,7 @@ Each item starts with an identifier.
 The real name of the item.
 
 ### HyperlinkId
-Also known as a short name. May not be unique.
+Also known as a short name.
 
 ### Event
 The in-game special event that is associated with this item.
