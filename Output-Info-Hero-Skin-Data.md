@@ -15,4 +15,10 @@ The text used for sorting in alphabetical ordering purposes.
 Text used for searching. Space delimited.
 
 ### Features
-Array of special skin features.  Found in the game's store collection.
+An array of special skin features.  Found in the game's store collection.
+
+### VariationSkins
+An array of skin variations associated with this skin. These are hero skin ids.
+
+### VoiceLines
+An array of voice lines associated with this skin. These are voice line ids.
