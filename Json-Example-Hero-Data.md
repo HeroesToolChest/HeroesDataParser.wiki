@@ -1,4 +1,4 @@
-Game version: 2.48.1.76517
+Game version: 2.53.0.83086
 ```
 {
   "Abathur": {
@@ -20,6 +20,7 @@ Game version: 2.48.1.76517
     "scalingLinkId": "HeroDummyVeterancy",
     "searchText": "Abathur Zerg Swarm HotS Heart of the Swarm StarCraft II 2 SC2 Star2 Starcraft2 SC slug",
     "description": "A unique Hero that can manipulate the battle from anywhere on the map.",
+    "infoText": "Abathur, the Evolution Master of Kerrigan's Swarm, works ceaselessly to improve the zerg from the genetic level up. His hate for chaos and imperfection almost rivals his hatred of pronouns.",
     "descriptors": [
       "Ganker",
       "Helper",
@@ -73,6 +74,24 @@ Game version: 2.48.1.76517
         "damage": 26.0,
         "damageScale": 0.04
       }
+    ],
+    "skins": [
+      "AbathurUltimate",
+      "AbathurPajamathur",
+      "AbathurSkelethur",
+      "AbathurMecha"
+    ],
+    "variationSkins": [
+      "AbathurBone",
+      "AbathurChar",
+      "AbathurBaseVar3"
+    ],
+    "voiceLines": [
+      "AbathurBase_VoiceLine01",
+      "AbathurBase_VoiceLine02",
+      "AbathurBase_VoiceLine03",
+      "AbathurBase_VoiceLine04",
+      "AbathurBase_VoiceLine05"
     ],
     "abilities": {
       "basic": [
@@ -133,8 +152,9 @@ Game version: 2.48.1.76517
           "icon": "storm_ui_icon_abathur_spawnlocust.png",
           "cooldownTooltip": "Cooldown: 15 seconds",
           "shortTooltip": "Spawn locusts that attack down the nearest lane",
-          "fullTooltip": "Spawns a Locust to attack down the nearest lane every <c val=\"bfd4fd\">15</c> seconds. Locusts last for <c val=\"bfd4fd\">16</c> seconds, have <c val=\"bfd4fd\">316~~0.04~~</c> health and deal <c val=\"bfd4fd\">46~~0.04~~</c> damage with each Basic Attack.",
-          "abilityType": "Trait"
+          "fullTooltip": "Spawns a Locust to attack down the nearest lane every <c val=\"bfd4fd\">15</c> seconds. Locusts last for <c val=\"bfd4fd\">16</c> seconds, have <c val=\"bfd4fd\">350~~0.04~~</c> health and deal <c val=\"bfd4fd\">46~~0.04~~</c> damage with each Basic Attack, dealing <c val=\"bfd4fd\">25%</c> bonus damage to enemy Structures.",
+          "abilityType": "Trait",
+          "isActive": false
         }
       ],
       "mount": [
@@ -226,8 +246,8 @@ Game version: 2.48.1.76517
             "countStart": 3,
             "recastCooldown": 0.0625
           },
-          "shortTooltip": "Toxic Nests deal more damage",
-          "fullTooltip": "Toxic Nests deal <c val=\"bfd4fd\">75%</c> more damage over <c val=\"bfd4fd\">3</c> seconds.",
+          "shortTooltip": "Toxic Nests deal more damage, reduce Armor",
+          "fullTooltip": "Toxic Nests deal <c val=\"bfd4fd\">75%</c> more damage over <c val=\"bfd4fd\">3</c> seconds and reduce the Armor of enemy Heroes hit by <c val=\"bfd4fd\">10</c> for <c val=\"bfd4fd\">4</c> seconds.",
           "abilityType": "W",
           "sort": 2,
           "abilityTalentLinkIds": [
@@ -240,7 +260,7 @@ Game version: 2.48.1.76517
           "name": "Reinforced Carapace",
           "icon": "storm_ui_icon_abathur_carapace.png",
           "shortTooltip": "Increase Carapace Shield",
-          "fullTooltip": "Increase the Shield amount of Carapace by 30%.",
+          "fullTooltip": "Increase the Shield amount of Carapace by 40%.",
           "abilityType": "E",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -306,8 +326,8 @@ Game version: 2.48.1.76517
             "countStart": 3,
             "recastCooldown": 0.0625
           },
-          "shortTooltip": "Increases Toxic Nest range, charges",
-          "fullTooltip": "Increase the range of Toxic Nest by <c val=\"bfd4fd\">30%</c>, reduce its cooldown by <c val=\"bfd4fd\">2</c> seconds, and add <c val=\"bfd4fd\">2</c> additional charges.",
+          "shortTooltip": "Increases Toxic Nest charges, duration",
+          "fullTooltip": "Increase the duration of Toxic Nests by <c val=\"bfd4fd\">45</c> seconds, reduce its cooldown by <c val=\"bfd4fd\">2</c> seconds, and add <c val=\"bfd4fd\">2</c> additional charges.",
           "abilityType": "W",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -478,7 +498,7 @@ Game version: 2.48.1.76517
           "name": "Volatile Mutation",
           "icon": "storm_ui_icon_abathur_volatilemutation.png",
           "shortTooltip": "Heroic summons radiate damage",
-          "fullTooltip": "Ultimate Evolution clones and Monstrosities deal <c val=\"bfd4fd\">137~~0.04~~</c> damage to nearby enemies every <c val=\"bfd4fd\">3</c> seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for <c val=\"bfd4fd\">75%</c> of the damage dealt.",
+          "fullTooltip": "Ultimate Evolution clones and Monstrosities deal <c val=\"bfd4fd\">137~~0.04~~</c> damage to nearby enemies every <c val=\"bfd4fd\">3</c> seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for <c val=\"bfd4fd\">100%</c> of the damage dealt.",
           "abilityType": "Heroic",
           "sort": 3,
           "abilityTalentLinkIds": [
@@ -506,7 +526,7 @@ Game version: 2.48.1.76517
           "name": "Evolutionary Link",
           "icon": "storm_ui_icon_abathur_ultimateevolution.png",
           "shortTooltip": "Ultimate Evolution target gets a Shield",
-          "fullTooltip": "Increase the duration of Ultimate Evolution by <c val=\"bfd4fd\">50%</c>.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to <c val=\"bfd4fd\">25%</c> of their maximum Health.  Refreshes every <c val=\"bfd4fd\">5</c> seconds.",
+          "fullTooltip": "Increase the duration of Ultimate Evolution by <c val=\"bfd4fd\">50%</c>.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to <c val=\"bfd4fd\">35%</c> of their maximum Health.  Refreshes every <c val=\"bfd4fd\">5</c> seconds.",
           "abilityType": "Heroic",
           "sort": 1,
           "abilityTalentLinkIds": [
@@ -564,6 +584,7 @@ Game version: 2.48.1.76517
         "AbathurSymbiote": {
           "name": "Symbiote",
           "hyperlinkId": "AbathurSymbiote",
+          "radius": 1.5,
           "sight": 4.0,
           "speed": 0.0117,
           "portraits": {
