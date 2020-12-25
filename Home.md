@@ -19,6 +19,10 @@
   - [Output Info Emoticon Data](../wiki/Output-Info-Emoticon-Data)
   - [Output Info Emotion Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
   - [Output Info Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
+  - [Output Info Boost Data](../wiki/Output-Info-Boost-Data)
+  - [Output Info Bundle Data](../wiki/Output-Info-Bundle-Data)
+  - [Output Info Loot Chest Data](../wiki/Output-Info-Loot-Chest-Data)
+  - [Output Info Type Description Data](../wiki/Output-Info-Type-Description-Data)
 - Xml Examples
   - [Xml Example Hero Data](../wiki/Xml-Example-Hero-Data)
   - [Xml Example Unit Data](../wiki/Xml-Example-Unit-Data)
