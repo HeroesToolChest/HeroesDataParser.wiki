@@ -35,6 +35,10 @@
   - [Emoticon Data](../wiki/Xml-Example-Emoticon-Data)
   - [Emoticon Pack Data](../wiki/Xml-Example-Emoticon-Pack-Data)
   - [Behavior Veterancy Data](../wiki/Xml-Example-Behavior-Veterancy-Data)
+  - [Boost Data](../wiki/Xml-Example-Boost-Data)
+  - [Bundle Data](../wiki/Xml-Example-Bundle-Data)
+  - [Loot Chest Data](../wiki/Xml-Example-Loot-Chest-Data)
+  - [Type Description Data](../wiki/Xml-Example-Type-Description-Data)
 - Json Examples
   - [Hero Data](../wiki/Json-Example-Hero-Data)
   - [Unit Data](../wiki/Json-Example-Unit-Data)
@@ -50,3 +54,7 @@
   - [Emoticon Data](../wiki/Json-Example-Emoticon-Data)
   - [Emoticon Pack Data](../wiki/Json-Example-Emoticon-Pack-Data)
   - [Behavior Veterancy Data](../wiki/Json-Example-Behavior-Veterancy-Data)
+  - [Boost Data](../wiki/Json-Example-Boost-Data)
+  - [Bundle Data](../wiki/Json-Example-Bundle-Data)
+  - [Loot Chest Data](../wiki/Json-Example-Loot-Chest-Data)
+  - [Type Description Data](../wiki/Json-Example-Type-Description-Data)
