@@ -6,7 +6,7 @@ Each item starts with an identifier. This is available in the replay file data.
 The real name of the item.
 
 ### HyperlinkId
-Also known as a short name. May not be unique.
+Also known as a short name.
 
 ### Category
 The section this item is available under in the game's store collection.
