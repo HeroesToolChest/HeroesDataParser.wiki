@@ -20,7 +20,7 @@ For level 3 Ragnaros
 2000 × (1 + 0.04)^3 = 2249.728 ≈ 2250 life
 ```
 ## Scaling for Mana
-Mana and mana regeneration do not scale at each level. Instead they both receive a flat amount increase at each level, starting at level 2 (going from 1 to 2) which is based on veterancy data.
+Mana and mana regeneration do not scale at each level. Instead they both receive a flat amount increase at each level, starting at level 2 (going from 1 to 2) which is based on [veterancy data](../wiki/Output-Info-Behavior-Veterancy-Data).
 
 Mana: +10  
 Mana Regeneration: +0.0976
@@ -56,6 +56,9 @@ Can be used to determine the cost of the hero.
 ### ScalingLinkId
 Can be found from the `Behavior Veterancy Data` when parsing data.
 
+### DefaultMountId
+The default mount of this hero. This is a mount id.
+
 ### Ratings
 These are found on the Heroes of the Storm website.
 
@@ -69,6 +72,18 @@ Example:
 Ragnaros weapon period is 1.2
 1 / 1.2 = 0.83 attacks per second
 ```
+
+### Skins
+An array of hero skins associated with this hero. These are hero skin ids.
+
+### VariationSkins
+An array of skin variations associated with this hero. These are hero skin ids.
+
+### VoiceLines
+An array of voicelines associated with this hero. These are voiceline ids.
+
+### MountCategories
+An array of mount categories associated with this hero. These are mount ids.
 
 ### Ability/Talent - NameId
 A non-unique indentifier. For talents, should be combined with the `buttonId` to make a unique identifier. If it's an ability, a unique identifier should be made with `nameId`, `buttonId`, `abilityType`, and `isPassive`
