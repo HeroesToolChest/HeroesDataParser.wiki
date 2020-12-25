@@ -1,9 +1,10 @@
-Game version: 2.48.1.76517
+Game version: 2.53.0.83086
 ```
 <Heroes>
-  <Abathur name="Abathur" unitId="HeroAbathur" hyperlinkId="Abathur" attributeId="Abat" difficulty="Very Hard" franchise="Starcraft" gender="Neutral" title="Evolution Master" innerRadius="0.75" radius="0.75" releaseDate="2014-03-13" sight="12" speed="4.8398" type="Melee" rarity="Legendary">
+  <Abathur name="Abathur" unitId="HeroAbathur" hyperlinkId="Abathur" attributeId="Abat" difficulty="Very Hard" franchise="Starcraft" gender="Neutral" title="Evolution Master" innerRadius="0.75" radius="0.75" releaseDate="2014-03-13" sight="12" speed="4.8398" type="Melee" rarity="Legendary" scalingLinkId="HeroDummyVeterancy">
     <SearchText>Abathur Zerg Swarm HotS Heart of the Swarm StarCraft II 2 SC2 Star2 Starcraft2 SC slug</SearchText>
     <Description>A unique Hero that can manipulate the battle from anywhere on the map.</Description>
+    <InfoText>Abathur, the Evolution Master of Kerrigan's Swarm, works ceaselessly to improve the zerg from the genetic level up. His hate for chaos and imperfection almost rivals his hatred of pronouns.</InfoText>
     <Descriptors>
       <Descriptor>Ganker</Descriptor>
       <Descriptor>Helper</Descriptor>
@@ -46,6 +47,24 @@ Game version: 2.48.1.76517
         <Damage scale="0.04">26</Damage>
       </HeroAbathur>
     </Weapons>
+    <Skins>
+      <Skin>AbathurUltimate</Skin>
+      <Skin>AbathurPajamathur</Skin>
+      <Skin>AbathurSkelethur</Skin>
+      <Skin>AbathurMecha</Skin>
+    </Skins>
+    <VariationSkins>
+      <VariationSkin>AbathurBone</VariationSkin>
+      <VariationSkin>AbathurChar</VariationSkin>
+      <VariationSkin>AbathurBaseVar3</VariationSkin>
+    </VariationSkins>
+    <VoiceLines>
+      <VoiceLine>AbathurBase_VoiceLine01</VoiceLine>
+      <VoiceLine>AbathurBase_VoiceLine02</VoiceLine>
+      <VoiceLine>AbathurBase_VoiceLine03</VoiceLine>
+      <VoiceLine>AbathurBase_VoiceLine04</VoiceLine>
+      <VoiceLine>AbathurBase_VoiceLine05</VoiceLine>
+    </VoiceLines>
     <Abilities>
       <Basic>
         <AbathurSymbiote buttonId="AbathurSymbiote" name="Symbiote" abilityType="Q">
@@ -77,11 +96,11 @@ Game version: 2.48.1.76517
         </AbathurUltimateEvolution>
       </Heroic>
       <Trait>
-        <AbathurSpawnLocusts buttonId="AbathurLocustStrain" name="Locust Strain" abilityType="Trait">
+        <AbathurSpawnLocusts buttonId="AbathurLocustStrain" name="Locust Strain" abilityType="Trait" isActive="false">
           <Icon>storm_ui_icon_abathur_spawnlocust.png</Icon>
           <CooldownTooltip>Cooldown: 15 seconds</CooldownTooltip>
           <ShortTooltip>Spawn locusts that attack down the nearest lane</ShortTooltip>
-          <FullTooltip>Spawns a Locust to attack down the nearest lane every &lt;c val="bfd4fd"&gt;15&lt;/c&gt; seconds. Locusts last for &lt;c val="bfd4fd"&gt;16&lt;/c&gt; seconds, have &lt;c val="bfd4fd"&gt;316~~0.04~~&lt;/c&gt; health and deal &lt;c val="bfd4fd"&gt;46~~0.04~~&lt;/c&gt; damage with each Basic Attack.</FullTooltip>
+          <FullTooltip>Spawns a Locust to attack down the nearest lane every &lt;c val="bfd4fd"&gt;15&lt;/c&gt; seconds. Locusts last for &lt;c val="bfd4fd"&gt;16&lt;/c&gt; seconds, have &lt;c val="bfd4fd"&gt;350~~0.04~~&lt;/c&gt; health and deal &lt;c val="bfd4fd"&gt;46~~0.04~~&lt;/c&gt; damage with each Basic Attack, dealing &lt;c val="bfd4fd"&gt;25%&lt;/c&gt; bonus damage to enemy Structures.</FullTooltip>
         </AbathurSpawnLocusts>
       </Trait>
       <Mount>
@@ -138,8 +157,8 @@ Game version: 2.48.1.76517
         <AbathurMasteryEnvenomedNestsToxicNest buttonId="AbathurToxicNestEnvenomedNestTalent" name="Envenomed Nest" abilityType="W" sort="2">
           <Icon>storm_ui_icon_abathur_toxicnest.png</Icon>
           <Charges consume="1" initial="3" recastCooldown="0.0625">3</Charges>
-          <ShortTooltip>Toxic Nests deal more damage</ShortTooltip>
-          <FullTooltip>Toxic Nests deal &lt;c val="bfd4fd"&gt;75%&lt;/c&gt; more damage over &lt;c val="bfd4fd"&gt;3&lt;/c&gt; seconds.</FullTooltip>
+          <ShortTooltip>Toxic Nests deal more damage, reduce Armor</ShortTooltip>
+          <FullTooltip>Toxic Nests deal &lt;c val="bfd4fd"&gt;75%&lt;/c&gt; more damage over &lt;c val="bfd4fd"&gt;3&lt;/c&gt; seconds and reduce the Armor of enemy Heroes hit by &lt;c val="bfd4fd"&gt;10&lt;/c&gt; for &lt;c val="bfd4fd"&gt;4&lt;/c&gt; seconds.</FullTooltip>
           <AbilityTalentLinkIds>
             <AbilityTalentLinkId>AbathurToxicNest</AbilityTalentLinkId>
           </AbilityTalentLinkIds>
@@ -147,7 +166,7 @@ Game version: 2.48.1.76517
         <AbathurReinforcedCarapace buttonId="AbathurReinforcedCarapaceTalent" name="Reinforced Carapace" abilityType="E" sort="3">
           <Icon>storm_ui_icon_abathur_carapace.png</Icon>
           <ShortTooltip>Increase Carapace Shield</ShortTooltip>
-          <FullTooltip>Increase the Shield amount of Carapace by 30%.</FullTooltip>
+          <FullTooltip>Increase the Shield amount of Carapace by 40%.</FullTooltip>
           <AbilityTalentLinkIds>
             <AbilityTalentLinkId>AbathurSymbioteCarapace</AbilityTalentLinkId>
           </AbilityTalentLinkIds>
@@ -183,8 +202,8 @@ Game version: 2.48.1.76517
         <AbathurMasteryProlificDispersal buttonId="AbathurToxicNestProlificDispersalTalent" name="Prolific Dispersal" abilityType="W" sort="3">
           <Icon>storm_ui_icon_abathur_toxicnest.png</Icon>
           <Charges consume="1" initial="3" recastCooldown="0.0625">3</Charges>
-          <ShortTooltip>Increases Toxic Nest range, charges</ShortTooltip>
-          <FullTooltip>Increase the range of Toxic Nest by &lt;c val="bfd4fd"&gt;30%&lt;/c&gt;, reduce its cooldown by &lt;c val="bfd4fd"&gt;2&lt;/c&gt; seconds, and add &lt;c val="bfd4fd"&gt;2&lt;/c&gt; additional charges.</FullTooltip>
+          <ShortTooltip>Increases Toxic Nest charges, duration</ShortTooltip>
+          <FullTooltip>Increase the duration of Toxic Nests by &lt;c val="bfd4fd"&gt;45&lt;/c&gt; seconds, reduce its cooldown by &lt;c val="bfd4fd"&gt;2&lt;/c&gt; seconds, and add &lt;c val="bfd4fd"&gt;2&lt;/c&gt; additional charges.</FullTooltip>
           <AbilityTalentLinkIds>
             <AbilityTalentLinkId>AbathurToxicNest</AbilityTalentLinkId>
           </AbilityTalentLinkIds>
@@ -287,7 +306,7 @@ Game version: 2.48.1.76517
         <AbathurVolatileMutation buttonId="AbathurVolatileMutationTalent" name="Volatile Mutation" abilityType="Heroic" sort="3">
           <Icon>storm_ui_icon_abathur_volatilemutation.png</Icon>
           <ShortTooltip>Heroic summons radiate damage</ShortTooltip>
-          <FullTooltip>Ultimate Evolution clones and Monstrosities deal &lt;c val="bfd4fd"&gt;137~~0.04~~&lt;/c&gt; damage to nearby enemies every &lt;c val="bfd4fd"&gt;3&lt;/c&gt; seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for &lt;c val="bfd4fd"&gt;75%&lt;/c&gt; of the damage dealt.</FullTooltip>
+          <FullTooltip>Ultimate Evolution clones and Monstrosities deal &lt;c val="bfd4fd"&gt;137~~0.04~~&lt;/c&gt; damage to nearby enemies every &lt;c val="bfd4fd"&gt;3&lt;/c&gt; seconds and when they die. Enemy Heroes hit heal the clone or Monstrosity for &lt;c val="bfd4fd"&gt;100%&lt;/c&gt; of the damage dealt.</FullTooltip>
           <AbilityTalentLinkIds>
             <AbilityTalentLinkId>AbathurEvolveMonstrosity</AbilityTalentLinkId>
             <AbilityTalentLinkId>AbathurUltimateEvolution</AbilityTalentLinkId>
@@ -304,7 +323,7 @@ Game version: 2.48.1.76517
         <AbathurUltimateEvolutionEvolutionaryLink buttonId="AbathurUltimateEvolutionEvolutionaryLinkTalent" name="Evolutionary Link" abilityType="Heroic" sort="1">
           <Icon>storm_ui_icon_abathur_ultimateevolution.png</Icon>
           <ShortTooltip>Ultimate Evolution target gets a Shield</ShortTooltip>
-          <FullTooltip>Increase the duration of Ultimate Evolution by &lt;c val="bfd4fd"&gt;50%&lt;/c&gt;.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to &lt;c val="bfd4fd"&gt;25%&lt;/c&gt; of their maximum Health.  Refreshes every &lt;c val="bfd4fd"&gt;5&lt;/c&gt; seconds.</FullTooltip>
+          <FullTooltip>Increase the duration of Ultimate Evolution by &lt;c val="bfd4fd"&gt;50%&lt;/c&gt;.  As long as the Ultimate Evolution is alive, the original target of the clone gains a Shield equal to &lt;c val="bfd4fd"&gt;35%&lt;/c&gt; of their maximum Health.  Refreshes every &lt;c val="bfd4fd"&gt;5&lt;/c&gt; seconds.</FullTooltip>
           <AbilityTalentLinkIds>
             <AbilityTalentLinkId>AbathurUltimateEvolution</AbilityTalentLinkId>
           </AbilityTalentLinkIds>
@@ -341,7 +360,7 @@ Game version: 2.48.1.76517
     </Talents>
     <HeroUnits>
       <AbathurSymbiote>
-        <AbathurSymbiote name="Symbiote" hyperlinkId="AbathurSymbiote" sight="4" speed="0.0117">
+        <AbathurSymbiote name="Symbiote" hyperlinkId="AbathurSymbiote" radius="1.5" sight="4" speed="0.0117">
           <Attributes>
             <Attribute>IgnoredByTowerAI</Attribute>
             <Attribute>ImmuneToAOE</Attribute>
