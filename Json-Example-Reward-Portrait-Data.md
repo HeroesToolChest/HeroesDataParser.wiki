@@ -1,4 +1,4 @@
-Game version: 2.50.0.79155
+Game version: 2.53.0.83086
 
 ```
 {
@@ -13,7 +13,8 @@ Game version: 2.50.0.79155
       "image": "ui_heroes_portraits_sheet5.png",
       "columns": 6,
       "rows": 6
-    }
+    },
+    "image": "storm_portrait_1yearanniversaryportrait.png"
   },
   "2015TespaMembershipPortrait": {
     "name": "2015 Tespa Membership Portrait",
@@ -26,7 +27,8 @@ Game version: 2.50.0.79155
       "image": "ui_heroes_portraits_sheet3.png",
       "columns": 6,
       "rows": 6
-    }
+    },
+    "image": "storm_portrait_2015tespamembershipportrait.png"
   },
 ...
 }
