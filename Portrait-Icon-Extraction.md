@@ -21,7 +21,7 @@ In order to extract the portrait icons from the texture sheets it will involve m
 To get a jump start on the portrait extraction, start with the [Auto-Extract](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction#auto-extract) section, otherwise go to [Manual Extraction](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Portrait-Icon-Extraction#manual-extraction).
 
 ## Auto-Extract
-The `portrait-auto-extract` command works by reading from the `portrait-auto-extract.xml` file (or through another file set by the `--xml-auto-extract` option). This file contains a collection of the portrait texture sheet image names along with the original texture sheet file name (the hash name). The Zero element is the name of the first portrait icon in the texture sheet (slot 0). It's used to help confirm the correct texture sheet.
+The `portrait-auto-extract` command works by reading from the `portrait-auto-extract.xml` file (or through another file set by the `--xml-config` option). This file contains a collection of the portrait texture sheet image names along with the original texture sheet file name (the hash name). The Zero element is the name of the first portrait icon in the texture sheet (slot 0). It's used to help confirm the correct texture sheet.
 
 **Before running the command keep in mind the following!**
 - The hash file names are from the `US` region, they **might** be different for other regions.
@@ -39,7 +39,7 @@ First run the `portrait-cache` command. This will copy the files from the battle
 
 Now the extraction can begin.
 
-Run the `portrait-extract` command. Only provide the first two arguments and be sure to include the `--single` option. It will prompt for the image file, which is found in the reward portrait data (e.g ui_heroes_portraits_sheet31.png).
+Run the `portrait-extract` command. Only provide the first two arguments and be sure to include the `--prompt` option. It will prompt for the image file, which is found in the reward portrait data (e.g ui_heroes_portraits_sheet31.png).
 
 A list of all the image file names associated with that image file will be displayed in order of the icon slot.
 
