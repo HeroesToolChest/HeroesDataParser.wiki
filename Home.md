@@ -1,6 +1,7 @@
 ## Contents
 - [Parsing GameStrings](../wiki/Parsing-GameStrings) - Information on parsing gamestrings
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - Information about extracting the reward portrait images
+- [HeroData](..wiki/HeroData) - Information on herodata
 
 ## Legacy Documentation (prior to v5.0.0)
 - [(Legacy) Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
