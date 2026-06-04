@@ -1,6 +1,6 @@
-The id part of a hyperlink. To create a hyperlink, go to the collection and while holding SHIFT left-click an item. A link chat link will be created.
+The id part of a collection chat link. To create a chat link, go to the collection and while holding SHIFT left-click an item. A chat link will be created.
 
-Format of a hyperlink:
+Format of a chat link:
 ```
 battlenet://heroes//<ColectionType>/1/<HyperlinkId>
 
