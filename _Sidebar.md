@@ -4,3 +4,4 @@
 - [HeroData](../wiki/HeroData)
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
+- [Abilities and Talents](../wiki/Abilities-and-Talents)
