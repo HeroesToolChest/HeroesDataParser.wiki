@@ -12,49 +12,87 @@ See [HyperlinkId](../wiki/HyperlinkId).
 A four character identifier. Used for bans in the replay file.
 
 ### scalingLinkIds
-An id for a `veterancydata` item.
+Ids for `veterancydata` itema.
 
 ### summonedUnitIds
-An id for a `unit` item.
+Ids for `unit` items. These are units that the hero can "summon".
 
 ### defaultMountId
 An id for a `mountdata` item.
 
 ### skinIds
-An id for a `skindata` item.
+Ids for `skindata` items.
 
 ### variationSkinIds
-An id for a `skindata` item.
+Ids for `skindata` items.
 
 ### voiceLineIds
-An id for a `voiceline` item.
+Ids for `voiceline` items.
 
 ### mountCategoryIds
-An id for a `mount` item.
+Ids for `mount` items.
 
 ### abilities
 See [Abilities and Talents](../wiki/Abilities-and-Talents).
 
 ### subAbilities
-Example of a subability for `DemonHunter`
+Sub-abilities are abilities that are not part of the "base" abilities. These abilities become available when another ability (including another sub-ability) is used or through a selected talent.
+
+Example of sub-abilities for `Genji`.
 ```json
-  "subAbilities": {
-	"DemonHunterGloom|DemonHunterGloom|Active|Level13": {
-	  "Activable": [
-		{
-		  "linkId": "DemonHunterGloom|DemonHunterGloomItem|Active",
-		  "abilityId": "DemonHunterGloom",
-		  "buttonId": "DemonHunterGloomItem",
-		  "name": "Gloom",
-		  "icon": "storm_ui_icon_valla_hatred_var1.png",
-		  "cooldownText": "Cooldown: 5 seconds",
-		  "shortText": "Consume Hatred to gain Spell Armor",
-		  "fullText": "Activate to consume all Hatred, granting <c val=\"bfd4fd\" hlt-name=\"#TooltipNumbers\">3</c> Spell Armor per Hatred consumed for <c val=\"bfd4fd\" hlt-name=\"#TooltipNumbers\">5</c> seconds.<n/><n/><c val=\"00ff90\" hlt-name=\"#AbilityPassive\">Passive:</c> Gain <c val=\"bfd4fd\" hlt-name=\"#TooltipNumbers\">15</c> Spell Armor, and each stack of Hatred heals for <c val=\"bfd4fd\" hlt-name=\"#TooltipNumbers\">1.2</c><c val=\"a7a7a7\" hlt-name=\"#ColorGray\">~~0.04~~</c> Health per second.",
-		  "abilityType": "Active"
-		}
-	  ]
-    }
-  },
+...
+      "subAbilities": {
+        "GenjiDragonblade|GenjiDragonblade|Heroic": {
+          "Basic": [
+            {
+              "linkId": "GenjiDragonbladeAttack|GenjiDragonbladeAttack|Q",
+              ...
+            }
+          ],
+          "Heroic": [
+            {
+              "linkId": "GenjiDragonbladeAttack|GenjiDragonbladeAttack|Heroic",
+              ...
+            }
+          ]
+        },
+        "Mount|SummonMount|Z": {
+          "Mount": [
+            {
+              "linkId": "Dismount|UnsummonMount|Z",
+              ...
+            }
+          ]
+        },
+        "GenjiDeflectDragonClaw|GenjiDeflectDragonClawTalent|Active|Level4": {
+          "Activable": [
+            {
+              "linkId": "GenjiDeflectDragonClaw|GenjiDeflectDragonClawAbility|Active",
+              ...
+            }
+          ]
+        }
+      },
+...
 ```
+There are four sub-abilities:
+```
+GenjiDragonbladeAttack|GenjiDragonbladeAttack|Q
+GenjiDragonbladeAttack|GenjiDragonbladeAttack|Heroic
+Dismount|UnsummonMount|Z
+GenjiDeflectDragonClaw|GenjiDeflectDragonClawAbility|Active
+```
+In three `linkId` groups:
+```
+GenjiDragonblade|GenjiDragonblade|Heroic
+Mount|SummonMount|Z
+GenjiDeflectDragonClaw|GenjiDeflectDragonClawTalent|Active|Level4
+```
+These `linkId` groups are either abilities, other sub-abilities, or talents.
+
 ### talents
 See [Abilities and Talents](../wiki/Abilities-and-Talents).
+
+### heroUnits
+"Hero" type units the hero can control.
+
