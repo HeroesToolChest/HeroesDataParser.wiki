@@ -1,3 +1,4 @@
+### Content
 - [Parsing GameStrings](../wiki/Parsing-GameStrings)
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
 - [HeroData](../wiki/HeroData)
