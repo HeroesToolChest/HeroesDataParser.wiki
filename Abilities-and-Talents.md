@@ -4,6 +4,15 @@ A "unique" id for an ability or talent.
 Ability format: `<abilityId>|<buttonId>|<abilityType>`  
 Talent format: `<talentId>|<buttonId>|<abilityType>|<Level>`
 
+### talentId
+Internal use. The id of the `CTalent`.
+
+### buttonId
+Internal use. The id of the `CButton`.
+
+### abilityId
+Internal use. The id of the `<CAbil...>` or if there is no ability then it will be `:PASSIVE:`.
+
 ## Abilities
 Example of an (basic) ability:
 ```json
@@ -65,19 +74,93 @@ Example of a (Level1) talent:
 2) `fullText`
 
 ### Talent Upgrade
-On Talent tooltips, at the top-right corner, the following properties determine what it will be:
+On Talent tooltips, at the top-right corner, the following properties determine what will appear:
+- `abilityId`
 - `abilityType`
-- `isQuest` - If `true`, it will have the quest icon
-- `upgradesAbilityType` - If `true` it will have the upward arrow
+- `isQuest`
+  - If `true`, it will have the quest icon
+- `upgradesAbilityType`
+  - If `true`, it will have the upward arrow
 
 
 Examples:
 
-<img src="https://i.imgur.com/NdHV5OQ.png" width="40" alt="icon" />
+<img src="https://i.imgur.com/vMjTuOg.png" width="55" alt="icon" />
+
+`GarroshGroundbreakerWarbreaker|GarroshGroundbreakerWarbreaker|Q|Level1`
+- `abilityId` - `GarroshGroundbreaker`
+- `abilityType` - `Q`
+- `isQuest` - `true`
+- `upgradesAbilityType` - `false`
+
+<img src="https://i.imgur.com/NdHV5OQ.png" width="30" alt="icon" />
 
 `DeathwingSkyfall|DeathwingSkyfall|E|Level7`
+- `abilityId` - `DeathwingSkyfall`
 - `abilityType` - `E`
 - `isQuest` - `false`
 - `upgradesAbilityType` - `false`
 
+<img src="https://i.imgur.com/af5Za76.png" width="50" alt="icon" />
 
+`WhitemaneSearingLashRighteousFlame|WhitemaneSearingLashRighteousFlame|E|Level1`
+- `abilityId` - `WhitemaneSearingLash`
+- `abilityType` - `E`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
+
+<img src="https://i.imgur.com/g95K5Fk.png" width="80" alt="icon" />
+
+`DVaLiquidCooling|DVaLiquidCooling|Active|Level1`
+- `abilityId` - `DVaLiquidCoolingAbility`
+- `abilityType` - `Active`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
+
+<img src="https://i.imgur.com/bup7EZp.png" width="85" alt="icon" />
+
+`DVaBunnyHop|DVaBunnyHopOn|Heroic|Level10`
+- `abilityId` - `DVaMechBunnyHopHeroic`
+- `abilityType` - `Heroic`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `false`
+
+<img src="https://i.imgur.com/BlOeTt0.png" width="85" alt="icon" />
+
+`VarianTwinBladesOfFury|VarianTwinBladesOfFury|Heroic|Level4`
+- `abilityId` - `VarianTwinBladesofFury`
+- `abilityType` - `Heroic`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
+
+<img src="https://i.imgur.com/CLMCnM1.png" width="95" alt="icon" />
+
+`HoggerPowerSpike|HoggerPowerSpike|Heroic|Level20`
+- `abilityId` - `HoggerShockwave`
+- `abilityType` - `Heroic`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
+
+<img src="https://i.imgur.com/EN41p6X.png" width="70" alt="icon" />
+
+`GarroshArmorUpDoubleUp|GarroshArmorUpDoubleUp|Trait|Level13`
+- `abilityId` - `GarroshArmorUpDoubleUp`
+- `abilityType` - `Trait`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `false`
+
+<img src="https://i.imgur.com/sEU3SSd.png" width="90" alt="icon" />
+
+`SgtHammerAmbush|SgtHammerSiegeModeAmbushTalent|Trait|Level1`
+- `abilityId` - `SgtHammerSiegeMode`
+- `abilityType` - `Trait`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
+
+<img src="https://i.imgur.com/CuqWDv2.png" width="70" alt="icon" />
+
+`RaynorGive'EmSomePepperSergeantPepper|RaynorGive'EmSomePepperSergeantPepper|Trait|Level20`
+- `abilityId` - `:PASSIVE:`
+- `abilityType` - `Trait`
+- `isQuest` - `false`
+- `upgradesAbilityType` - `true`
