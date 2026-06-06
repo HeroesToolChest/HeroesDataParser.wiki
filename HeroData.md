@@ -12,7 +12,7 @@ See [HyperlinkId](../wiki/HyperlinkId).
 A four character identifier. Used for bans in the replay file.
 
 ### scalingLinkIds
-Ids for `veterancydata` itema.
+Ids for `veterancydata` items.
 
 ### summonedUnitIds
 Ids for `unit` items. These are units that the hero can "summon".
