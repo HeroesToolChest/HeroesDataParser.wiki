@@ -83,14 +83,30 @@ Example of a (Level1) talent:
 ### Talent Upgrade
 On Talent tooltips, at the top-right corner, the following properties determine what will appear:
 - `abilityType`
-  - If `Active` or `Passive`, `hasHotkey` will always be `false`
+  - If `Active` or `Passive`, `hasHotkey` will be `false`
 - `isQuest`
   - If `true`, it will have the quest icon
-  - If `true`, `upgradesAbilityType` will be always be `false`
+  - If `true`, `upgradesAbilityType` will be `false`
 - `upgradesAbilityType`
   - If `true`, it will have the upward arrow icon
 - `hasHotkey`
   - If `true`, it will have the hotkey: Q, W, E, (R), or (D)
+
+Image files for the borders:
+- `storm_ui_heroselect_customizepanel_hotkeyborder_heroic.dds`
+- `storm_ui_heroselect_customizepanel_hotkeyborder_passive.dds`
+- `storm_ui_heroselect_customizepanel_hotkeyborder_ability.dds`
+- `storm_ui_heroselect_customizepanel_hotkeyborder_active.dds`
+
+Quest Icon: `storm_ui_ingame_talentpanel_upgrade_quest_icon.dds`
+
+Upgrade Arrow Icon: `storm_ui_heroselect_customizepanel_abilityframe_traitupgradearrow.dds`
+
+Arrow color adjustment depending on ability type
+- heroic: `CA8B4D`
+- passive: `3CA997`
+- ability: `684DCA`
+- active: `CD558E`
 
 Examples:
 
