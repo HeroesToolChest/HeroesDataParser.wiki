@@ -1,18 +1,14 @@
 ## Overview
 Both sprays and emoticons have animated images and will be extracted as `apng`. The original texture sheets are extracted as well if wanting to create a custom animation.
 
-## Creating Animations 
-Creating an animation is pretty straight forward.  Looking at the spray examples above, each texture image has two images.  Each image is shown for a period of time and then the next image is shown for the exact period of time. Then repeat.
-
-Emoticons are a little more complicated, having multiple columns and rows on the texture sheet.
-
-Spray and Emoticon data both have the following available properties: `texture`, `frames`, and `duration`.  
+## Creating Animations
+Spray and emoticon data both have the following available properties: `texture`, `frames`, and `duration`.  
 Emoticons also have `width`, `rows`, and `columns`.
 
 `animation.texture` - the original texture sheet in `.png` format  
-`animation.frames` - how many "images" there are on a texture sheet; the animation count  
-`animation.duration` - how long each frame (image) will last before changing to the next frame  
-`animation.width` - the width size of the frame (image)  
+`animation.frames` - the total number of frames on the texture sheet 
+`animation.duration` - how long each frame will last before changing to the next frame  
+`animation.width` - width of each frame
 `animation.rows` - the number of rows in the `texture`  
 `animation.columns` - the number of columns in the `texture`  
 
@@ -43,7 +39,7 @@ End For
 ```
 
 ### Sprays
-Pseudocode to get the frames from the texture sheet. The same algorithm from emoticons can be used except the calculation for frame (max) width is different.
+Pseudocode to get the frames from the texture sheet. The same algorithm used for emoticons applies here; only the frame (max) width calculation differs.
 
 ```
 // calculate the frame (max) width
@@ -53,6 +49,6 @@ if (animation.frames > 0)
 ```
 
 > [!NOTE]
-> The `animation.duration` may have to be tweak so the animation appears visual correct.
+> The `animation.duration` value may need to be tweaked so the animation appears visually correct.
 
 
