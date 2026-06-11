@@ -2,7 +2,7 @@
 - [Parsing GameStrings](../wiki/Parsing-GameStrings) - Information on parsing gamestrings
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - Information about extracting the reward portrait images
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - Information on how to create a spray or emoticon animation
-- [HeroData](../wiki/Hero-Data) - Information on herodata
+- [Hero Data](../wiki/Hero-Data) - Information on herodata
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
