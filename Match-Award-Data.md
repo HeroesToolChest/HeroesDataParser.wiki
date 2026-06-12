@@ -1,6 +1,6 @@
 For map-specific match awards, `-e map` will be needed, as certain properties only exist in the map data.
 
-See [Parsing GameStrings](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Parsing-GameStrings#language-tags) about the verbiage that will appear in some of the properties.
+See [Parsing GameStrings - Language Tags](https://github.com/HeroesToolChest/HeroesDataParser/wiki/Parsing-GameStrings#language-tags) about the verbiage that will appear in some of the properties.
 
 ## Properties
 ### Match Award Id
