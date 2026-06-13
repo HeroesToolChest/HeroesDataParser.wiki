@@ -1,4 +1,5 @@
 ## Properties
+### Skin Id
 The object property for each item is the identifier.
 
 ### hyperlinkId
