@@ -4,6 +4,7 @@
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - Information on how to create a spray or emoticon animation
 - [Hero Data](../wiki/Hero-Data) - Information on `herodata`
 - [Match Award Data](../wiki/Match-Award-Data) - Information on `matchawarddata`
+- [Skin Data](../wiki/Skin-Data) - Information on `skindata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
