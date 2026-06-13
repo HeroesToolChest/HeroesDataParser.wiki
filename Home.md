@@ -10,6 +10,7 @@
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
 - [Abilities and Talents](../wiki/Abilities-and-Talents)
+- [Common Collection Properties](../wiki/Common-Collection-Properties)
 
 ## Legacy Documentation (prior to v5.0.0)
 - [(Legacy) Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
