@@ -9,6 +9,9 @@ The object property for each item is the identifier.
 ### gameLink
 Found in the replay file under a `ScoreResult` event in the Tracker events.
 
+### tag
+A four-character identifier.
+
 ### scoreScreenName
 The name of the match award on the score stat screen.
 
