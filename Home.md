@@ -7,6 +7,7 @@
 - [Skin Data](../wiki/Skin-Data) - Information on `skindata`
 - [Mount Data](../wiki/Mount-Data) - Information on `mountdata`
 - [Banner Data](../wiki/Banner-Data) - Information on `bannerdata`
+- [Spray Data](../wiki/Spray-Data) - Information on `spraydata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
