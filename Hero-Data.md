@@ -27,10 +27,10 @@ Ids for `skindata` items.
 Ids for `skindata` items.
 
 ### voiceLineIds
-Ids for `voiceline` items.
+Ids for `voicelinedata` items.
 
 ### mountCategoryIds
-Ids for `mount` items.
+Ids for `mountdata` items.
 
 ### abilities
 See [Abilities and Talents](../wiki/Abilities-and-Talents).
