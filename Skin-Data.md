@@ -1,9 +1,6 @@
-## Properties
-### Skin Id
-The object property for each item is the identifier.
 
-### hyperlinkId
-See [HyperlinkId](../wiki/HyperlinkId).
+## Properties
+[Common Properties](../wiki/Common-Collection-Properties)
 
 ### attributeId
 A four-character identifier.
@@ -16,5 +13,3 @@ Ids of other `skindata` items.
 
 ### voiceLineIds
 Ids for `voicelinedata` items.
-
-### 
