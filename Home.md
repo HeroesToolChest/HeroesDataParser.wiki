@@ -5,6 +5,7 @@
 - [Hero Data](../wiki/Hero-Data) - Information on `herodata`
 - [Match Award Data](../wiki/Match-Award-Data) - Information on `matchawarddata`
 - [Skin Data](../wiki/Skin-Data) - Information on `skindata`
+- [Mount Data](../wiki/Mount-Data) - Information on `mountdata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
