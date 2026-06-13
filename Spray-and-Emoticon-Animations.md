@@ -6,7 +6,7 @@ Spray and emoticon data both have the following available properties: `texture`,
 Emoticons also have `width`, `rows`, and `columns`.
 
 `animation.texture` - the original texture sheet in `.png` format  
-`animation.frames` - the total number of frames on the texture sheet 
+`animation.frames` - the total number of frames on the texture sheet   
 `animation.duration` - how long each frame will last before changing to the next frame  
 `animation.width` - width of each frame
 `animation.rows` - the number of rows in the `texture`  
