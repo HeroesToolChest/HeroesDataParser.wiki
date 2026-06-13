@@ -7,6 +7,7 @@
 - [Skin Data](../wiki/Skin-Data)
 - [Mount Data](../wiki/Mount-Data)
 - [Banner Data](../wiki/Banner-Data)
+- [Spray Data](../wiki/Spray-Data)
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
 - [Abilities and Talents](../wiki/Abilities-and-Talents)
