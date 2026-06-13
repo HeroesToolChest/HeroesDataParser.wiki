@@ -8,9 +8,9 @@ Emoticons also have `width`, `rows`, and `columns`.
 `animation.texture` - the original texture sheet in `.png` format  
 `animation.frames` - the total number of frames on the texture sheet   
 `animation.duration` - how long each frame will last before changing to the next frame  
-`animation.width` - width of each frame
+`animation.width` - width of each frame  
 `animation.rows` - the number of rows in the `texture`  
-`animation.columns` - the number of columns in the `texture`  
+`animation.columns` - the number of columns in the `texture`   
 
 ### Emoticons
 Pseudocode to get the frames from the texture sheet.
