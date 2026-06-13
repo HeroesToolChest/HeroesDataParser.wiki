@@ -6,6 +6,7 @@
 - [Match Award Data](../wiki/Match-Award-Data) - Information on `matchawarddata`
 - [Skin Data](../wiki/Skin-Data) - Information on `skindata`
 - [Mount Data](../wiki/Mount-Data) - Information on `mountdata`
+- [Banner Data](../wiki/Banner-Data) - Information on `bannerdata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
