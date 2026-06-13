@@ -4,7 +4,7 @@ See [Parsing GameStrings - Language Tags](https://github.com/HeroesToolChest/Her
 
 ## Properties
 ### Match Award Id
-The object property for each item is the match award Id, used to identify the match award for a given player in the replay file.
+The object property for each item is the identifier.
 
 ### gameLink
 Found in the replay file under a `ScoreResult` event in the Tracker events.
