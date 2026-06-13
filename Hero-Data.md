@@ -9,7 +9,7 @@ Always has the "Hero" prefix. Can be used to identify the heroes in the replay f
 See [HyperlinkId](../wiki/HyperlinkId).
 
 ### attributeId
-A four character identifier. Used for bans in the replay file.
+A four-character identifier. Used for bans in the replay file.
 
 ### scalingLinkIds
 Ids for `veterancydata` items.
