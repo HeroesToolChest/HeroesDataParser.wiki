@@ -12,6 +12,8 @@
 - [Voice Line Data](../wiki/Voice-Line-Data)
 - [Portrait Pack Data](../wiki/Portrait-Pack-Data)
 - [Reward Portrait Data](../wiki/Reward-Portrait-Data)
+- [Emoticon Data](../wiki/Emoticon-Data) 
+- [Emoticon Pack Data](../wiki/Emoticon-Pack-Data)
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
