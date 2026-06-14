@@ -3,6 +3,7 @@
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations)
 - [Hero Data](../wiki/Hero-Data)
+- [Unit Data](../wiki/Unit-Data)
 - [Match Award Data](../wiki/Match-Award-Data)
 - [Skin Data](../wiki/Skin-Data)
 - [Mount Data](../wiki/Mount-Data)
