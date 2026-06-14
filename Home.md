@@ -1,7 +1,11 @@
-## Contents
+## General
 - [Parsing GameStrings](../wiki/Parsing-GameStrings) - Information on parsing gamestrings
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - Information about extracting the reward portrait images
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - Information on how to create a spray or emoticon animation
+
+## Extracted Data
+These contain partial information about the json properties.
+
 - [Hero Data](../wiki/Hero-Data) - Information on `herodata`
 - [Unit Data](../wiki/Unit-Data) - Information on `unitdata`
 - [Match Award Data](../wiki/Match-Award-Data) - Information on `matchawarddata`
