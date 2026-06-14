@@ -1,7 +1,8 @@
-### Content
+## General
 - [Parsing GameStrings](../wiki/Parsing-GameStrings)
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations)
+## Extracted Data
 - [Hero Data](../wiki/Hero-Data)
 - [Unit Data](../wiki/Unit-Data)
 - [Match Award Data](../wiki/Match-Award-Data)
