@@ -8,6 +8,10 @@
 - [Mount Data](../wiki/Mount-Data) - Information on `mountdata`
 - [Banner Data](../wiki/Banner-Data) - Information on `bannerdata`
 - [Spray Data](../wiki/Spray-Data) - Information on `spraydata`
+- [Announcer Pack Data](../wiki/Announcer-Pack-Data) - Information on `announcerpackdata`
+- [Voice Line Data](../wiki/Voice-Line-Data) - Information on `voicelinedata`
+- [Portrait Pack Data](../wiki/Portrait-Pack-Data) - Information on `portraitpackdata`
+- [Reward Portrait Data](../wiki/Reward-Portrait-Data) - Information on `rewardportraitdata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
