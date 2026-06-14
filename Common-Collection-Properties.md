@@ -1,6 +1,6 @@
 These properties are common for all items in the Collection
 
-### Properties
+## Properties
 ### Id
 The object property for each item is the identifier.
 
