@@ -16,6 +16,8 @@
 - [Emoticon Pack Data](../wiki/Emoticon-Pack-Data)
 - [Veterancy Data](../wiki/Veterancy-Data)
 - [Boost Data](../wiki/Boost-Data)
+- [Bundle Data](../wiki/Bundle-Data)
+- [Loot Chest Data](../wiki/Loot-Chest-Data)
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
