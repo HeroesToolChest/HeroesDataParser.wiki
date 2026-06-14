@@ -16,7 +16,8 @@
 - [Emoticon Pack Data](../wiki/Emoticon-Pack-Data) - Information on `emoticonpackdata`
 - [Veterancy Data](../wiki/Veterancy-Data) - Information on `veterancydata`
 - [Boost Data](../wiki/Boost-Data) - Information on `boostdata`
-
+- [Bundle Data](../wiki/Bundle-Data) - Information on `bundledata`
+- [Loot Chest Data](../wiki/Loot-Chest-Data)- Information on `lootchestdata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
