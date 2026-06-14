@@ -14,6 +14,8 @@
 - [Reward Portrait Data](../wiki/Reward-Portrait-Data)
 - [Emoticon Data](../wiki/Emoticon-Data) 
 - [Emoticon Pack Data](../wiki/Emoticon-Pack-Data)
+- [Veterancy Data](../wiki/Veterancy-Data)
+- [Boost Data](../wiki/Boost-Data)
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
