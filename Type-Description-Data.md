@@ -1,4 +1,4 @@
-This is the icons used when a reward is given.
+This are the icons used when a reward is given.
 
 ## Properties
 ### Id
