@@ -18,6 +18,7 @@
 - [Boost Data](../wiki/Boost-Data) - Information on `boostdata`
 - [Bundle Data](../wiki/Bundle-Data) - Information on `bundledata`
 - [Loot Chest Data](../wiki/Loot-Chest-Data)- Information on `lootchestdata`
+- [Type Description Data](../wiki/Type-Description-Data) - Information on `typedescriptiondata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
