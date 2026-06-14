@@ -4,4 +4,4 @@ This should be used with the Reward Portrait data.
 See [Common Properties](../wiki/Common-Collection-Properties)
 
 ## rewardPortraitIds
-Ids for `rewardportraitdata`.
+Ids for `rewardportraitdata` items.
