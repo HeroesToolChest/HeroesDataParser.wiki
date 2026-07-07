@@ -24,6 +24,7 @@ These contain partial information about the json properties.
 - [Bundle Data](../wiki/Bundle-Data) - Information on `bundledata`
 - [Loot Chest Data](../wiki/Loot-Chest-Data)- Information on `lootchestdata`
 - [Type Description Data](../wiki/Type-Description-Data) - Information on `typedescriptiondata`
+- [Map Data](../wiki/Map-Data) - Information on `mapdata`
 
 ### Properties
 - [HyperlinkId](../wiki/HyperlinkId)
