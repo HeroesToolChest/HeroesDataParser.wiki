@@ -38,7 +38,7 @@ First run the [`portrait battlenet-cache`](https://github.com/HeroesToolChest/He
 
 **The output directory will be known as the texture sheet directory. The original files in the Battle.net cache will not be used from this point on.**
 
-Run the [`portrait extract`](https://github.com/HeroesToolChest/HeroesDataParser#portrait-battlenet-cache) command. Do not add the `-i, --texture-sheet-image` and `-c, --cache-texture-sheet-image` options.
+Run the [`portrait extract`](https://github.com/HeroesToolChest/HeroesDataParser#portrait-extract) command. Do not add the `-i, --texture-sheet-image` and `-c, --cache-texture-sheet-image` options.
 
 After entering the `textureSheet.image` from the `rewardportraitdata.json` file, a table of the `Slot`, `Name`, and `Id` will be displayed for the entered `textureSheet.image`. If no names appear, then that data file has had its gamestrings extracted.
 
