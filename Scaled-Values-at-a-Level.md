@@ -1,20 +1,22 @@
-# Scaled Values at a Level
-Many numbers in the gamestrings go up with the hero's level. The gamestrings show such a number at level 0, followed by a scaling value in its own tag:
+Many numbers in the gamestrings go up with the hero's level. The gamestrings show such a number at level 0, written as a level expression, `{{value:formula:precision}}`, followed by a scaling token in its own tag:
 
 ```html
-Muradin restores <c val="bfd4fd" hlt-name="#TooltipNumbers">55</c><c val="a7a7a7" hlt-name="#ColorGray" formula="scaled(55.3,0.0400390625)" precision="0">~~0.04~~</c> Health per second...
+Muradin restores <c val="bfd4fd" hlt-name="#TooltipNumbers">{{55:scaled(55.3,0.0400390625):0}}</c><c val="a7a7a7" hlt-name="#ColorGray">~~0.04~~</c> Health per second...
 ```
 
-The scaling value's tag has two attributes for working out the number at any level:
+The scaling token, `~~0.04~~`, is the scaling as the data writes it, e.g. `0.04` is +4% per level. The exact change from one level to the next is described in [How the Game Scales a Number](#how-the-game-scales-a-number).
 
-| Attribute | Description |
+The level expression has what's needed to work out the number at any level:
+
+| Part | Description |
 | --- | --- |
-| `formula` | How the game works out the number, e.g. `scaled(55.3,0.0400390625)` or `scaled(31,0.0400390625)*48`. |
-| `precision` | The number of decimal places the number is rounded to. |
+| `value` | The value the tooltip shows at level 0, e.g. `55`. |
+| `formula` | How the game works out the value, e.g. `scaled(55.3,0.0400390625)` or `scaled(31,0.0400390625)*48`. |
+| `precision` | The number of decimal places the result of the whole formula is rounded to. |
 
-The attributes always use a period as the decimal separator, whatever the locale.
+The parts are split by the first and last `:`. The formula, the precision, and the scaling token always use a period as the decimal separator, whatever the locale; the value is in the locale's number format, e.g. `3,75` in German. A `%` after the value goes between the level expression and the scaling token.
 
-HDP's hero and unit data have numbers that go up with the level too, such as life, life regen, and attack damage. Each has a formula in the same form, except that a regen's formula uses `scaledRegen(base,scaling)` instead of `scaled(base,scaling)`. See [Other Numbers That Scale](#other-numbers-that-scale).
+HDP's hero and unit data have numbers that go up with the level too, such as life, life regen, and attack damage. Each has a formula in the same form as a level expression's, except that a regen's formula uses `scaledRegen(base,scaling)` instead of `scaled(base,scaling)`. See [Other Numbers That Scale](#other-numbers-that-scale).
 
 This page explains how to work out these numbers at any level, gives implementations in pseudocode, C#, TypeScript, PHP, C++, Python, and Rust, and lists values read in game to check yours against.
 
@@ -28,8 +30,8 @@ function naiveAtLevel(number, scaling, level)
     return number × (1 + scaling)^level
 ```
 
-Then round the result the way the number is shown, e.g. to the tooltip's `precision`, or up for life, as in [Other Numbers That Scale](#other-numbers-that-scale). The number and its scaling come from:
-- **The gamestrings:** the number shown at level 0 and the scaling value in its own tag, e.g. `55` and `0.04` in Muradin's example at the top.
+Then round the result the way the number is shown, e.g. to the level expression's `precision`, or up for life, as in [Other Numbers That Scale](#other-numbers-that-scale). The number and its scaling come from:
+- **The gamestrings:** the value shown at level 0 and the scaling token, e.g. `55` and `0.04` in Muradin's example at the top.
 - **HDP's hero and unit data:** each number and its scaling as the data writes them, e.g. `life.amount` and `life.scale`, `life.regenRate` and `life.regenScale`, or `weapons[].damage` and `weapons[].damageScale`.
 
 The naive value drifts further from the game's at each level, because:
@@ -71,7 +73,7 @@ Across the [sample values](#sample-values-to-check-against) read in game, the tw
 | Shields | 5 of 7 | 0 of 7 |
 
 ## The Formula
-A formula is made of numbers, `scaled(base,scaling)` terms, the operators `+`, `-`, `*`, and `/`, and parentheses, e.g. `(scaled(21,0.0400390625)*2)/0.5`. It has no spaces and no exponent notation, such as `1E-05`. Each operation except the outermost one is in parentheses, and so is a negative number after an operator, e.g. `scaled(5,0.0400390625)-(-3)`. A formula may also start with a minus sign.
+A level expression's formula is made of numbers, `scaled(base,scaling)` terms, the operators `+`, `-`, `*`, and `/`, and parentheses, e.g. `(scaled(21,0.0400390625)*2)/0.5`. It has no spaces and no exponent notation, such as `1E-05`. Each operation except the outermost one is in parentheses, and so is a negative number after an operator, e.g. `scaled(5,0.0400390625)-(-3)`. A formula may also start with a minus sign.
 
 HDP's hero and unit data also use `scaledRegen(base,scaling)` terms for regen, e.g. `scaledRegen(0.089111328125,0.0400390625)*16`.
 
@@ -154,7 +156,7 @@ Each implementation has these parts:
 - `toSteps`: a number in steps of 1/4096, rounded to the nearest step, halves away from zero.
 - `scaled`: the value of `scaled(base,scaling)` at a level.
 - `scaledRegen`: the value of `scaledRegen(base,scaling)` at a level, for regen in HDP's hero and unit data (see [Other Numbers That Scale](#other-numbers-that-scale)).
-- `roundHalfToEven`: rounds to a number of decimal places, as described above. Its `digits` is the formula's `precision`, and it's applied once, to the whole formula's result, not to each `scaled()` term. Python doesn't need one, because its built-in `round` already rounds this way, and C# needs one only on .NET 10 and earlier.
+- `roundHalfToEven`: rounds to a number of decimal places, as described above. Its `digits` is the level expression's `precision`, and it's applied once, to the whole formula's result, not to each `scaled()` term. Python doesn't need one, because its built-in `round` already rounds this way, and C# needs one only on .NET 10 and earlier.
 
 Each one ends with an example that works out three numbers at level 30:
 - Muradin's health per second, `scaled(55.3,0.0400390625)` with a precision of `0`, is `180`.
@@ -592,7 +594,7 @@ The hero and unit data have other numbers with a scaling, such as life and attac
 | Shield regen | Assumed to be the same as life regen, but not confirmed in game. | `shield.regenRateFormula`, with `scaledRegen()` |
 | Attack damage | `scaled(damage, scaling, level)` rounded to 1 decimal place. | `weapons[].damageFormula` |
 
-In HDP's hero data and unit data, each **Number** in the table above that scales has a formula property next to it, in the same form as a tooltip's `formula`. For example, `life.amount` has `life.amountFormula`, and `weapons[].damage` has `weapons[].damageFormula`. In the hero data, hero units such as Alexstrasza's dragon form, under `heroUnits`, have them too.
+In HDP's hero data and unit data, each **Number** in the table above that scales has a formula property next to it, in the same form as a level expression's formula. For example, `life.amount` has `life.amountFormula`, and `weapons[].damage` has `weapons[].damageFormula`. In the hero data, hero units such as Alexstrasza's dragon form, under `heroUnits`, have them too.
 
 Here are Abathur's life and weapon in the hero data:
 
