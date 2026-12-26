@@ -620,9 +620,9 @@ Here are Abathur's life and weapon in the hero data:
 
 To get one of these numbers at a level, give its formula to the parser in [The Formula](#the-formula), then round the result as the table above says, e.g. life rounded up. The formulas are ready to use as they are: their scalings are already the steps the game stores, e.g. `0.0400390625` rather than `0.04`, and each `regenRateFormula`, in `life` and in `shield`, already has the regen per game loop worked out, with `*16` turning it back into regen per second.
 
-Regen is scaled with `scaledRegen(base,scaling)` rather than `scaled()`. Regen is stored per game loop, and there are 16 game loops a second, so `base` is the regen per game loop: the regen per second rounded to the nearest step, then divided by 16 and rounded toward zero. At each level, `scaledRegen()` turns the regen per game loop back into regen per second (times 16), scales it and rounds it down to a step, then divides it by 16, rounding toward zero again. Each of the [implementations](#implementations) has a `scaledRegen` that does this.
+Regen is scaled with `scaledRegen(base,scaling)` rather than `scaled()`, because the game stores regen per game loop (16 a second) and rounds it differently. This only matters for a negative regen; for a positive one, both give the same value. The parser in [The Formula](#the-formula) handles both, and each of the [implementations](#implementations) has a `scaledRegen`.
 
-For a positive regen, this gives the same as `scaled()`. For a negative regen, the two roundings go in opposite directions, which `scaled()` can't express. The parser in [The Formula](#the-formula) already handles this: it reads a `scaledRegen(base,scaling)` term just like a `scaled(base,scaling)` term, but works it out with `scaledRegen()`.
+`base` is the regen per game loop, which the formulas already have. To work it out from the regen per second, round the regen per second to the nearest step, divide it by 16, and round toward zero.
 
 How a value exactly halfway is rounded:
 - **Life regen:** it goes to the even digit, as in [The Formula](#the-formula). Lúcio's life regen at level 30, `9.625`, is shown `9.62`, and the [negative life regen](#negative-life-regen) readings exactly halfway go to the even digit too.
