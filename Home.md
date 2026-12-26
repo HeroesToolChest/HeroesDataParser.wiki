@@ -2,6 +2,7 @@
 - [Parsing GameStrings](../wiki/Parsing-GameStrings) - Information on parsing gamestrings
 - [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - Information about extracting the reward portrait images
 - [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - Information on how to create a spray or emoticon animation
+- [Scaled Values at a Level](../wiki/Scaled-Values-at-a-Level) - How to scale values at a level
 
 ## Extracted Data
 These contain partial information about the json properties.
