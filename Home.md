@@ -1,43 +1,51 @@
+Heroes Data Parser (HDP) extracts Heroes of the Storm game data into JSON files. This wiki explains the contents of those files and how to use them. For installation, options, and commands, see the [README](https://github.com/HeroesToolChest/HeroesDataParser#readme).
+
 ## General
-- [Parsing GameStrings](../wiki/Parsing-GameStrings) - Information on parsing gamestrings
-- [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - Information about extracting the reward portrait images
-- [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - Information on how to create a spray or emoticon animation
-- [Scaled Values at a Level](../wiki/Scaled-Values-at-a-Level) - How to scale values at a level
+- [Parsing GameStrings](../wiki/Parsing-GameStrings) - How to turn gamestrings into readable text, including the color, style, image, and language tags
+- [Scaled Values at a Level](../wiki/Scaled-Values-at-a-Level) - How to work out a value, such as damage or life, at any hero level
+- [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations) - The animation properties, and how to create an animation from a texture sheet
+- [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction) - How to get the reward portrait images, which are not in the game data
 
 ## Extracted Data
-These contain partial information about the json properties.
+Each page is for one data file and explains the properties that need it, not every property. For all of the properties, see the JSON schema files in the [Heroes Data](https://github.com/HeroesToolChest/heroes-data2) repository, or create them with the [`schema export data`](https://github.com/HeroesToolChest/HeroesDataParser#schema-export-data) command.
 
-- [Hero Data](../wiki/Hero-Data) - Information on `herodata`
-- [Unit Data](../wiki/Unit-Data) - Information on `unitdata`
-- [Match Award Data](../wiki/Match-Award-Data) - Information on `matchawarddata`
-- [Skin Data](../wiki/Skin-Data) - Information on `skindata`
-- [Mount Data](../wiki/Mount-Data) - Information on `mountdata`
-- [Banner Data](../wiki/Banner-Data) - Information on `bannerdata`
-- [Spray Data](../wiki/Spray-Data) - Information on `spraydata`
-- [Announcer Pack Data](../wiki/Announcer-Pack-Data) - Information on `announcerpackdata`
-- [Voice Line Data](../wiki/Voice-Line-Data) - Information on `voicelinedata`
-- [Portrait Pack Data](../wiki/Portrait-Pack-Data) - Information on `portraitpackdata`
-- [Reward Portrait Data](../wiki/Reward-Portrait-Data) - Information on `rewardportraitdata`
-- [Emoticon Data](../wiki/Emoticon-Data) - Information on `emoticondata`
-- [Emoticon Pack Data](../wiki/Emoticon-Pack-Data) - Information on `emoticonpackdata`
-- [Veterancy Data](../wiki/Veterancy-Data) - Information on `veterancydata`
-- [Boost Data](../wiki/Boost-Data) - Information on `boostdata`
-- [Bundle Data](../wiki/Bundle-Data) - Information on `bundledata`
-- [Loot Chest Data](../wiki/Loot-Chest-Data)- Information on `lootchestdata`
-- [Type Description Data](../wiki/Type-Description-Data) - Information on `typedescriptiondata`
-- [Map Data](../wiki/Map-Data) - Information on `mapdata`
+- [Hero Data](../wiki/Hero-Data) (`herodata`) - Heroes, with their stats, abilities, talents, and the other hero units they control
+- [Unit Data](../wiki/Unit-Data) (`unitdata`) - All units except heroes, with their stats, weapons, and abilities
+- [Match Award Data](../wiki/Match-Award-Data) (`matchawarddata`) - Match awards, with their text for the score and end-of-match screens
+- [Skin Data](../wiki/Skin-Data) (`skindata`) - Hero skins, with their special features, variations, and voice lines
+- [Mount Data](../wiki/Mount-Data) (`mountdata`) - Mounts, with their type and variations
+- [Banner Data](../wiki/Banner-Data) (`bannerdata`) - Banners
+- [Spray Data](../wiki/Spray-Data) (`spraydata`) - Sprays, including the animated ones
+- [Announcer Pack Data](../wiki/Announcer-Pack-Data) (`announcerpackdata`) - Announcer packs and the hero of each one
+- [Voice Line Data](../wiki/Voice-Line-Data) (`voicelinedata`) - Voice lines and the hero of each one
+- [Portrait Pack Data](../wiki/Portrait-Pack-Data) (`portraitpackdata`) - Portrait packs and the reward portraits in each one
+- [Reward Portrait Data](../wiki/Reward-Portrait-Data) (`rewardportraitdata`) - Reward portraits, with their texture sheet and slot for extracting the image
+- [Reward License Data](../wiki/Reward-License-Data) (`rewardlicensedata`) - The license IDs of the rewards that the collection items refer to with `rewardLicenseIds`
+- [Emoticon Data](../wiki/Emoticon-Data) (`emoticondata`) - Emoticons, with the text to type in chat for each one
+- [Emoticon Pack Data](../wiki/Emoticon-Pack-Data) (`emoticonpackdata`) - Emoticon packs and the emoticons in each one
+- [Veterancy Data](../wiki/Veterancy-Data) (`veterancydata`) - The "flat" scaling that heroes and units refer to with `scalingLinkIds`
+- [Boost Data](../wiki/Boost-Data) (`boostdata`) - Boosts
+- [Bundle Data](../wiki/Bundle-Data) (`bundledata`) - Bundles and their contents, such as heroes, skins, and mounts
+- [Loot Chest Data](../wiki/Loot-Chest-Data) (`lootchestdata`) - Loot chests, with their rarity, event, and number of rerolls
+- [Type Description Data](../wiki/Type-Description-Data) (`typedescriptiondata`) - The icons shown when a reward is given
+- [Map Data](../wiki/Map-Data) (`mapdata`) - Battlegrounds, with their ids, size, images, and objectives
+- [Ability Link Data](../wiki/Ability-Link-Data) (`abillinkdata`) - The ability of each ability link index, for finding the abilities used in a replay
 
 ### Properties
-- [HyperlinkId](../wiki/HyperlinkId)
-- [Abilities and Talents](../wiki/Abilities-and-Talents)
-- [Common Collection Properties](../wiki/Common-Collection-Properties)
+These pages explain properties that are in more than one data file.
+
+- [Common Collection Properties](../wiki/Common-Collection-Properties) - Properties shared by the collection items, such as `franchise`, `rarity`, and `event`
+- [HyperlinkId](../wiki/HyperlinkId) - The id used in an item's in-game chat link
+- [Abilities and Talents](../wiki/Abilities-and-Talents) - The ability and talent properties, and where each one appears in the in-game tooltip
 
 ## Legacy Documentation (prior to v5.0.0)
-- [(Legacy) Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips on parsing the output descriptions for a readable output
-- [(Legacy) Overrides Files](../wiki/Override-Files) - Information about the override files
-- [(Legacy) Animated Images](../wiki/Animated-Images) - Information about the animated image files
-- [(Legacy) Portrait Icon Extraction](../wiki/Portrait-Icon-Extraction) - Information about extracting portrait icons
-- Output Info- Describes and explains **some** properties of the output
+These pages are only for the output of HDP v4 and earlier.
+
+- [(Legacy) Parsing Descriptions](../wiki/Parsing-Descriptions) - Tips for turning descriptions into readable text. Replaced by [Parsing GameStrings](../wiki/Parsing-GameStrings)
+- [(Legacy) Override Files](../wiki/Override-Files) - The XML files that add to or override the parsed data
+- [(Legacy) Animated Images](../wiki/Animated-Images) - The spray and emoticon `.gif` files. Replaced by [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations)
+- [(Legacy) Portrait Icon Extraction](../wiki/Portrait-Icon-Extraction) - How to extract the portrait images. Replaced by [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
+- Output Info - Explains **some** of the properties in the output
   - [(Legacy) Output Info Hero Data](../wiki/Output-Info-Hero-Data)
   - [(Legacy) Output Info Unit Data](../wiki/Output-Info-Unit-Data)
   - [(Legacy) Output Info Match Award Data](../wiki/Output-Info-Match-Award-Data)
@@ -50,7 +58,7 @@ These contain partial information about the json properties.
   - [(Legacy) Output Info Portrait Pack Data](../wiki/Output-Info-Portrait-Pack-Data)
   - [(Legacy) Output Info Reward Portrait Data](../wiki/Output-Info-Reward-Portrait-Data)
   - [(Legacy) Output Info Emoticon Data](../wiki/Output-Info-Emoticon-Data)
-  - [(Legacy) Output Info Emotion Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
+  - [(Legacy) Output Info Emoticon Pack Data](../wiki/Output-Info-Emoticon-Pack-Data)
   - [(Legacy) Output Info Behavior Veterancy Data](../wiki/Output-Info-Behavior-Veterancy-Data)
   - [(Legacy) Output Info Boost Data](../wiki/Output-Info-Boost-Data)
   - [(Legacy) Output Info Bundle Data](../wiki/Output-Info-Bundle-Data)
