@@ -1,8 +1,9 @@
 ## General
 - [Parsing GameStrings](../wiki/Parsing-GameStrings)
-- [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
-- [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations)
 - [Scaled Values at a Level](../wiki/Scaled-Values-at-a-Level)
+- [Spray and Emoticon Animations](../wiki/Spray-and-Emoticon-Animations)
+- [Reward Portrait Extraction](../wiki/Reward-Portrait-Extraction)
+
 ## Extracted Data
 - [Hero Data](../wiki/Hero-Data)
 - [Unit Data](../wiki/Unit-Data)
@@ -15,7 +16,8 @@
 - [Voice Line Data](../wiki/Voice-Line-Data)
 - [Portrait Pack Data](../wiki/Portrait-Pack-Data)
 - [Reward Portrait Data](../wiki/Reward-Portrait-Data)
-- [Emoticon Data](../wiki/Emoticon-Data) 
+- [Reward License Data](../wiki/Reward-License-Data)
+- [Emoticon Data](../wiki/Emoticon-Data)
 - [Emoticon Pack Data](../wiki/Emoticon-Pack-Data)
 - [Veterancy Data](../wiki/Veterancy-Data)
 - [Boost Data](../wiki/Boost-Data)
@@ -23,7 +25,9 @@
 - [Loot Chest Data](../wiki/Loot-Chest-Data)
 - [Type Description Data](../wiki/Type-Description-Data)
 - [Map Data](../wiki/Map-Data)
+- [Ability Link Data](../wiki/Ability-Link-Data)
 
 ### Properties
+- [Common Collection Properties](../wiki/Common-Collection-Properties)
 - [HyperlinkId](../wiki/HyperlinkId)
 - [Abilities and Talents](../wiki/Abilities-and-Talents)
